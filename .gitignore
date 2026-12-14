@@ -1,0 +1,19 @@
+# data (ESPN raw CSV / SQLite DB) - not committed
+data/*
+!data/.gitkeep
+*.db
+*.sqlite3
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# node / next
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local

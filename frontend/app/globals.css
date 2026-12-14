@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1a1a1a; background: #fafafa; }
+a { color: inherit; }
+.header { padding: 12px 24px; border-bottom: 1px solid #ddd; background: #fff; font-weight: 600; }
+.header a { text-decoration: none; }
+.main { max-width: 1200px; margin: 0 auto; padding: 24px; }
+
+.search { display: flex; gap: 8px; margin-bottom: 16px; }
+.search input { flex: 1; padding: 8px 12px; font-size: 16px; }
+.search select, .search button { padding: 8px 12px; }
+
+.results { list-style: none; padding: 0; }
+.results li { padding: 8px 0; border-bottom: 1px solid #eee; }
+
+/* 数直線 */
+.timeline { overflow-x: auto; padding: 16px 0; }
+.timeline-track { display: flex; align-items: flex-start; position: relative; min-width: max-content; }
+.timeline-track::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 40px; height: 2px; background: #999;
+}
+.timeline-node { position: relative; width: 160px; text-align: center; flex-shrink: 0; }
+.timeline-node img { width: 56px; height: 56px; object-fit: contain; background: #fff; border-radius: 50%; position: relative; }
+.timeline-node .name { font-weight: 600; margin-top: 8px; }
+.timeline-node .year { color: #666; font-size: 13px; }
+
+.squads { display: flex; gap: 16px; overflow-x: auto; }
+.squad-col { min-width: 240px; background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 12px; }
+.squad-col h3 { margin: 0 0 8px; }
+.squad-col table { width: 100%; font-size: 13px; border-collapse: collapse; }
+.squad-col td { padding: 2px 4px; }

@@ -1,0 +1,6051 @@
+teamId,name,abbreviation
+2,Almagro,ALM
+3,Argentinos Juniors,ARGJ
+4,Belgrano (Córdoba),BEL
+5,Boca Juniors,CABJ
+6,Chacarita Juniors,CHA
+7,Colón (Santa Fe),COL
+8,Estudiantes de La Plata,EST
+9,Gimnasia La Plata,GLP
+10,Huracán,HUR
+11,Independiente,IND
+12,Lanús,LAN
+13,Los Andes,AND
+14,Newell's Old Boys,NOB
+15,Racing Club,RAC
+16,River Plate,RIV
+17,Rosario Central,ROS
+18,San Lorenzo,SLO
+19,Talleres (Córdoba),TALL
+20,Unión (Santa Fe),USF
+21,Vélez Sarsfield,VEL
+83,Barcelona,BAR
+84,Mallorca,MLL
+85,Celta Vigo,CEL
+86,Real Madrid,RMA
+87,Racing Santander,RAC
+88,Espanyol,ESP
+89,Real Sociedad,RSO
+90,Deportivo,DEP
+91,Real Zaragoza,ZAR
+92,Real Oviedo,OVI
+93,Athletic Club,ATH
+94,Valencia,VAL
+95,Real Valladolid,VLL
+96,Alavés,ALA
+97,Osasuna,OSA
+98,Las Palmas,LPA
+99,Málaga,MCF
+100,Numancia,NUM
+101,Rayo Vallecano,RAY
+102,Villarreal,VIL
+103,AC Milan,MIL
+104,AS Roma,ROMA
+105,Atalanta,ATA
+106,Bari,BAR
+107,Bologna,BOL
+108,Brescia,BRE
+109,Fiorentina,FIO
+110,Internazionale,INT
+111,Juventus,JUV
+112,Lazio,LAZ
+113,Lecce,LEC
+114,Napoli,NAP
+115,Parma,PAR
+117,Reggina,REG
+118,Udinese,UDI
+119,Hellas Verona,VER
+120,Vicenza,VIC
+121,VfL Bochum,BOC
+122,FC Cologne,KOE
+123,Energie Cottbus,COT
+124,Borussia Dortmund,DOR
+125,Eintracht Frankfurt,SGE
+126,SC Freiburg,SCF
+127,Hamburg SV,HSV
+128,Hansa Rostock,FCH
+129,Hertha Berlin,BSC
+130,Kaiserslautern,FCK
+131,Bayer Leverkusen,B04
+132,Bayern Munich,MUN
+133,Schalke 04,S04
+134,VfB Stuttgart,VFB
+135,TSV 1860 Munich,TSV
+136,SpVgg Unterhaching,UNT
+137,Werder Bremen,SVW
+138,VfL Wolfsburg,WOB
+139,Ajax Amsterdam,AJA
+140,AZ Alkmaar,AZ
+141,NAC Breda,NAC
+142,Feyenoord Rotterdam,FEY
+143,Fortuna Sittard,FOR
+144,De Graafschap,GRA
+145,FC Groningen,GRO
+146,Heerenveen,HEE
+147,NEC Nijmegen,NEC
+148,PSV Eindhoven,PSV
+149,Roda JC Kerkrade,RJC
+150,RBC Roosendaal,ROOS
+151,Sparta Rotterdam,SPA
+152,FC Twente,TWE
+153,FC Utrecht,UTR
+154,Vitesse,VIT
+155,RKC Waalwijk,RKC
+156,Willem II,WIL
+159,Bordeaux,BOR
+160,Paris Saint-Germain,PSG
+162,Italy,ITA
+164,Spain,ESP
+165,Nantes,NAN
+166,Lille,LILL
+167,Lyon,LYON
+168,Sedan,SED
+169,Stade Rennais,REN
+170,Troyes,TRY
+171,Guingamp,EAG
+172,AJ Auxerre,AUX
+173,Bastia,BAS
+174,AS Monaco,MON
+175,Lens,RCL
+176,Marseille,OLM
+177,Metz,METZ
+178,Saint-Étienne,ASSE
+179,Toulouse,TOU
+180,Strasbourg,STR
+182,Chicago Fire FC,CHI
+183,Columbus Crew,CLB
+184,Colorado Rapids,COL
+185,FC Dallas,DAL
+186,Sporting Kansas City,SKC
+187,LA Galaxy,LA
+189,New England Revolution,NE
+190,Red Bull New York,RBNY
+191,San Jose Earthquakes,SJ
+193,D.C. United,DC
+202,Argentina,ARG
+203,Mexico,MEX
+204,Bolivia,BOL
+205,Brazil,BRA
+206,Canada,CAN
+207,Chile,CHI
+208,Colombia,COL
+209,Ecuador,ECU
+210,Paraguay,PAR
+211,Peru,PER
+212,Uruguay,URU
+213,Venezuela,VEN
+214,Costa Rica,CRC
+215,Honduras,HON
+216,Atlas,ATS
+218,Cruz Azul,CAZ
+219,Guadalajara,GDL
+220,Monterrey,MTY
+221,Club Atlético Morelia,MOR
+222,Querétaro,QRO
+223,Toluca,TOL
+225,Santos,SAN
+226,Atlante,ATL
+227,América,AME
+228,León,LEO
+229,Necaxa,NCX
+231,Puebla,PUE
+232,Tigres UANL,UANL
+233,Pumas UNAM,UNAM
+234,Pachuca,PAC
+235,Banfield,BAN
+236,Nueva Chicago,NCHI
+239,Torino,TOR
+243,Sevilla,SEV
+244,Real Betis,BET
+245,Tenerife,TEN
+247,Partick Thistle,PAR
+248,Ayr United,AYR
+249,Raith Rovers,RRFC
+250,St Mirren,STM
+251,Ross County,ROSS
+252,Arbroath,ARB
+253,Inverness Caledonian Thistle,ICT
+254,Falkirk,FALK
+255,Clyde,CLY
+256,Celtic,CEL
+257,Rangers,RAN
+258,Hibernian,HIBS
+259,Livingston,LIV
+260,Kilmarnock,KIL
+261,Dundee,DUN
+262,Heart of Midlothian,HOM
+263,Aberdeen,ABE
+264,Dundee United,DUN
+265,Dunfermline Athletic,DFA
+266,Motherwell,MOT
+267,St Johnstone,STJ
+268,Borussia Mönchengladbach,BMG
+269,1. FC Nürnberg,FCN
+270,St. Pauli,STP
+271,FC Den Bosch,DBO
+272,Sochaux,SOC
+273,Lorient,LOR
+274,Montpellier,MON
+275,Dagenham & Redbridge,D&R
+278,Morecambe,MOR
+279,Doncaster Rovers,DON
+280,Barnet,BAR
+281,Farnborough,FAR
+282,Forest Green Rovers,FGR
+283,Nuneaton Town,NUN
+284,Yeovil Town,YEO
+285,Stevenage,STE
+286,Southport,Southport
+288,Northwich Victoria,NWVC
+290,Woking,WOK
+292,Chester FC,CHE
+293,Dover Athletic,DOV
+301,Luton Town,LTN
+302,Shrewsbury Town,SHR
+303,Rochdale,RCH
+304,Mansfield Town,MNF
+305,Darlington,DARL
+306,Hull City,HUL
+307,Plymouth Argyle,PLY
+308,Bristol Rovers,BRI
+309,Leyton Orient,LEY
+310,Southend United,SOUT
+311,Oxford United,OXF
+312,FC Halifax Town,HAL
+313,Scunthorpe United,SCU
+314,Lincoln City,LCN
+315,York City,YORK
+318,Swansea City,SWA
+319,Kidderminster Harriers,KID
+320,Cheltenham Town,CHL
+321,Torquay United,TQU
+322,Carlisle United,CAR
+323,Hartlepool United,HAR
+324,Exeter City,EXE
+331,Brighton & Hove Albion,BHA
+332,Oldham Athletic,OLD
+333,Bristol City,BRC
+334,Queens Park Rangers,QPR
+335,Huddersfield Town,HUD
+336,Stoke City,STK
+337,Brentford,BRE
+338,Reading,REA
+339,Colchester United,COL
+340,Notts County,NCO
+341,Swindon Town,SWI
+342,Peterborough United,PET
+343,Chesterfield,CHES
+344,Wycombe Wanderers,WYC
+345,Tranmere Rovers,TRN
+346,Blackpool,BLP
+347,Cardiff City,CAR
+348,Port Vale,PTV
+349,AFC Bournemouth,BOU
+350,Wigan Athletic,WGA
+351,Cambridge United,CAM
+352,Wrexham,WXM
+353,Northampton Town,NHT
+354,Bury,BURY
+357,Leeds United,LEE
+358,Bolton Wanderers,BOL
+359,Arsenal,ARS
+360,Manchester United,MAN
+361,Newcastle United,NEW
+362,Aston Villa,AVL
+363,Chelsea,CHE
+364,Liverpool,LIV
+365,Blackburn Rovers,BLK
+366,Sunderland,SUN
+367,Tottenham Hotspur,TOT
+368,Everton,EVE
+369,Middlesbrough,MID
+370,Fulham,FUL
+371,West Ham United,WHU
+372,Charlton Athletic,CHA
+373,Ipswich Town,IPS
+374,Derby County,DER
+375,Leicester City,LEI
+376,Southampton,SOU
+379,Burnley,BUR
+380,Wolverhampton Wanderers,WOL
+381,Norwich City,NOR
+382,Manchester City,MNC
+383,West Bromwich Albion,WBA
+384,Crystal Palace,CRY
+385,Portsmouth,POR
+386,Grimsby Town,GRI
+387,Bradford City,BRD
+388,Coventry City,COV
+389,Gillingham,GIL
+390,Milton Keynes Dons,MKD
+391,Millwall,MIL
+392,Birmingham City,BIR
+393,Nottingham Forest,NFO
+394,Preston North End,PNE
+395,Watford,WAT
+396,Crewe Alexandra,CAX
+397,Barnsley,BAR
+398,Sheffield United,SHU
+399,Sheffield Wednesday,SHW
+400,Stockport County,STO
+401,Walsall,WAL
+402,Rotherham United,ROT
+403,Alloa Athletic,ALL
+404,Clydebank,CLY
+405,Stenhousemuir,STE
+406,Queen of the South,QOS
+407,Stranraer,STR
+408,Forfar Athletic,FOR
+409,Hamilton Academical,HAM
+410,Cowdenbeath,COW
+411,Greenock Morton,MORT
+412,Berwick Rangers,BER
+413,Brechin City,BRC
+414,Montrose,MON
+415,Dumbarton,DUM
+416,Peterhead,PET
+417,Stirling Albion,STI
+418,East Stirlingshire,EST
+419,Elgin City,ELG
+420,Albion Rovers,ARFC
+421,East Fife,EFIF
+422,Queen's Park,QUE
+432,Galatasaray,GAL
+433,Sparta Prague,SPP
+435,Olympiacos,OLY
+436,Fenerbahce,FEN
+437,FC Porto,FCP
+438,Rosenborg,ROS
+440,Dynamo Kyiv,KYIV
+441,Anderlecht,AND
+442,Lokomotiv Moscow,LMO
+443,Panathinaikos,PAO
+444,Estonia,EST
+445,Cyprus,CYP
+447,Faroe Islands,FRO
+448,England,ENG
+449,Netherlands,NED
+450,Czechia,CZE
+451,South Korea,KOR
+452,Bosnia-Herzegovina,BIH
+453,Malta,MLT
+454,Russia,RUS
+455,Greece,GRE
+456,Latvia,LVA
+457,Ukraine,UKR
+458,Finland,FIN
+459,Belgium,BEL
+460,Lithuania,LTU
+461,Israel,ISR
+462,Bulgaria,BUL
+463,North Macedonia,MKD
+464,Norway,NOR
+465,Türkiye,TUR
+466,Sweden,SWE
+467,South Africa,RSA
+468,Slovakia,SVK
+469,Iran,IRN
+470,Iceland,ISL
+471,Poland,POL
+472,Slovenia,SVN
+473,Romania,ROU
+474,Austria,AUT
+475,Switzerland,SUI
+476,Republic of Ireland,IRL
+477,Croatia,CRO
+478,France,FRA
+479,Denmark,DEN
+480,Hungary,HUN
+481,Germany,GER
+482,Portugal,POR
+483,Moldova,MDA
+484,FCSB,FCSB
+487,FC Haka,HAK
+488,Wisla Krakow,WLK
+489,Hajduk Split,HAJ
+490,Levski Sofia,LEV
+492,Grasshoppers,GCZ
+493,Shakhtar Donetsk,SHK
+494,Slavia Prague,SLP
+497,BATE Borisov,BATE
+498,Dinamo Tbilisi,TBIL
+500,Olimpija Ljubljana,OLJ
+502,HJK Helsinki,HJKH
+504,Neftchi,NEF
+506,Birkirkara,BIR
+510,Viking FK,VFK
+511,Pogon Szczecin,POG
+513,Belshina Bobruisk,BEL
+515,Dinamo City,DIN
+519,Rapid Vienna,VIE
+521,Slovan Bratislava,SLB
+523,Zalgiris Vilnius,FKZ
+524,Maccabi Tel-Aviv,MTA
+525,Apollon Limassol,APL
+526,SK Tirana,TIR
+529,IF Elfsborg,ELF
+532,Debrecen,DEBR
+534,Ararat Yerevan,ARA
+540,Zimbru Chisinau,ZIM
+541,Partizan Belgrade,PART
+542,Santa Coloma,SCO
+543,Sliema Wanderers,SLI
+545,Rapid Bucuresti,RBUC
+550,Olympiakos Nicosia,OLN
+551,FK Sarajevo,SAR
+552,Maritimo,MAR
+555,Legia Warsaw,LEGI
+557,St. Gallen,FCSG
+559,Standard Liege,STL
+560,Vardar,VAR
+561,Varteks,VAR
+562,FC Vaduz,FCVA
+566,HB Torshavn,HBTO
+567,Osijek,OSI
+570,Club Brugge,BRU
+571,Glentoran,GLT
+572,FC Midtjylland,MID
+573,Glenavon,GLV
+575,Brøndby IF,BRO
+576,The New Saints,TNS
+577,Polonia Warsaw,POW
+578,Wales,WAL
+579,Armenia,ARM
+580,Scotland,SCO
+581,Azerbaijan,AZE
+582,Luxembourg,LUX
+583,Belarus,BLR
+584,Georgia,GEO
+585,Albania,ALB
+586,Northern Ireland,NIR
+587,Andorra,AND
+588,San Marino,SMR
+589,Liechtenstein,LIE
+594,Liberec,LIB
+596,Dinamo Moscow,DMO
+597,Dinamo Zagreb,DZG
+598,1. FC Union Berlin,FCU
+602,Odds BK,ODD
+605,PAOK,PAOK
+606,KVC Westerlo,KVCW
+607,Silkeborg IF,SIF
+608,FK Torpedo Moscow,TMO
+609,Sigma Olomouc,SIG
+611,Maccabi Haifa,HAI
+612,Torpedo Kutaisi,TORP
+614,Sheriff Tiraspol,SHE
+615,Bohemians,BOH
+617,Omonia Nicosia,OMON
+619,NK Maribor,MARI
+620,SK Brann,SKBR
+621,Barry Town,BAR
+622,Ferencvaros,FER
+623,Lugano,LUG
+624,Algeria,ALG
+626,Lewes,Lewes
+627,Japan,JPN
+628,Australia,AUS
+632,Aldershot Town,ALD
+633,Altrincham,ALT
+635,Newport County,NEW
+637,Cambridge City,CMBC
+638,Grays Athletic,GRAY
+640,Ebbsfleet United,EBB
+641,Kettering Town,KET
+642,Barrow,BRW
+644,Welling,Welling
+645,Tamworth,TAM
+648,Canvey Island,CAN
+649,Worcester City,Worcester Ci
+650,Buckie Thistle,BUC
+651,Wick Academy,WIC
+652,Threave Rovers,THRE
+653,Angola,ANG
+654,Senegal,SEN
+655,Saudi Arabia,KSA
+656,Cameroon,CMR
+657,Nigeria,NGA
+658,China,CHN
+659,Tunisia,TUN
+660,United States,USA
+661,Deveronvale,DEV
+663,Forres Mechanics,FME
+664,Gala Fairydean,GAL
+789,Goztepe,GOZ
+790,Shabab Al Ahli,SAA
+793,Al Shabab,SHA
+817,Al Nassr,NSR
+819,Flamengo,FLA
+841,Kuwait,KUW
+858,Saprissa,SAP
+859,AD San Carlos,ADSC
+862,Herediano,HER
+874,Corinthians,COR
+882,El Nacional,ELN
+884,Club Deportivo Olimpia,OLI
+885,Universidad Católica,CDUC
+887,AEK Athens,AEK
+900,Boavista,BVT
+909,F.C. København,KBH
+913,Santos,SAN
+929,Al Hilal,HIL
+936,Sint-Truidense,STVV
+938,Racing Genk,GENK
+977,Shanghai Shenhua FC,SFC
+987,Lillestrom,LSK
+989,FC Basel,FCB
+991,Beerschot,BEER
+994,AIK,AIK
+995,Kocaelispor,KOC
+996,Genclerbirligi,GEN
+997,Trabzonspor,TRAB
+1007,Defensor Sporting,DSC
+1010,OFI Crete,OFI
+1011,Delfín,DEL
+1032,KSC Lokeren,KSC
+1037,Hapoel Tel Aviv,HTA
+1038,Jamaica,JAM
+1068,Atlético Madrid,ATM
+1382,Austria Vienna,VIE
+1423,Beira Mar,BEI
+1538,Levante,LEV
+1895,Besiktas,BES
+1928,Hong Kong,HKG
+1929,Benfica,SLB
+1936,Internacional,INT
+1941,Spartak Moscow,SPM
+1963,CSKA Moscow,CSK
+2022,Cruzeiro,CRU
+2026,São Paulo,SAO
+2029,Palmeiras,PAL
+2052,Beijing Guoan,BEI
+2057,Alajuelense,ALA
+2227,Enyimba,ENY
+2250,Sporting CP,SCP
+2256,Boavista,BOA
+2276,Al Ittihad,ITT
+2290,Red Star Belgrade,RSB
+2339,Djurgården,DJU
+2404,Hong Kong League XI,HKL
+2405,Malaysia,MAS
+2428,Hannover 96,H96
+2491,MSK Zilina,ZIL
+2493,Pyunik,PYU
+2494,Zeljeznicar Sarajevo,ZEL
+2495,Hammarby IF,HAM
+2496,Dinamo Bucuresti,DBUC
+2497,Apoel Nicosia,APO
+2499,Hibernians,HIB
+2500,Airdrieonians,AIR
+2502,Nice,NICE
+2503,AC Ajaccio,ACA
+2506,Arminia Bielefeld,DSC
+2508,Tampere United,TPU
+2509,Portadown,POR
+2510,B36 Torshavn,B36T
+2512,F91 Dudelange,DUDE
+2528,Kairat Almaty,KAI
+2530,Gomel,GOM
+2533,Zenit St Petersburg,ZEN
+2539,Dinamo Minsk,MNSK
+2540,FC Levadia Tallinn,LVT
+2543,Leixoes,LEI
+2547,KI Klaksvik,KLA
+2548,Ujpesti,UJP
+2550,Anorthosis,ANO
+2551,Partizani Tirana,PART
+2552,FK Suduva,FKSU
+2554,Stabaek,STA
+2555,Linfield,LIN
+2556,IFK Göteborg,GOT
+2559,Dundalk,DUN
+2564,Shamrock Rovers,SHR
+2565,PEC Zwolle,PEC
+2566,Excelsior,EXC
+2567,Burton Albion,BRT
+2570,Uzbekistan,UZB
+2571,Recreativo Huelva,HUE
+2572,Como,COMO
+2573,Modena,MOD
+2574,Empoli,EMP
+2575,Iraklis,IRAK
+2583,Heybridge,HEYB
+2588,Guiseley,GUI
+2589,Stafford Rangers,STF
+2594,Crawley Town,CRA
+2595,Boreham Wood,BOR
+2596,Vauxhall Motors,VAU
+2597,Cape Verde,CPV
+2608,Huntly,HUN
+2611,Whitehill Welfare,WHI
+2613,Cove Rangers,COVE
+2614,Keith,KEI
+2619,Kazakhstan,KAZ
+2620,Egypt,EGY
+2621,Libya,LBY
+2627,Trinidad and Tobago,TRI
+2635,Arsenal Sarandi,ARS
+2636,Olimpo,OBB
+2637,Barbados,BRB
+2638,Antigua and Barbuda,ATG
+2640,Bahamas,BAH
+2641,Belize,BLZ
+2642,Aruba,ARU
+2643,Bermuda,BER
+2644,British Virgin Islands,BVI
+2645,US Virgin Islands,USVI
+2646,Cayman Islands,CAY
+2647,Cuba,CUB
+2649,Dominican Republic,DOM
+2650,El Salvador,SLV
+2651,Grenada,GRN
+2652,Guatemala,GUA
+2653,Guyana,GUY
+2654,Haiti,HAI
+2655,Montserrat,MSR
+2658,Nicaragua,NCA
+2659,Panama,PAN
+2661,St. Lucia,LCA
+2662,St. Kitts and Nevis,SKN
+2664,Suriname,SUR
+2665,Turks and Caicos Islands,TCA
+2666,New Zealand,NZL
+2668,Emelec,EME
+2670,Libertad,LIB
+2671,Cerro Porteño,CPT
+2672,Deportivo Cali,DCI
+2673,Sporting Cristal,SCR
+2674,Santos,SAN
+2675,Club Olimpia,OLI
+2678,Cobreloa,COB
+2680,Alianza Lima,ALM
+2681,Bolívar,BOL
+2682,Oriente Petrolero,ORI
+2683,Peñarol,PEN
+2684,Nacional,NAC
+2685,Universitario,UNI
+2686,Barcelona SC,BAR
+2687,The Strongest,STR
+2688,Colo Colo,COL
+2689,Fénix ,FEN
+2690,Independiente Medellín,DIM
+2697,Le Mans,MNS
+2698,Valletta,VAL
+2700,Wisla Plock,WIS
+2710,NSI Runavik,NSIR
+2712,Derry City,DER
+2715,Molde,MOL
+2716,Vllaznia Shkoder,VLL
+2719,FC Urartu,URA
+2720,Malmö FF,MAL
+2722,Young Boys,YB
+2723,Coleraine,COL
+2724,Uniao Leiria,LEIR
+2726,ADO Den Haag,ADO
+2727,FC Volendam,VOL
+2728,Martinique,MTQ
+2731,Accrington Stanley,ACC
+2734,Sampdoria,SAM
+2735,Siena,SNA
+2737,Albacete,ALB
+2738,Real Murcia,MUR
+2741,Quilmes,QUI
+2750,Argentina,ARG
+2751,Australia,AUS
+2752,Brazil,BRA
+2753,Canada,CAN
+2754,China,CHN
+2755,France,FRA
+2756,Germany,GER
+2757,Ghana,GHA
+2758,Japan,JPN
+2759,North Korea,PRK
+2761,Nigeria,NGA
+2762,Norway,NOR
+2763,Russia ,RUS
+2764,Sweden,SWE
+2765,United States,USA
+2783,FK Teplice,TEP
+2789,Panionios,PAN
+2790,RB Salzburg,SLZ
+2791,Valerenga,VAL
+2792,Italy,ITA
+2802,Histon,HIST
+2804,Weston-super-Mare,WSM
+2808,Bishop's Stortford,BIS
+2812,Mexico,MEX
+2829,United States U23,USA
+2831,Clachnacuddin,CLA
+2832,Edinburgh City,EDI
+2833,United States U20,USA
+2836,South Korea U20,KOR
+2837,Ivory Coast U20,CIV
+2839,Vale Of Leithen,VOL
+2840,Argentina U20,ARG
+2841,Oman,OMA
+2844,Benin,BEN
+2845,Burkina Faso,BKA
+2847,Guinea,GUI
+2848,Kenya,KEN
+2849,Mali,MLI
+2850,Congo DR,COD
+2851,Rwanda,RWA
+2869,Morocco,MAR
+2874,Panama U23,PAN
+2888,Mexico U23,MEX
+2891,Haiti,HAI
+2893,Jamaica,JAM
+2894,Costa Rica,CRC
+2895,Panama,PAN
+2896,Denmark,DEN
+2917,Jordan,JOR
+2918,Brazil U20,BRA
+2919,Once Caldas,CAL
+2922,Getafe,GET
+2923,Palermo,PAL
+2925,Cagliari,CAG
+2926,Livorno,LVO
+2927,Caen,CAN
+2934,Haverfordwest,HAV
+2936,Östers IF,OST
+2940,FK Sileks ,FKS
+2942,Otelul Galati,OTG
+2948,Marsaxlokk FC,MAR
+2950,Mainz,M05
+2952,Lokomotiv Plovdiv,LOKP
+2959,Banik Ostrava,BAO
+2975,Instituto (Córdoba),IACC
+2976,Greece,GRE
+2980,Bodo/Glimt,BODO
+2983,Maccabi Petah-Tikva,MPT
+2986,AaB,AaB
+2988,Rijeka,RIJE
+2990,Lech Poznan,LECH
+2991,Akhmat Grozny,GRZ
+2992,FC Wil 1900,WIL
+2994,Braga,SCB
+2997,Alemannia Aachen,AAC
+3010,GIF Sundsvall,GIF
+3017,Halmstads BK,HBK
+3019,FC Zürich,ZUR
+3024,FC Thun,THUN
+3035,FC Aarau,AAR
+3039,Fredrikstad,FRE
+3052,Kalmar FF,KFF
+3067,TSV Eintracht Braunschweig,EBS
+3070,SpVgg Greuther Fürth,SGF
+3076,FC Sion,SION
+3101,FC Nordsjælland,FCN
+3109,Brackley Town,BRA
+3110,Maidstone United,MAID
+3129,Bromley,BRO
+3132,Randers FC,RAN
+3137,Workington,Workington
+3138,Gateshead,GAT
+3146,Stalybridge Celtic,Stalybridge 
+3153,Viborg FF,VIB
+3163,Blyth Spartans,BLYT
+3165,Alfreton Town,ALF
+3170,Dijon FCO,DIJO
+3171,Clermont Foot,CLE
+3175,Ternana,TER
+3200,Chamois Niortais FC,CHA
+3207,FC Istres,IST
+3217,Redbridge FC,RED
+3222,Eastbourne Borough,EBN
+3226,Weymouth,WEY
+3231,Sutton United,SUT
+3236,Le Havre AC,HAC
+3240,Salernitana,SAL
+3243,Stade de Reims,REIM
+3256,Boston United,BOST
+3257,Catanzaro,CAT
+3258,Catania,CAT
+3263,Genoa,GEN
+3266,Stade Laval,SLFC
+3267,AS Nancy Lorraine,ASNL
+3278,Aalesund,AAL
+3279,Sandefjord,SAN
+3290,Pescara,PES
+3307,SC Paderborn 07,SCP
+3308,MSV Duisburg,DUI
+3327,Haugesund,HAUG
+3335,SC Amiens,AMI
+3337,Cesena,CES
+3345,Arezzo,ARE
+3346,Ascoli,ASC
+3362,NK Celje,NKC
+3364,FC Koper,KOP
+3372,Cienciano del Cusco,CIE
+3384,FC Tokyo,TOK
+3385,Urawa Red Diamonds,URA
+3393,Tokyo Verdy 1969,TYKV
+3395,Goiás,GOI
+3432,Dorados de Sinaloa,DOR
+3445,Fluminense,FLU
+3448,Guarani,GUA
+3454,Vasco da Gama,VAS
+3456,Coritiba,CFC
+3457,Vitória,VIT
+3458,Athletico Paranaense,CAP
+3459,Ponte Preta,PON
+3461,Figueirense,FIG
+3472,C.D. Nacional,CDN
+3535,Spennymoor Town,SPEN
+3547,Burscough,BURS
+3552,Santiago Wanderers,STW
+3553,Unión Wanderers,UNW
+3585,AC Horsens,ACH
+3604,Hitchin Town,Hitchin Town
+3607,Sakaryaspor,Sakaryaspor
+3610,Cercle Brugge KSV,CBK
+3611,KAA Gent,GENT
+3616,Royal Charleroi SC,CHA
+3627,IK Brage,IKB
+3631,Carshalton Athletic,CARS
+3643,Kayserispor,KAY
+3651,Ramsgate,RAM
+3652,Dulwich Hamlet,DUL
+3683,Iceland,ISL
+3691,Sivasspor,SIV
+3695,FC Penafiel,PEN
+3696,Moreirense,MFC
+3698,Académica de Coimbra,ACD
+3699,Gil Vicente,GVFC
+3706,Go Ahead Eagles,GAE
+3707,FC Emmen,EMM
+3708,Heracles Almelo,HER
+3712,Olhanense,OLH
+3713,Paços de Ferreira,PFC
+3717,Feirense,FEI
+3719,Portimonense,PTMO
+3726,FC Inter Turku,ITU
+3728,TOP Oss,TOP
+3730,MVV Maastricht,MVV
+3731,VVV-Venlo,VVV
+3732,FC Eindhoven,EIN
+3735,Telstar,TEL
+3736,SC Cambuur,CAM
+3746,SK Sturm Graz,STG
+3747,Granada,GRA
+3748,Pontevedra,PON
+3751,Elche,ELC
+3752,Eibar,EIB
+3759,SV Josko Ried,SJR
+3769,SV Wehen Wiesbaden,WEH
+3770,VfR Aalen,VfR Aalen
+3775,Helmond Sport,HEL
+3784,TUS Koblenz,TUS Koblenz
+3788,Sporting Gijón,RSG
+3794,Antalyaspor,ANT
+3802,AFC Wimbledon,WIM
+3806,Slough Town,SLO
+3812,SV Darmstadt 98,SVD
+3822,Rio Ave,RAFC
+3828,Braintree Town,BRN
+3829,Chorley,CHO
+3835,Xerez,XER
+3841,FC Augsburg,FCA
+3842,Cádiz,CAD
+3849,FC Erzgebirge Aue,ERZ
+3850,Krylia Sovetov,KSS
+3851,Rubin Kazan,RUB
+3852,Rostov,ROS
+3857,AFC Totton,TOT
+3885,FC Lahti,LAH
+3887,Wealdstone,WEA
+3891,Fleetwood Town,FLE
+3897,Eastleigh,ELH
+3899,Harrow Borough,HAR
+3908,Leatherhead,Leatherhead
+3915,Hemel Hempstead Town,HHT
+3919,Stamford,Stamford
+3921,Chippenham Town,CHI
+3929,FC Spartak Trnava,FCSP
+3942,Reggiana,REG
+3943,Cittadella,CIT
+3952,Padova,PAD
+3955,Grosseto,GRO
+3956,Pisa,PIS
+3961,Rimini,RIM
+3963,Pro Patria,PRO
+3974,Cavese,CAV
+3975,Juve Stabia,JVS
+3988,Carrarese,CAR
+3991,Mantova,MAN
+3997,Sassuolo,SAS
+3998,Sanremese,SAN
+3999,Nocerina,NOC
+4002,Potenza,POT
+4007,Monza,MON
+4039,AEK Larnaca,AEK
+4045,Ethnikos Achnas,ETH
+4048,Sambenedettese,SAM
+4050,Cremonese,CRE
+4055,US Avellino,AVE
+4056,Spezia,SPE
+4057,Frosinone,FRO
+4059,Benevento,BEN
+4093,Cracovia,CRA
+4100,Zaglebie Lubin,ZAG
+4128,Deportes Temuco,DEP
+4129,Everton CD,EVE
+4130,Unión San Felipe,USF
+4132,Unión Española,UNI
+4133,Cobresal,COB
+4134,Huachipato,HUA
+4135,Rangers de Talca,RTA
+4137,La Serena,LSE
+4138,Audax Italiano,AUD
+4139,Universidad de Chile,U. de Chile
+4146,Lumezzane,LUM
+4149,Kingstonian,KING
+4150,England U21,ENG
+4153,New Zealand,NZL
+4172,Newtown,NEW
+4178,Republic of Ireland,IRL
+4181,Chesham United,CHM
+4201,Aberystwyth Town,ABER
+4205,Liberia,LBR
+4207,Ukraine U21,UKR
+4209,Belarus U21,BLR
+4211,Uganda,UGA
+4214,Zimbabwe,ZIM
+4227,Metropolitan Police,MET
+4229,Corby Town,CRBY
+4231,Gabon,GAB
+4236,Dartford,DAR
+4243,Harlow Town,HRLW
+4245,Botswana,BOT
+4248,Taunton Town,TAU
+4257,Switzerland U21,SUI
+4268,Warrington Town,Warrington T
+4276,Congo,CGO
+4277,Zambia,ZAM
+4282,Iceland U21,ISL
+4319,Sudan,SUD
+4325,Malawi,MWI
+4347,Ravenna,RAV
+4356,Togo,TOG
+4365,Sweden U21,SWE
+4366,Denmark U21,DEN
+4371,Spain U21,ESP
+4375,Iraq,IRQ
+4379,Germany U21,GER
+4380,Syria,SYR
+4381,Bahrain,BHR
+4384,Singapore,SIN
+4385,India,IND
+4388,Lebanon,LIB
+4390,Maldives,MDV
+4396,Thailand,THA
+4397,United Arab Emirates,UAE
+4398,Qatar,QAT
+4401,VPS Vaasa,VPS
+4405,SC Rheindorf Altach,SCR
+4411,LASK Linz,LAS
+4413,NK Lokomotiva,NKL
+4422,Palestino,PAL
+4423,Puerto Montt,PMO
+4426,FC Dordrecht,DOR
+4438,Castellón,CAS
+4469,Ghana,GHA
+4471,Karlsruher SC,KSC
+4473,Billericay,BIL
+4475,Conquense,CON
+4484,Paulton Rovers,PAUL
+4489,Oxford City,OXC
+4492,Gimnàstic de Tarragona,GIM
+4515,Mirandés,MIR
+4520,Dalbeattie Star,DBS
+4629,Lowestoft Town,LWST
+4641,Nantwich Town,NANT
+4689,Eupen,EUP
+4691,Zulte-Waregem,ZUL
+4703,Salford City,SAL
+4704,Gosport Borough,Gosport Boro
+4718,Concord Rangers,CONC
+4733,Stourbridge,SBG
+4744,Calais,CAL
+4771,Real Salt Lake,RSL
+4773,Portuguesa,PTG
+4774,Ituano,ITU
+4785,Portuguesa Santista,Portuguesa S
+4786,Madureira,MAD
+4787,Olaria,Olaria
+4789,Ivory Coast,CIV
+4806,Volta Redonda,VRE
+4811,Caracas FC,CFC
+4812,Deportivo Cuenca,CLU
+4815,Atlético Junior,JUN
+4816,Liga de Quito,LDU
+4817,Danubio,DAN
+4818,Deportivo Táchira,TAC
+4820,Tacuary,TAC
+4841,Saumur,SAU
+4860,North Korea,PRK
+4861,Solomon Islands,SOL
+4862,Fiji,FIJ
+4863,Tahiti,TAH
+4864,Vanuatu,VAN
+4873,Sampaio Corrêa,SAM
+4874,Sergipe SE,SSE
+4875,Confiança,CON
+4881,União Rondonópolis-MT,URMT
+4883,Tonga,TGA
+4884,Cook Islands,COK
+4885,Papua New Guinea,PNG
+4886,American Samoa,ASA
+4887,Samoa,SAM
+4888,New Caledonia,NCD
+4895,Indonesia,IDN
+4902,Treze,TREZ
+4905,Ipatinga,IPA
+4908,Moto Club,MOT
+4909,Cianorte,CIA
+4910,Villa Nova-MG,VNMG
+4926,Dungannon Swifts,DUN
+4928,Fortaleza CEIF,FOR
+4929,Santa Cruz,STC
+4935,Ypiranga,YPI
+4936,Remo,REMO
+4939,Czechia U21,CZE
+4956,Costa Rica U17,CRC
+5002,Sarpsborg FK,SAR
+5043,Östersunds FK,OFK
+5054,England U17,ENG
+5159,England,ENG
+5169,Portugal U20,POR
+5171,Japan U20,JPN
+5172,Mexico U20,MEX
+5194,Ukraine U20,UKR
+5195,Panama U20,PAN
+5203,Chile U20,CHI
+5204,Spain U20,ESP
+5209,Colombia U20,COL
+5210,Italy U20,ITA
+5212,Nigeria U20,NGA
+5218,Beitar Jerusalem,BJE
+5238,FK Rabotnicki,RAB
+5239,Zrinjski Mostar,ZRIN
+5244,KS Teuta,KSTE
+5252,Cork,CORK
+5260,CFR Cluj-Napoca,CLUJ
+5263,Gimnasia y Esgrima (Jujuy),GEJ
+5264,Atlético Nacional,NAL
+5267,Alianza Atlético,AAT
+5268,Trujillanos,TRU
+5269,Moadon Sport Ashdod,MOS
+5270,Tromso,TRO
+5276,Levadiakos,LEV
+5291,Almere City,ALM
+5294,Leiston,Leiston
+5308,Vitoria Setubal,SET
+5309,Vitória de Guimaraes,VSC
+5321,Adelaide United FC,ADL
+5322,Perth Glory FC,PER
+5323,Newcastle Jets,NEW
+5325,Central Coast Mariners FC,CCM
+5326,Brisbane Roar FC,BRI
+5327,Sydney FC,SYD
+5328,Melbourne Victory,MBV
+5349,North Korea U17,PRK
+5351,Ivory Coast U17,CIV
+5362,Universidad de Concepción,UdeC
+5377,Brazil U17,BRA
+5379,Mexico U17,MEX
+5389,Chasetown,CHST
+5401,Real Jaen CF,JAEN
+5404,Ceuta,CEU
+5412,Badalona,BAD
+5413,Huesca,HUE
+5419,FC Cartagena,CAR
+5421,Barakaldo,BAR
+5424,Sant Andreu,AND
+5428,Talavera,TAL
+5455,Athletic Club B,ATH
+5458,Marino de Luanco,MDL
+5459,Hospitalet,HOS
+5462,Barcelona B,BAR
+5463,Ponferradina,PON
+5464,Portugalete,POR
+5479,Real Cartagena,CAR
+5480,Boyacá Chicó FC,CHI
+5481,Envigado FC,ENV
+5482,Atlético Huila,HUI
+5484,Millonarios,MIL
+5485,Deportivo Pasto,PAS
+5486,Deportivo Pereira,PER
+5487,Deportes Quindío,QUI
+5488,Independiente Santa Fe,SFE
+5489,Deportes Tolima,TOL
+5490,Cerro,CER
+5492,Liverpool,LIV
+5493,Miramar Misiones,MIR
+5495,Plaza Colonia,PLA
+5496,Rampla Juniors,RAM
+5498,River Plate,RIV
+5501,Montevideo Wanderers,WAN
+5518,Cambodia,CAM
+5528,Lossiemouth,LOS
+5533,Madagascar,MAD
+5534,Mauritius,MRI
+5535,Badajoz,BDJ
+5543,Hednesford,HED
+5567,César Vallejo,CVL
+5570,Sport Boys,SBA
+5579,Oud-Heverlee Leuven,OHL
+5583,Sportivo Luqueño,LUQ
+5584,Nacional Asunción,NAC
+5585,Indiana,IU
+5586,Wisconsin,WIS
+5587,Gonzaga,GONZ
+5588,Santa Clara,SCU
+5589,UCLA,UCLA
+5590,San Diego,USD
+5591,Fairleigh Dickinson,FDU
+5592,Boston College,BC
+5593,Duke,DUKE
+5594,Long Island University,LIU
+5595,Tulsa,TLSA
+5596,Oral Roberts,ORU
+5598,Penn State,PSU
+5599,Northwestern,NU
+5601,St. John's,SJU
+5602,Holy Cross,HC
+5603,SMU,SMU
+5604,Notre Dame,ND
+5605,UConn,CONN
+5606,Saint Peter's,SPU
+5607,Ohio State,OSU
+5608,Marquette,MARQ
+5609,VCU,VCU
+5610,North Carolina,UNC
+5611,UC Riverside,UCR
+5612,Virginia,UVA
+5613,Wake Forest,WAKE
+5614,Portland,PORT
+5615,Creighton,CREI
+5616,Cal State Fullerton,CSUF
+5617,Maryland,MD
+5618,UC Santa Barbara,UCSB
+5619,San Diego State,SDSU
+5620,Saint Louis,SLU
+5622,Saint Francis,SFPA
+5623,Monmouth,MONM
+5624,Boston University,BU
+5626,Kansas City,KC
+5627,UNC Greensboro,UNCG
+5628,Charlotte,CLT
+5629,Clemson,CLEM
+5630,Longwood,LONG
+5631,Seton Hall,HALL
+5633,Quinnipiac,QUIN
+5634,Binghamton,BING
+5635,Saint Joseph's,JOES
+5636,Washington,WASH
+5637,William & Mary,W&M
+5638,Vermont,UVM
+5639,Army,ARMY
+5640,Akron,AKR
+5641,Cleveland State,CLE
+5642,NC State,NCSU
+5643,George Mason,GMU
+5644,South Carolina,SC
+5645,Georgetown,GTWN
+5647,Bradley,BRAD
+5648,South Florida,USF
+5649,Charleston,CofC
+5650,Rutgers,RUTG
+5651,Missouri State,MOST
+5653,UNLV,UNLV
+5654,Duquesne,DUQ
+5655,Loyola Chicago,LUC
+5656,Northeastern,NE
+5657,San Francisco,SF
+5658,West Virginia,WVU
+5659,Old Dominion,ODU
+5660,St. Bonaventure,SBU
+5661,Milwaukee,MILW
+5662,Wright State,WRST
+5663,Loyola Marymount,LMU
+5664,Cal State Northridge,CSUN
+5665,Elon,ELON
+5666,Loyola Maryland,L-MD
+5667,UC Irvine,UCI
+5669,Princeton,PRIN
+5670,Memphis,MEM
+5671,UAB,UAB
+5672,Stanford,STAN
+5673,Purdue Fort Wayne,PFW
+5674,Oregon State,ORST
+5675,Lehigh,LEH
+5676,Syracuse,SYR
+5677,Mercer,MER
+5678,DePaul,DEP
+5679,Drake,DRKE
+5681,Louisville,LOU
+5682,Evansville,EVAN
+5684,Gardner-Webb,GWEB
+5685,Virginia Tech,VT
+5686,New Hampshire,UNH
+5687,Massachusetts,MASS
+5688,UNC Wilmington,UNCW
+5689,Bowling Green,BGSU
+5690,Dayton,DAY
+5691,Florida International,FIU
+5693,UAlbany,UALB
+5694,Davidson,DAV
+5695,Campbell,CAM
+5696,Temple,TEM
+5697,Oakland,OAK
+5698,Columbia,CLMB
+5699,Belmont,BEL
+5700,Villanova,VILL
+5701,Michigan State,MSU
+5702,Providence,PROV
+5703,Kentucky,UK
+5704,Pennsylvania,PENN
+5705,Florida Atlantic,FAU
+5706,California,CAL
+5707,Manhattan,MAN
+5708,Bucknell,BUCK
+5709,Sacred Heart,SHU
+5710,Mount St. Mary's,MSM
+5711,Yale,YALE
+5712,Xavier,XAV
+5715,Fairfield,FAIR
+5716,Georgia Southern,GASO
+5717,Cornell,COR
+5718,Air Force,AFA
+5719,Georgia State,GAST
+5720,IU Indianapolis,IUIN
+5721,Saint Mary's,SMC
+5724,UIC,UIC
+5726,Delaware,DEL
+5727,Hofstra,HOF
+5729,UMBC,UMBC
+5730,American University,AMER
+5731,Eastern Illinois,EIU
+5732,Denver,DEN
+5733,Robert Morris,RMU
+5734,Drexel,DREX
+5735,Michigan,MICH
+5736,Western Illinois,WIU
+5737,Dartmouth,DART
+5739,Furman,FUR
+5740,Northern Illinois,NIU
+5741,Western Michigan,WMU
+5742,Sacramento State,SAC
+5743,Coastal Carolina,CCU
+5744,Pittsburgh,PITT
+5745,UC Davis,UCD
+5746,Rhode Island,URI
+5748,Butler,BTLR
+5749,Brown,BRWN
+5751,Liberty,LIB
+5752,Cal Poly,CP
+5753,High Point,HPU
+5754,Radford,RAD
+5755,NJIT,NJIT
+5757,La Salle,LAS
+5758,Niagara,NIA
+5759,Wofford,WOF
+5760,Canisius,CAN
+5761,George Washington,GW
+5763,Marist,MRST
+5764,Siena,SIE
+5765,Stetson,STET
+5766,Lafayette,LAF
+5767,Buxton,BUX
+5774,Eritrea,ERI
+5775,Djibouti,DJI
+5776,Somalia,SOM
+5777,Ethiopia,ETH
+5778,Tanzania,TAN
+5779,Burundi,BDI
+5780,Afghanistan,AFG
+5781,Pakistan,PAK
+5782,Sri Lanka,SRI
+5783,Bangladesh,BAN
+5784,Bhutan,BHU
+5785,Nepal,NEP
+5786,KV Kortrijk,KVK
+5807,Union St.-Gilloise,USG
+5815,Zanzibar,Zanzibar
+5826,Pacific,PAC
+5830,UCF,UCF
+5838,Colgate,COLG
+5840,Harvard,HARV
+5847,Central Connecticut,CCSU
+5869,Navy,NAVY
+5890,Arka Gdynia,ARKA
+5923,Group A Winner,1A
+5924,Group B 2nd Place,2B
+5925,Group B Winner,1B
+5926,Group A 2nd Place,2A
+5945,Maccabi Netanya,NET
+5958,Semifinal 1 Loser,SF L1
+5959,Semifinal 2 Loser,SF L2
+5960,Semifinal 1 Winner,SFW1
+5961,Semifinal 2 Winner,SFW2
+6009,Lecco,LEC
+6014,Yemen,YEM
+6017,Aucas,AUC
+6037,Carabobo,CAR
+6038,Estudiantes de Mérida,EDM
+6041,Monagas SC,MSC
+6046,Aurora,AUR
+6047,Blooming,BLO
+6051,Real Potosí,RPO
+6054,Jorge Wilstermann,WILS
+6071,Antofagasta,ANT
+6072,O'Higgins,OHI
+6073,Santiago Morning,SMO
+6077,Houston Dynamo FC,HOU
+6079,Red Bull Bragantino,BRA
+6086,Botafogo,BOT
+6087,Nova Iguaçu,NOV
+6097,2 de Mayo,MAY
+6101,Cúcuta Deportivo,CUC
+6137,Atlético Bucaramanga,BUC
+6154,América Mineiro,AMG
+6167,Palestine,PLE
+6170,Turkey U19,TUR
+6175,Lokomotiv Sofia,LOK
+6182,Bangor,BAN
+6195,Sociedade Imperatriz de Desportos,SID
+6196,ASA,ASA
+6214,Itabaiana,ITA
+6216,Slavia Sofia,SLA
+6219,Ceilândia,CEI
+6229,Karpaty Lviv,KAR
+6270,Juventude,JUV
+6272,Fortaleza,FOR
+6273,Grêmio,GRE
+6277,SE Gama,SEGA
+6302,SV Meppen,MEP
+6318,Hallescher FC,HAL
+6324,Sportfreunde Lotte,SFL
+6325,SC Verl 1924,SCV
+6329,FC Wegberg-Beeck 1920,FWB
+6367,FC Ingolstadt 04,ING
+6392,SV Sandhausen,SVS
+6396,BFC Dynamo Berlin,DYB
+6418,1. FC Heidenheim 1846,HDH
+6422,ZFC Meuselwitz,MEU
+6499,Luján,LUJ
+6517,Czechia,CZE
+6545,Varbergs BoIS FC,VAR
+6608,FSV Frankfurt,FSV
+6610,SV Waldhof Mannheim,SVW
+6631,SG Sonnenhof Großaspch,SGSG
+6640,Lesotho,LES
+6649,Belgium U17,BEL
+6650,Germany U17,GER
+6664,FK Pirmasens,FKP
+6672,Kristiansund BK,KRI
+6686,Eswatini,SWZ
+6689,Czech Republic U17,CZE
+6717,Basque Country,Basque Count
+6722,Macau,MAC
+6723,Tajikistan,TJK
+6724,Kyrgyz Republic,KGZ
+6725,Namibia,NAM
+6726,Seychelles,SEY
+6731,FC Farul Constanta,FFC
+6732,Valenciennes,VAFC
+6733,Aktobe,AKT
+6740,Fehérvár,FEH
+6741,Drogheda United,DRO
+6742,Valur Reykjavik,VAL
+6748,Tobol Kostanay,TOB
+6750,IK Start,IKS
+6756,Godoy Cruz Antonio Tomba,GCM
+6757,Serbia,SRB
+6758,Mlada Boleslav,MLAD
+6762,Portuguesa,POR
+6763,Zamora FC,ZAM
+6770,Myanmar,MYA
+6775,Montenegro,MNE
+6790,Atromitos,ATRO
+6800,Jacksonville,JAX
+6802,Fordham,FOR
+6804,James Madison,JMU
+6812,UNC Asheville,UNCA
+6814,Central Arkansas,CARK
+6816,Marshall,MRSH
+6818,Iona,IONA
+6820,VMI,VMI
+6821,Stony Brook,STBK
+6822,Detroit Mercy,DETM
+6825,Gimnastica Segoviana,GSCF
+6827,Alcoyano,ALC
+6832,Almería,ALM
+6833,Hercules,HER
+6851,Paris FC,PAR
+6856,Sestao,SES
+6858,Guijuelo,GUI
+6866,Progreso,PSO
+6870,Kasimpasa,KAS
+6902,Shonan Bellmare,SHO
+6903,Tokushima Vortis,TVO
+6907,TSV Hartberg,HAR
+6911,Sagan Tosu,SAG
+6912,UTA Arad,UTA
+6915,Montedio Yamagata,Montedio Yam
+6918,Vegalta Sendai,VEG
+6927,Winthrop,WIN
+6930,France U19,FRA
+6937,MFK Kosice,KOS
+6946,Ukraine U19,UKR
+6972,FC Seoul,SEO
+6974,Daegu FC,DGU
+6978,Croatia U19,CRO
+6992,Tours,TOUR
+6994,Grenoble,GRE
+6997,Brest,BRE
+7000,Real Madrid Castilla,RMA
+7012,Rider,RID
+7013,VfL Osnabruck,OSN
+7017,Dynamo Dresden,SGD
+7026,FC 08 Homburg,FCH
+7027,Sportfreunde Siegen,SFS
+7033,Chemnitzer GC,CHEM
+7041,Peña Sport,PEN
+7043,Rijnsburgse Boys,RBB
+7044,IJsselmeervogels,IJS
+7045,ASWH,ASWH
+7046,SC Genemuiden,GEN
+7047,HSC '21,HSC
+7048,Sparta Nijkerk,SPA
+7049,Excelsior '31,EXC
+7051,HHC Hardenberg,HHC
+7057,De Treffers,TRE
+7059,Kozakken Boys,KOZ
+7062,SV Meerssen,SV Meerssen
+7065,EVV Echt,EVV
+7068,Bennekom,BEN
+7069,North Florida,UNF
+7072,Black Leopards,BLA
+7075,Cape Town Spurs FC,CTS
+7077,Golden Arrows,ARR
+7079,AmaZulu,AMA
+7080,SuperSport United,SSU
+7081,Kaizer Chiefs,KAI
+7084,Mamelodi Sundowns,MSU
+7085,Orlando Pirates,ORL
+7096,University of Pretoria,UOP
+7099,Polokwane City FC,PCFC
+7100,Cape Town City FC,CTC
+7102,Gamba Osaka,GAM
+7104,Shimizu S-Pulse,SHI
+7105,Oita Trinita,OIT
+7106,Jubilo Iwata,JUB
+7107,Avispa Fukuoka,AVF
+7108,Nagoya Grampus,NAG
+7109,Cerezo Osaka,CER
+7111,JEF United Ichihara-Chiba,JEF
+7112,Kawasaki Frontale,KAW
+7113,Albirex Niigata,ALB
+7114,Sanfrecce Hiroshima,SAN
+7115,Kashima Antlers,KAN
+7116,Yokohama F. Marinos,YOK
+7119,Jeonbuk Hyundai Motors,JHM
+7120,Ulsan HD,ULS
+7123,Pakhtakor,PAK
+7125,Dong Tam Long An,DTLA
+7128,Al Ain,AlN
+7129,Al-Gharafa,ALG
+7131,Al Arabi,ARA
+7134,Al Wahda FC,AWFC
+7135,Al Sadd,ALS
+7137,Arema Indonesia,ARC
+7138,Buriram United,BUR
+7145,Yokohama FC,YFC
+7151,Netherlands,NED
+7155,Chelmsford,CHE
+7156,Maidenhead United,MAID
+7159,King's,KNG
+7162,Basingstoke,Basingstoke
+7165,Edinburgh U,EDU
+7166,Annan Athletic,ANN
+7170,Fraserburgh,FRA
+7206,UD Logroñés,LOG
+7224,Isidro Metapán,MTP
+7225,Alianza FC,ALI
+7226,Águila,AGU
+7229,CD FAS,FAS
+7231,CD Municipal Limeño,LIM
+7232,Luis Ángel Firpo,LAF
+7234,Pérez Zeledón,ZEL
+7237,Puntarenas FC,PUN
+7239,Cartaginés,CAR
+7242,FC Motagua,MOT
+7243,Platense,PLA
+7245,Real España,ESP
+7249,Club Deportivo Marathón,MAR
+7251,Suchitepequez,SUC
+7252,Marquense,MAR
+7253,Antigua GFC,ANT
+7254,Cobán Imperial,COB
+7257,Comunicaciones,COM
+7258,Municipal,MUN
+7259,Xelajú MC,XEL
+7260,Mictlan,MIC
+7261,Zacapa,ZAC
+7264,RW Oberhausen,OBE
+7266,Lugo,LUG
+7268,Chinese Taipei,TPE
+7277,Bahlinger SC 1929,BSC
+7279,Auckland City,ACFC
+7293,Botev Plovdiv,BOT
+7296,Vesoul,VES
+7302,Orihuela,ORI
+7312,Melgar,MGR
+7314,JS Kabylie,JSK
+7318,Toronto FC,TOR
+7320,Eldense,ELD
+7339,Al-Masry,ALM
+7346,Venezuela U20,VEN
+7347,Philippines,PHI
+7348,Laos,LAO
+7349,Vietnam,VIE
+7368,Gambia,GAM
+7369,Atletico Balboa,BAL
+7385,Guaraní,GUA
+7388,Novo Hamburgo,NVH
+7389,São José-RS,SJO
+7391,São Luiz-RS,SLU
+7422,Imbabura,IMB
+7424,FC Khimki,KHI
+7427,Ñublense,ÑUB
+7445,Internacional de Bogotá,BOG
+7465,Sol de América,SDA
+7466,Sportivo Trinidense,CST
+7476,Kashiwa Reysol,KRE
+7477,Vissel Kobe,VIS
+7501,MC Alger,ALG
+7506,Parnahyba,PAR
+7507,Turkmenistan,TKM
+7514,Umm Salal,SAL
+7517,USM Alger,USMA
+7521,Shandong Taishan,SHT
+7522,Bangkok United,BUFC
+7524,Persik Kediri,KED
+7525,Esteghlal FC,EST
+7526,Sepahan,SEP
+7527,Al-Rayyan SC,ALR
+7528,Al-Zawraa,ZAW
+7530,Neftchi Fergana,NEF
+7531,CSA,CSA
+7536,Finland,FIN
+7574,Vannes OC,VAN
+7586,Bray,BRAY
+7587,Galway United FC,GUFC
+7588,St Patrick's Athletic,STP
+7590,Caernarfon,CAE
+7591,Connah's Quay,COQ
+7595,Ballymena,BAL
+7597,Cliftonville,CLF
+7599,Crusaders,CRU
+7601,Sligo Rovers,SLI
+7612,Aberystwyth,ABER
+7632,Atlético-MG,CAM
+7633,Náutico,NAU
+7634,América-RN,ARN
+7635,Sport,SPO
+7640,FC Luzern,FCL
+7648,Konyaspor,KNY
+7656,Caykur Rizespor,CAY
+7657,Guadeloupe,GDL
+7672,FC Lugano,LUG
+7690,Bellinzona,BELL
+7698,Neuchatel Xamax,XAM
+7718,Concarneau,CON
+7719,Rodez Aveyron,AVE
+7720,Angouleme,ANG
+7721,US Quevilly,USQR
+7723,Feignies,FEI
+7725,Amneville,AMN
+7729,Chateaubriant,CHA
+7730,Nimes,NIM
+7732,Dunkerque,DUN
+7733,Bayonne,BAY
+7751,Serbia U21,SRB
+7754,Droylsden,DRLD
+7759,FC Differdange 03,DIF
+7764,Platense,PLA
+7767,Tigre,TIG
+7785,Congo U20,CGO
+7790,New Zealand U20,NZL
+7822,Buducnost Podgorica,BUPO
+7825,Vojvodina,VOJ
+7833,Dinamo Brest,BRE
+7834,BK Häcken,BKH
+7837,Cherno More,CHM
+7845,San Martín (San Juan),SMSJ
+7853,AGF,AGF
+7857,Floriana FC,FLO
+7858,Hamrun Spartans,HAM
+7860,Lyngby Boldklub,LBK
+7868,Angers,ANG
+7869,Boulogne,BOU
+7870,CD Malacateco,MAL
+7878,Dender,DEN
+7879,KV Mechelen,KVM
+7884,Holstein Kiel,KSV
+7885,Victoria,VIT
+7890,TSV Havelse,TSVH
+7891,Eintracht Trier,ET
+7911,TSG Hoffenheim,TSG
+7914,Istanbul Basaksehir,IBFK
+7915,Llaneros FC,LLA
+7922,Jablonec,JABL
+7938,Geylang International FC,GIFC
+7939,Balestier Khalsa FC,BAL
+7944,Orebro SK,ORE
+7949,Stjarnan,STJ
+7957,Police FC,POL
+7962,Ordabasy Shymkent,ORD
+7975,Binh Duong,BDU
+7979,Rayon Sport,RAY
+7998,Tampines Rovers FC,TAM
+8004,Gor Mahia,GOR
+8011,Albirex Niigata FC,ALB
+8016,Persebaya Surabaya,PSS
+8027,PSIS Semarang,PSIS
+8030,Persija,PSJ
+8033,Persita,PST
+8034,Semen Padang,SPFC
+8039,Young Lions,YL
+8040,Lion City Sailors FC,LCS
+8043,Mathare United,MAT
+8045,Ulinzi Stars,ULI
+8050,Nchanga Rangers,NCH
+8051,Forest Rangers,FOR
+8053,Green Buffaloes,BUF
+8054,Power Dynamos,POW
+8055,Kabwe Warriors,KAB
+8057,Konkola Blades,KON
+8061,Zanaco,ZAN
+8062,Red Arrows,RED
+8063,ZESCO United,ZES
+8069,Sloboda Tuzla,SLT
+8070,Velez Mostar,MOS
+8089,Universitatea Craiova,CRA
+8091,Universitatea Cluj,UNCL
+8098,Ruch Chorzow,CHO
+8102,AS Trencin,TRE
+8104,Melipilla,MEL
+8109,América de Cali,AME
+8110,Deportes Concepcion,CON
+8112,PSM Makassar,PSM
+8118,Sønderjyske Fodbold,SON
+8141,Minsk,MIN
+8142,Torpedo Zhodino,TZH
+8151,KF Shkëndija,SHK
+8169,KuPS Kuopio,KUPS
+8170,Kongsvinger,KON
+8180,Gornik Zabrze,GOR
+8186,Coquimbo Unido,COQ
+8217,FC Nasaf,NAS
+8219,TPS,TPS
+8221,IF Brommapojkarna,BRO
+8222,GAIS,GAIS
+8225,Changchun Yatai,YAT
+8235,Jeju United,JEJU
+8239,Tianjin Jinmen Tiger,TIG
+8240,Henan,HEN
+8249,Vikingur Reykjavik,VIK
+8250,Breidablik,BRE
+8254,Tauro FC,TAU
+8265,Highlanders,HIG
+8266,CAPS United,CAPS
+8281,FK Sutjeska,SUT
+8284,Dila Gori,DGO
+8292,PSS Sleman,PSS
+8293,Persib Bandung,SIB
+8304,Hwange,HWA
+8305,KCB,KCB
+8309,Racing Luxembourg,LUX
+8317,Plaza Amador,PA
+8327,Hapoel Kiryat Shmona,HHA
+8329,Bnei Sakhnin,BSA
+8334,Zob-Ahan,ZOB
+8346,Al Ahli,AHL
+8352,Wellington Phoenix,WEL
+8354,Asteras Tripoli,AST
+8357,AEL,AEL
+8363,Al Ettifaq,ETT
+8364,Al Jazira Club,ALJ
+8365,Al Wasl,WAS
+8371,Sharjah,SHA
+8377,Esperance Sportive de Tunis,EST
+8380,Club Sportif Sfaxien,CSS
+8392,Zamalek,ZAM
+8412,Argentina U17,ARG
+8414,South Korea U17,KOR
+8415,France U17,FRA
+8416,Juventud,JUV
+8419,Honduras U17,HON
+8420,Japan U17,JPN
+8422,New Zealand U17,NZL
+8425,Tajikistan U17,TJK
+8427,Tunisia U17,TUN
+8447,Córdoba,COR
+8448,Racing Ferrol,FER
+8451,South Africa U20,RSA
+8454,Canada U17,CAN
+8486,Elinkwijk,ELI
+8487,Be Quick 1887,QUI
+8489,ACV,ACV
+8490,BVV Barendrecht,BVV
+8491,AFC,AFC
+8493,FC Lisse,LIS
+8497,Quick Boys,QBO
+8499,ADO '20,ADO
+8501,UNA,UNA
+8503,Noordwijk,NOO
+8506,Spakenburg,SPK
+8507,Gemert,GEM
+8510,Harkemase Boys,HAR
+8511,RKSV Groene Ster,GRS
+8514,Police Tero,TER
+8519,BG Pathum United,BGPU
+8524,Chonburi FC,CHO
+8525,ES Setif,ESS
+8534,Tusker FC,TUS
+8544,IFK Norrköping,NOR
+8547,IK Sirius,SIR
+8558,Golspie Sutherland,GOS
+8559,Coldstream,COL
+8560,Civil Service Strollers,CSS
+8561,Wigtown & Bladnoch,W&B
+8562,Burntisland Shipyard,BURN
+8564,Newton Stewart,NST
+8565,Linlithgow Rose,LIN
+8566,Rothes,ROT
+8567,Nairn County,NAI
+8569,Hawick Royal Albert,HRA
+8571,Pollok,POL
+8572,Girvan,GIR
+8580,Cal State Bakersfield,CSUB
+8591,Tre Fiori,TREF
+8592,Tre Penne,TREP
+8594,Fiorita,FIO
+8599,Green Bay,GB
+8600,Sierra Leone,SLE
+8601,Comoros,COM
+8602,Guinea-Bissau,GNB
+8609,VVSB,VVSB
+8618,Raja Casablanca,RAJA
+8625,Wydad AC,WYD
+8663,Mongolia,MGL
+8664,Timor-Leste,TLS
+8678,Real Unión Irun,RUN
+8683,Cosenza,COS
+8692,Boluspor,BOL
+8699,Hampton & Richmond,H&R
+8706,Horsham,HOR
+8714,SC Villa,SCV
+8715,Express FC,EXP
+8717,Maroons FC,MAR
+8726,Lipscomb,LIP
+8807,Cacereno,CAC
+8816,AD Union Adarve,ADA
+8830,Terengganu FC,TER
+8831,Perak,PER
+8834,PDRM FC,PDRM
+8835,Kedah,KED
+8841,Istanbulspor,IST
+8896,Churchill Brothers,CHU
+8897,East Bengal FC,EBFC
+8931,Correcaminos UAT,UAT
+8937,Niger,NIG
+8938,Equatorial Guinea,EQG
+8939,Mozambique,MOZ
+8940,Mauritania,MTN
+8941,Chad,CHA
+8942,Anguilla,AIA
+8950,Defensa y Justicia,DYJ
+8961,Coruxo,COR
+8977,Gernika Club,GER
+8991,Caudal Deportivo,CAU
+9009,Rouen,ROU
+9010,Epinal,EPI
+9011,Selongey,SEL
+9017,Avranches,AVR
+9021,Frejus,FRE
+9023,Raon-l'Etape,RAO
+9024,Le Poire SV,PSV
+9028,Rayo Majadahonda,MAJ
+9078,Alanyaspor,ALA
+9104,Pendikspor,PEN
+9136,Tarazona,TAR
+9138,Real Aviles Industrial,AVI
+9141,Don Benito,DON
+9169,Mirassol,MIR
+9204,Osorno,OSO
+9210,TBD,TBD
+9236,Lealtad,LEA
+9249,Consadole Sapporo,CON
+9252,Japan U19,JPN
+9280,Truro City,TRC
+9283,Universidad Católica (Quito),UCA
+9292,Técnico Universitario,TUA
+9303,Maranhao,MAR
+9318,Chapecoense,CHA
+9322,Villarreal B,VLB
+9346,Varese,VAR
+9361,Municipal Liberia,LIB
+9371,Cruz Azul Hidalgo,CAH
+9374,Haro Deportivo,HARO
+9414,Poblense,POB
+9449,Antequera CF,ANT
+9460,Uberlândia,UBE
+9497,Guabirá,GUA
+9531,Portugal,POR
+9553,Teruel,TER
+9577,Hapoel Haifa,HAH
+9655,Al-Shorta SC,SHO
+9657,Piast Gliwice,PIAS
+9658,Lechia Gdansk,GDA
+9659,Slask Wroclaw,WRO
+9681,Concordia Chiajna,CHA
+9682,FC Botosani,BOT
+9693,Pohang Steelers,POH
+9705,Rot-Weiss Essen,RWE
+9707,Fortuna Düsseldorf,F95
+9720,CF Montréal,MTL
+9723,Portland Timbers,POR
+9725,North Carolina FC,NC
+9726,Seattle Sounders FC,SEA
+9727,Vancouver Whitecaps,VAN
+9729,Charleston Battery,CHS
+9739,Aldosivi,ALDO
+9740,Almirante Brown,ALM
+9743,Ferro Carril Oeste,FCO
+9744,Independiente Rivadavia,RIV
+9747,Atletico Rafaela,RAF
+9761,Alianza FC,AFC
+9762,Águilas Doradas,AGD
+9769,Itagüí Leones,LEO
+9770,Tigres FC,TIG
+9773,Patriotas,PAT
+9774,Real Santander,SAN
+9777,England U19,ENG
+9779,Spain U19,ESP
+9780,Italy U19,ITA
+9785,Atlético Tucumán,CAT
+9786,All Boys,ALLB
+9806,Xinabajul,XIN
+9810,Trofense,TRO
+9811,Stromsgodset,STR
+9812,Girona,GIR
+9817,MLS All-Stars,MLS
+9864,Kickers Offenbach,KOF
+9865,FC Carl Zeiss Jena,CZJ
+9867,Preußen Münster,PRM
+9882,Pontedera,PON
+9902,Cerro Largo,CERR
+9903,Racing (Montevideo),RAC
+9941,San Francisco,SFR
+9943,Verdes FC,VFC
+9945,Real Estelí,EST
+9965,ABC,ABC
+9966,Avaí,AVA
+9967,Bahia,BAH
+9968,Brasiliense,BRAS
+9969,Ceará,CEA
+9970,CRB,CRB
+9971,Criciúma,CRI
+9973,Vila Nova,VIL
+9980,Banks O'Dee,BOD
+9983,Jong PSV,JPS
+9984,VV Capelle,CAP
+9987,GVVV,GVVV
+9992,RKVV Westlandia,WES
+9994,Ajax Amateurs,AJAA
+9999,Boston River,BOS
+10000,Deportivo Maldonado,MAL
+10046,Cañuelas,CAN
+10048,Argentino (Rosario),ARG
+10051,Sacachispas,SAC
+10052,Villa San Carlos,VSC
+10053,Fénix,FEN
+10054,Excursionistas,EXC
+10058,San Miguel,SAN
+10060,Barracas Central,BAR
+10061,El Porvenir,ELP
+10064,Villa Dálmine,VIL
+10080,Rubio Ñú,CRN
+10094,UCV FC,UCV
+10096,Yaracuyanos,YAR
+10099,Atlas,ATL
+10100,Central Ballester,BALL
+10101,Centro Español,CESP
+10102,Claypole,CLA
+10103,Dock Sud,DOC
+10105,Ituzaingó,ITU
+10107,Liniers,LIN
+10109,Midland,MID
+10110,Deportivo Paraguayo,DEP
+10111,Puerto Nuevo,PUE
+10114,Victoriano Arenas,CAVA
+10115,Yupanqui,YUP
+10116,Ayacucho FC,AFC
+10122,UTC,UTC
+10124,Venados FC,VEN
+10125,Tijuana,TIJ
+10126,Irapuato,IRA
+10129,Leones Negros,UDG
+10131,Club Jaiba Brava,CJB
+10138,San Marcos de Arica,ARI
+10139,Copiapó,COP
+10141,Fernández Vial,FVI
+10142,Deportes Iquique,CDI
+10143,San Luis,SAN
+10144,Unión La Calera,ULC
+10145,Acassuso,ACA
+10146,Atlanta,ATL
+10147,Brown de Adrogué,BRN
+10148,Central Córdoba (Rosario),CCR
+10149,Colegiales,COL
+10151,Defensores de Belgrano,DEF
+10152,Deportivo Armenio,ARM
+10154,Deportivo Morón,MOR
+10156,Flandria,FLA
+10157,San Telmo,SAN
+10158,Sarmiento (Junín),SARM
+10161,Talleres de Remedios,REM
+10162,Temperley,TEMP
+10163,Tristán Suárez,TRI
+10165,Evesham United,Evesham
+10167,AFC Hornchurch,HOR
+10182,Curzon Ashton,CZN
+10183,AFC Telford United,ATU
+10207,Al Ahly,AHL
+10225,Chauny,CHA
+10232,Vitre,VIT
+10235,Villefranche,VIL
+10265,Bangu,BAN
+10266,Avenida,AVE
+10281,Botafogo-SP,BFC
+10296,Paraguay U20,PAR
+10307,Manta F.C.,MAN
+10309,Jaguares de Córdoba,COR
+10311,Nacional Potosí,POT
+10318,Sport Huancayo,SHO
+10343,Italy U21,ITA
+10357,Atlético Goianiense,AGO
+10374,Patronato,CAP
+10376,Nomme Kalju,KALJ
+10381,Hayes & Yeading,H&Y
+10382,1. FC Magdeburg,FCM
+10385,FC 08 Villingen,VIL
+10387,VfB Lübeck,LUB
+10388,SV Elversberg,ELV
+10397,Kloetinge,KLO
+10408,Quick '20,Q20
+10411,DOVO,DOVO
+10414,FK Qarabag,QAR
+10418,Larissa FC,LAR
+10432,Renate,REN
+10496,Bala Town,BALA
+10525,Brunei Darussalam,BRU
+10528,Central African Republic,CTA
+10529,Guam,GUA
+10532,French Guiana,GUF
+10596,St. Martin,SMN
+10597,Jong Ajax,JAJ
+10600,AFC '34,AFC
+10603,Auchinleck Talbot,AUC
+10605,Bonnyrigg Rose,BON
+10606,Australia U20,AUS
+10615,Egypt U20,EGY
+10618,Excelsior Maassluis,EXM
+10627,Marbella FC,MAR
+10629,Cultural Leonesa,CLE
+10674,TP Mazembe,TPM
+10675,Versailles 78,VER
+10677,Rennes TA,RTA
+10678,Pau,PAU
+10680,Balma,BAL
+10683,Thionville,THI
+10685,Trelissac FC,TRE
+10689,St-Ouen L'Aumone,STO
+10691,Les Herbiers,HER
+10693,Plabennec,PLA
+10739,Philadelphia Union,PHI
+10743,Gimnasia y Tiro (Salta),GYT
+10834,CSKA Sofia,CSKA
+10996,Santamarina,S.M.
+11017,SSV Jahn Regensburg,REG
+11022,KF Laci,LACI
+11121,AD Alcorcón,ADA
+11124,Guayaquil City FC,GCF
+11126,Carpi,CAR
+11137,Virtus Entella,ENT
+11139,Sudtirol,SUD
+11143,Melbourne City FC,MBC
+11149,SV Venray,VEN
+11170,VV Katwijk,VVK
+11171,Dongen,DON
+11177,Beith,BEI
+11199,Swindon Supermarine,SWIN
+11208,FC United of Manchester,FCUM
+11209,Hendon,HEND
+11268,São Bernardo,BER
+11303,Vertou,VER
+11305,Bayeux,BAY
+11312,Martigues,MAR
+11313,Fontenay Foot,FON
+11324,Unión Comercio,UCR
+11336,Krasnodar,FCK
+11337,Colombia,COL
+11399,Panama U17,PAN
+11420,RB Leipzig,RBL
+11421,SC Wiedenbrück 2000,SCW
+11429,Samsunspor,SAM
+11431,Panetolikos,PAN
+11440,FC Milsami,MIL
+11441,UE Santa Coloma,UESC
+11484,CD Guadalajara,GUA
+11485,FC Admira Wacker Modling,ADM
+11487,CD Sabadell,CDS
+11494,Banga,BGA
+11505,Jagiellonia Bialystok,JAG
+11523,Paksi SE,PAK
+11550,Odense Boldklub,OBK
+11551,Lausanne Sports,FCL
+11553,Aris,ARI
+11627,Netherlands U21,NED
+11653,Saudi Arabia U20,KSA
+11667,Celaya,CEL
+11669,Belgium U21,BEL
+11674,Guillermo Brown,GUI
+11676,France U21,FRA
+11677,CD Choloma,CHO
+11678,Curaçao,CUW
+11690,Romania U19,ROU
+11691,Carrick,CAR
+11692,Portugal U21,POR
+11706,Viktoria Plzen,PLZ
+11766,Puerto Rico,PUR
+11808,Sao Tome and Principe,STP
+11812,VV Staphorst,STA
+11813,Zwaluwen '30,ZWAL
+11880,FC Chambly,CHA
+11883,Chantilly,CHA
+11884,Red Star FC 93,RSFC
+11895,Bourg-Peronnas,FBBP
+11913,Chippa United,CHI
+11931,Villa Mitre,VMI
+11942,Douglas Haig,CADH
+11963,Chaco For Ever,CFE
+11972,Gimnasia (Mendoza),GMZ
+11978,Deportivo Maipú,CDM
+11989,Central Córdoba (Santiago del Estero),CTR
+11990,Mitre (Santiago del Estero),MIT
+11991,Sp. Belgrano,SPB
+11993,Central Norte,CNO
+11995,Cusco FC,CFC
+12008,Al Duhail,ALD
+12011,Orlando City SC,ORL
+12030,Rigas Futbola Skola,RFS
+12062,France U20,FRA
+12124,FC Astana,AST
+12146,Flora,FLO
+12207,MFK Ruzomberok,MFK
+12215,Santa Clara,CDSC
+12216,Estoril,EPF
+12271,St Albans City,ALB
+12303,FC Vitebsk,VIT
+12305,Neman Grodno,FNG
+12344,Dinamo Batumi,BAT
+12367,Györi ETO FC,GYR
+12498,Vejle Boldklub,VEJ
+12504,Esbjerg FB,ESBJ
+12585,CD Tudelano,TUD
+12587,Amorebieta,AMO
+12594,UCAM Murcia,MUR
+12597,Burgos,BUR
+12603,Petrolul Ploiesti,PET
+12633,Scotland,SCO
+12634,Wales,WAL
+12698,FC Famalicao,FCF
+12705,GD Chaves,GDC
+12706,Tondela,CDT
+12710,Radnik Bijeljina,RBI
+12934,Gzira United,GZI
+12957,Sablé FC,SAB
+13018,Ludogorets Razgrad,LUD
+13033,Al Fateh,FAT
+13061,Solihull Moors,SOL
+13083,Hapoel Be'er,HBE
+13143,Joinville,JEC
+13150,Nizhny Novgorod,NIZ
+13238,Víkingur,VIK
+13252,Slaven Belupo Koprivnica,SBK
+13294,Wolfsberger,WOL
+13298,Hyde,Hyde
+13310,Cameroon,CMR
+13313,South Africa,RSA
+13317,Marumo Gallants,MAR
+13397,Formartine United,FOR
+13400,Turriff United,TUR
+13450,Waasland-Beveren,WAA
+13481,Metropolitanos,MET
+13582,Dominica,DMA
+13584,St. Vincent and the Grenadines,VIN
+13696,Western Sydney Wanderers FC,WSW
+13783,Anzoátegui FC,ANZ
+13830,C.D.Real Sociedad,CDRS
+13884,AFC Fylde,FYL
+13913,Agropecuario,AGR
+13930,Atlético Independiente (Chivilcoy),CAI
+14074,Comunicaciones,COM
+14075,South Sudan,SSD
+14253,Norway U21,NOR
+14257,SD Logroñés,LOG
+14263,Atlético Baleares,BAL
+14269,Russia U21,RUS
+14290,Israel U21,ISR
+14381,Avenir Foot Lozere,AFL
+14439,Pontarlier,PON
+14445,Dieppe,DIE
+14561,Chinese Taipei,TPE
+14948,Northern Mariana Islands,N. Mariana
+15106,Muangthong United,MTU
+15107,Tractor,TRA
+15114,Cuba U20,CUB
+15360,Chicago Stars FC,CHI
+15362,Portland Thorns FC,POR
+15363,Seattle Reign FC,SEA
+15364,Gotham FC,GFC
+15365,Washington Spirit,WAS
+15366,North Carolina Courage,NC
+15424,Paysandu,PAY
+15502,Audax Rio,RIO
+15515,Shanghai Port FC,SHP
+15557,Oratorio,Oratorio
+15559,Mixto,MIX
+15561,Sousa EC,SEC
+15562,Aguia de Maraba,ADM
+15582,FC Ural Ekaterinburg,URL
+15601,FV Illertissen,ILL
+15682,DVS '33 Ermelo,DVS
+15683,ROHDA Raalte,ROH
+15685,OJC Rosmalen,OJCR
+15710,SSV Ulm 1846,ULM
+15713,FK Kukesi,FKKU
+15719,CD Dragon,CDDR
+15720,Atlético de San Luis,ASL
+15784,Arouca,FCA
+15967,Olot,OLO
+16218,Italy U17,ITA
+16287,Croatia U17,CRO
+16288,United Arab Emirates U17,UAE
+16295,Morocco U17,MAR
+16300,Austria U17,AUT
+16301,Uzbekistan U17,UZB
+16306,Venezuela U17,VEN
+16445,Uruguay U17,URU
+16569,Daventry Town,DAVT
+16577,Biggleswade Town,BIG
+16721,Gibraltar,GIB
+16728,Liverpool U21,LIV
+16735,Neslois,NES
+16785,Lleida,LLE
+16861,Quarterfinal Loser 1,QFL1
+16913,Olympique Marcquois,OLM
+16916,IC Croix,ICC
+16917,La Roche-sur-Yon,LRY
+16925,Bressuire,BRE
+17086,Independiente del Valle,IDV
+17090,Deportivo La Guaira,LGA
+17129,EC Pelotas,ECP
+17131,Caxias do Sul,CAX
+17134,Brasil de Pelotas,BRS
+17176,Mushuc Runa,MUS
+17233,Alebrijes de Oaxaca,OAX
+17313,Cuiabá,CUI
+17317,Botafogo PB,BPB
+17319,Rio Branco FC,RBR
+17325,Nacional de Manaus,NAM
+17326,Ferroviaria,FER
+17332,Lagarto,LAG
+17333,Londrina,LON
+17339,Tombense,TOM
+17346,Houston Dash,HOU
+17349,Berazategui,BER
+17351,Juventud Unida Universitario,JUV
+17352,Estudiantes (Buenos Aires),EST
+17360,Indy Eleven,INDY
+17361,Tampa Bay Rowdies,TBR
+17362,Minnesota United FC,MIN
+17363,Magallanes,MAG
+17364,Barnechea,BAR
+17365,Curicó Unido,UNI
+17370,Atlético FC,AFC
+17371,Bogotá FC,BFC
+17372,Boca Juniors de Cali,BJC
+17373,Barranquilla FC,BFC
+17374,Unión Magdalena,UMA
+17380,Bryant,BRY
+17386,East Tennessee State,ETSU
+17390,Florida Gulf Coast,FGCU
+17392,Houston Christian,HCU
+17393,Howard,HOW
+17407,Omaha,OMA
+17409,Presbyterian,PRES
+17411,Seattle U,SEA
+17412,SIU Edwardsville,SIUE
+17425,Utah Valley,UVU
+17483,Orléans,ORL
+17489,Bremer SV,BRE
+17490,FC Viktoria 1889 Berlin,FVB
+17491,Würzburger Kickers,FWK
+17492,Viktoria Köln,VKO
+17495,FC Arsenal Tula,TULA
+17501,AC Libertas,LIB
+17503,Europa FC,EUR
+17514,Mineros de Zacatecas,MDZ
+17516,CD Guastatoya,GUA
+17519,St. Pölten,SKN
+17520,FC Zorya Luhansk,FCZA
+17523,Iberia,IBE
+17530,Venezia,VEN
+17534,Leganés,LEG
+17544,Antwerp,ANT
+17545,Richmond Kickers,RICH
+17564,Toledo,Toledo
+17565,Zamora CF,ZAM
+17567,Atletico Astorga,AST
+17569,CD Varea,VAR
+17570,Gimnástica Torrelavega,TOR
+17572,Leioa,LEI
+17573,Trival Valderas,TRI
+17579,Texas A&M-Corpus Christi,AMCC
+17580,Gretna 2008,GRE
+17581,Strathspey Thistle,STT
+17582,East Kilbride,KIL
+17590,Abilene Christian,ACU
+17591,UE Cornellà,UEC
+17606,New York City FC,NYC
+17607,Quarterfinal 2 Loser,QFL2
+17621,Anglet Genets,ANG
+17623,US Marseille Endoume,USM
+17629,Quarterfinal 2 Winner,QFW2
+17630,Quarterfinal 3 Winner,QFW3
+17631,Quarterfinal 1 Winner,QFW1
+17632,Quarterfinal 4 Winner,QW4
+17635,Capivariano,CAP
+17637,Ecuador,ECU
+17639,South Korea,KOR
+17640,Spain,ESP
+17641,Switzerland,SUI
+17642,Thailand,THA
+17655,US Lusitanos Saint-Maur,USL
+17657,Club Franciscain,FRA
+17671,Sportivo San Lorenzo,SSL
+17686,Kitchee SC,KIT
+17689,Johor Darul Ta'zim,JDT
+17692,San Martín (Burzaco),BUR
+17693,Argentino de Quilmes,ADQ
+17694,Cambaceres,DEF
+17695,Deportivo Laferrere,LAF
+17696,JJ Urquiza,JJU
+17697,Defensores Unidos,DEF
+17698,Juventud Unida,JUV
+17699,General Lamadrid,LAM
+17700,Argentino de Merlo,ADM
+17701,Deportivo Español,DEP
+17702,Deportivo Riestra,RIE
+17703,Sportivo Italiano,CLU
+17704,Deportivo Merlo,MER
+17705,UAI Urquiza,UAI
+17706,Sportivo Barracas,BAR
+17707,Muñiz,MUN
+17708,Leandro N. Alem,LNA
+17709,Ríver AC,RAC
+17710,Piauí Teresina,PIA
+17713,Jacuipense,JAC
+17715,Maringá,MAR
+17720,Santo André,STA
+17722,Murici,MUR
+17723,São Raimundo-RR,SRA
+17725,Barito Putera,BAR
+17732,Borneo FC,BOR
+17733,Bali United,BALI
+17734,Brunei DPMM FC,DPMM
+17736,Hougang United FC,HOU
+17739,Selangor FC,SEL
+17740,Pahang,PAH
+17751,Real Noroeste,RNO
+17755,Chiangrai United,CHR
+17757,Port FC,PORT
+17759,Nakhon Ratchasima FC,NRC
+17760,Ratchaburi FC,RCH
+17761,Chainat Hornbill,CHA
+17763,Mali U20,MLI
+17792,Abia Warriors,ABIA
+17793,Akwa United,AKWA
+17794,Bayelsa United,BAY
+17795,Rivers United FC,RUFC
+17796,El Kanemi Warriors,EKW
+17797,Rangers International,RAN
+17801,Heartland,HEA
+17802,Kano Pillars,KAN
+17803,Kwara United,KWA
+17804,Lobi Stars,LOB
+17805,Nasarawa United,NAS
+17807,Shooting Stars SC,SHO
+17808,Sunshine Stars,SUN
+17810,Warri Wolves,WAR
+17811,Wikki Tourists,WIK
+17814,San Martín (Tucumán),SAN
+17815,Vietnam,VIE
+17826,Charlotte Independence,CLT
+17827,Pittsburgh Riverhounds,PIT
+17828,Sacramento Republic FC,SAC
+17829,Tacoma Defiance,TAC
+17830,Colorado Springs Switchbacks FC,COS
+17832,Louisville City FC,LOU
+17850,Phoenix Rising FC,PHX
+17851,FC Juárez,JUA
+17855,Skenderbeu Korce,SKE
+17856,Lincoln Red Imps,LRI
+17858,Alashkert FC,ALA
+17859,Balzan FC,BFC
+17861,Progres Niederkorn,PRO
+17862,SJK,SJK
+17865,Brora Rangers,BRO
+17886,Mérida,MER
+17888,CD Laredo,LAR
+17890,CD Ebro,EBRO
+17892,SD Compostela,SDC
+17898,US Sestri Levante,USL
+17939,Juticalpa FC,JUT
+17970,South Africa U17,RSA
+17971,Paraguay U17,PAR
+17972,Australia U17,AUS
+17973,Ecuador U17,ECU
+17974,Mali U17,MLI
+17975,United States U17,USA
+17976,Chile U17,CHI
+17982,USV Hercules,HER
+17985,Longa '30,LON
+17992,Koninklijke HFC,HFC
+17997,Kerala Blasters FC,KER
+17998,Odisha FC,OFC
+18000,Chennaiyin FC,CFC
+18002,Mumbai City FC,MCFC
+18003,FC GOA,FC Goa
+18004,NorthEast United FC,NEU
+18006,Cavalier SC,CAV
+18009,San José State,SJSU
+18010,Grand Canyon,GCU
+18012,Cumbernauld Colts,COLT
+18013,Glasgow University,GLU
+18014,BSC Glasgow,BSC
+18015,Spartans FC,SFC
+18016,Preston Athletic,PRA
+18017,Inverurie Loco Works,ILW
+18018,Kelty Hearts,KEL
+18019,Stirling University,STU
+18020,Hutchison Vale,HUT
+18023,UT Rio Grande Valley,RGV
+18032,Incarnate Word,UIW
+18033,Didcot Town FC,DIDC
+18034,Whitehawk FC,HWK
+18035,Gainsborough Trinity,GAIN
+18036,Barwell FC,BAR
+18064,Racing Besancon,BES
+18066,Annecy,ANN
+18067,Espaly,ESPA
+18068,Saint-Brieuc,STB
+18073,SU Dives-Cabourg,SUDC
+18085,Bourges Foot,BOU
+18101,Hauts Lyonnais,HLY
+18120,Am. du Personnel Municipal Metz,MET
+18126,Ferroviária,FER
+18127,Novorizontino,NOV
+18128,Água Santa,AST
+18134,Portuguesa-RJ,POR
+18153,Comerciantes Unidos,CMU
+18156,Orsomarso SC,OSC
+18159,Miami FC,MIA
+18162,Penang FC,PEN
+18172,Sukhothai FC,SKT
+18181,Plateau United,PLA
+18184,Niger Tornadoes,TOR
+18187,Operário PR,OPE
+18188,Aparecidense,APA
+18190,Galvez,GVZ
+18191,Juazeirense,JUA
+18192,Tocantinopolis,TOC
+18195,Ivinhema,IVI
+18198,Rio Branco (ES),RBAC
+18199,Cangzhou Mighty Lions,CML
+18203,Zhejiang Professional FC,ZHE
+18206,Orlando Pride,ORL
+18209,Colombia U23,COL
+18212,Brazil U23,BRA
+18214,Japan U23,JPN
+18216,Egypt U23,EGY
+18218,Uruguay U23,URU
+18220,Spain U23,ESP
+18221,Morocco,MAR
+18224,New Zealand U23,NZL
+18227,Iraq U23,IRQ
+18232,Argentina U23,ARG
+18243,Sint Maarten,SMA
+18260,Deportivo Madryn,DMA
+18264,Des Moines Menace,DES
+18265,San Antonio FC,SAFC
+18267,FC Cincinnati,CIN
+18268,Chattanooga FC,CHA
+18271,Brave SC,BRV
+18272,Kosovo,KOS
+18278,Jong FC Utrecht,JUT
+18282,FC Eintracht Norderstedt,NORD
+18283,FK Liepaja,FKL
+18284,Güemes,CAG
+18285,Gazovik Orenburg,ORE
+18288,Cardiff MU,CAR
+18304,Netherlands U19,NED
+18305,Germany U19,GER
+18312,South Shields,SOS
+18320,Politehnica Iasi,IASI
+18325,Deportes Valdivia,VAL
+18328,San Martín de Formosa,SMF
+18332,Voluntari,VOL
+18333,FC Olexandriya,FCO
+18334,AE Prat,AEP
+18337,Lorca Deportiva,LOR
+18339,Atlético Sanluqueño CF,SNL
+18340,Atlético Saguntino,SAG
+18342,San Sebastián de los Reyes,SEB
+18355,Mosta FC,MOS
+18357,Kansas State,KSU
+18358,Northern Kentucky,NKU
+18359,Baroka FC,BFC
+18377,TEC VV,TEC
+18379,Achilles Veen,ACV
+18380,FC Rijnvogels,RIJ
+18382,SVV Scheveningen,SCH
+18388,Arenas Club,ARE
+18390,UMass Lowell,UML
+18391,South Carolina Upstate,UPST
+18392,Westfields,WSTF
+18393,Merstham,MER
+18395,Romania,ROU
+18396,Democrata GV,DEM
+18399,URT,URT
+18400,FC Fleury 91,F91
+18402,Drancy,DRA
+18403,Blois Foot 41,BF
+18406,Ivory Coast,CIV
+18413,North Macedonia U21,MKD
+18414,Poland U21,POL
+18415,Slovakia U21,SVK
+18418,Atlanta United FC,ATL
+18420,Katsina United,KAT
+18421,Remo Stars,REM
+18424,Anápolis,ANA
+18428,Brusque,BRUS
+18433,Altos,ALT
+18439,Macará,MAC
+18444,Austria,AUT
+18446,FC Tulsa,TUL
+18448,Real Monarchs SLC,SLC
+18449,Ventura County FC,VCFC
+18450,New York Red Bulls II,NY2
+18451,Portland Timbers2,POR2
+18455,Orange County SC,OCSC
+18457,Sporting Kansas City II,SPKC
+18459,Al Taawoun,TAA
+18460,Eastern SC,ESC
+18461,Persepolis,PRS
+18467,Flamengo U20,FLA
+18520,Votuporanguense S20,VOT
+18597,Hearts of Oak,OAK
+18601,Medeama,MED
+18602,Bechem United,BEC
+18603,Aduana Stars,ADU
+18604,Berekum Chelsea,BCH
+18606,Asante Kotoko,ASA
+18609,Legon Cities,LEG
+18611,Magesi FC,MAG
+18615,Stellenbosch,STE
+18616,Royal AM,ROY
+18618,Bright Stars,BRS
+18621,BUL FC,BUL
+18625,KCCA FC,KCCA
+18628,Vipers SC,VIP
+18630,URA FC,URA
+18639,AFC Leopards,LEO
+18641,Bandari Mtwara,MTW
+18643,Kakamega Homeboyz,KHB
+18644,Kariobangi Sharks,KAR
+18646,Sofapaka,SOF
+18648,Posta Rangers,PRFC
+18652,Ngezi Platinum,NGEZ
+18654,Chicken Inn,INN
+18655,Kariba,KAR
+18658,Triangle,TRI
+18660,Yadah,YAD
+18662,Camioneros,CAM
+18664,Sportivo Las Parejas,SLP
+18665,Mufulira Wanderers,MUF
+18668,Lumwana Radiants,LUM
+18669,Nkana,NKA
+18670,NAPSA Stars,NAP
+18671,Nkwazi,NKW
+18672,Green Eagles,EAG
+18683,Ventura County Fusion,VCF
+18688,Tulsa Athletic,TUL
+18691,Azteca FC,AZT
+18696,Flint City Bucks,FCB
+18699,FC Motown,MOW
+18704,Miami United FC,MIA
+18706,Western Mass Pioneers,WMP
+18716,El Farolito,FAR
+18719,Christos FC,CFC
+18720,SC United Bantams,SCUB
+18721,Red Force,RED
+18732,Madura United FC,MDR
+18734,Bhayangkara Presisi,BHA
+18736,Belgium,BEL
+18738,Vendsyssel,VEN
+18741,Saarbrücken,FCS
+18745,1. FC Schweinfurt 05,S05
+18747,Lüneburger SK Hansa,LSKH
+18748,Jong AZ,JAZ
+18751,St. Joseph's,STJ
+18752,Prishtina,PRI
+18753,Dunav Ruse,DNR
+18754,Zira FK,ZIR
+18762,Guadalupe,GUA
+18765,New Caledonia U17,NCL
+18767,Spain U17,ESP
+18768,Colombia U17,COL
+18772,Bolivia,BOL
+18773,Sepsi Sfantu Gheorghe,SEP
+18774,Brighton & Hove Albion U21,BHA
+18775,Chelsea U21,CHE
+18776,Everton U21,EVE
+18777,Fulham U21,FUL
+18778,Leicester City U21,LEI
+18779,Manchester City U21,MNC
+18781,Newcastle United U21,NEW
+18785,Sunderland U21,SUN
+18787,Tottenham Hotspur U21,TOT
+18789,West Ham U21,WHU
+18794,WSG Swarovski Tirol,WST
+18808,UD San Fernando,UDSF
+18809,UPNFM,UPN
+18811,Naxxar Lions,NAXX
+18814,Lamia,LAM
+18815,FUS Rabat,FUS
+18816,Club Africain,AFR
+18822,Horoya,HOR
+18825,Richards Bay FC,RBFC
+18827,Al Ahli Tripoli,AAT
+18831,Al-Merrikh,ALM
+18832,Al Hilal Omdurman,AHO
+18834,UT Rio Grande Valley,RGV
+18835,FC Zlín,FCZ
+18836,HSV Hoek,HOEK
+18838,SV Blauw Geel '38,SVB
+18841,Mbarara City FC,MBA
+18843,UPDF FC,UPDF
+18844,Real Pilar,PIL
+18846,Caledonian Braves,CAL
+18847,Glenafton Athletic,GLE
+18848,Chile,CHI
+18849,UIC,UIC
+18850,Jamshedpur FC,JFC
+18851,Bengaluru FC,BFC
+18885,Hereford F.C.,HFC
+18889,Croatia,CRO
+18891,Jordan,JOR
+18894,Punjab FC,PFC
+18895,Aizawl FC,AIZ
+18896,Gokulam Kerala FC,GOK
+18898,Shillong Lajong FC,SHL
+18900,Patrocinense,PAT
+18901,Biesheim,BIE
+18906,Le Puy,PUY
+18907,Senlis,SEN
+18908,Stade Briochin,BRI
+18909,Canet Roussillon FC,CRFC
+18958,Floresta,FLO
+18959,Manaus,MAN
+18963,Inter de Limeira,ILI
+18966,LAFC,LAFC
+18967,Cibao FC,CIB
+18968,Waterford,WAT
+18977,Al Ahli SC,ALA
+18982,Negeri Sembilan FC,NEG
+18983,Kuala Lumpur City FC,KLC
+18984,Royal Pari,ROY
+18985,Deportivo Binacional,BIN
+18986,Nashville SC,NSH
+18987,Las Vegas Lights FC,LVL
+18990,Dreams F.C.,DFC
+18991,Eleven Wonders,ELE
+18992,Karela,KAR
+18994,PT Prachuap FC,PRC
+18995,Academia Puerto Cabello,APC
+19000,Orbit College,ORB
+19001,V-Varen Nagasaki,VVN
+19002,Montevideo City Torque,MCT
+19136,Platinum,PLA
+19140,Dynamos,DYN
+19141,Utah Royals,UTA
+19143,Alvarado (Mar del Plata),ALV
+19144,Deportivo Rincón,RIN
+19145,Racing (Córdoba),RCO
+19147,Bulawayo Chiefs,BUL
+19150,Herentals,HER
+19156,Latvia,LVA
+19159,CD Primeiro de Agosto,CPA
+19167,FC Arizona,FCA
+19172,Duluth FC,DUL
+19179,Detroit City FC,DET
+19181,South Georgia Tormenta FC,SGT
+19184,Long Island Rough Riders,LIR
+19194,Colchagua,COL
+19195,Deportes Limache,LIM
+19196,Deportes Linares,LIN
+19197,Deportes Recoleta,REC
+19198,Deportes Santa Cruz,DSC
+19200,General Velásquez,GVE
+19202,Lautaro de Buin,LAU
+19205,Provincial Ovalle,OVA
+19206,San Antonio Unido,SAN
+19208,Türkiye U21,TUR
+19209,Japan U21,JPN
+19212,South Korea U21,KOR
+19213,Scotland U21,SCO
+19215,China PR U21,CHN
+19217,ASEC Mimosas,ASEC
+19220,Djoliba,DJO
+19221,RSB Berkane,RSB
+19222,UD Songo,UDS
+19223,Young Africans,YASC
+19230,Chindia Targoviste,CHI
+19231,Diriangén,DIR
+19232,Norway U19,NOR
+19233,SSV Jeddeloh II,SSV
+19243,Drita Gjilan,DRI
+19244,FC Wacker Innsbruck,INN
+19246,Riga FC,RIG
+19247,Dunajska Streda,DUN
+19248,FC Ilves,FCI
+19250,Petrocub,PET
+19255,Hapoel Hadera,HAD
+19256,OL Lyonnes,LYON
+19257,Manchester City,MNC
+19258,Paris Saint-Germain,PSG
+19261,Havant & Waterlooville,H&W
+19262,Harrogate Town,HAR
+19265,Hermannstadt,HER
+19267,Erzurum BB,ERZ
+19275,Monopoli 1966,MON
+19277,US Pistoiese 1921,PIS
+19280,Round of 16 7 Winner,RD16 W7
+19281,Round of 16 8 Winner,RD16 W8
+19286,North Alabama,UNA
+19288,CD Artistico Navalcarnero,NAV
+19290,Langreo,LAN
+19291,Yeclano Deportivo,YEC
+19292,Mutilvera,MUT
+19293,Ontinyent CF,ONT
+19294,Unionistas de Salamanca,SAL
+19298,TS Galaxy FC,TSG
+19299,Arsenal U21,ARS
+19300,Wolverhampton Wanderers U21,WOL
+19301,St. Johnstone B,STJO
+19302,Aberdeen B,ABER
+19305,Dundee B,DUND
+19306,Hibernian B,HIBS
+19307,Motherwell B,MOTH
+19309,Heart of Midlothian B,HOM
+19311,St Mirren B,STM
+19313,Milwaukee,MILW
+19314,Bonaire,BOE
+19318,Eemdijk,EMK
+19321,RKAV Volendam,RKAV
+19333,California Baptist,CBU
+19340,Macarthur FC,MAC
+19341,Real Kashmir,KAS
+19342,Haringey Borough,HGBO
+19344,Cornell,COR
+19345,Poland,POL
+19348,Croatia U21,CRO
+19349,Romania U21,ROU
+19350,Austria U21,AUT
+19352,Independiente de la Chorrera,CHO
+19386,Saint-Pryvé Saint Hilaire,SPS
+19388,FC Limonest,LIM
+19390,Stade Pontivy,SPO
+19392,Lyon-Duchère,ASLD
+19393,GSI Pontivy,PON
+19398,Bragantino PA,BRG
+19400,Operário MS,OMS
+19405,Birmingham Legion FC,BRM
+19407,El Paso Locomotive FC,ELP
+19408,New Mexico United,NMU
+19409,Memphis 901 FC,MEM
+19410,Loudoun United FC,LOU
+19411,Hartford Athletic,HFD
+19414,Simba SC,SIM
+19415,CS Constantine,CSC
+19417,JS Saoura,JSS
+19425,Always Ready,CAR
+19426,Bendel Insurance FC,BEN
+19432,Alianza Universidad,ALU
+19433,Carlos A. Mannucci,CMA
+19436,Petro de Luanda,PTR
+19437,Otôho d'Oyo,OTO
+19475,Maestro United Zambia,MUZ
+19476,Prison Leopards,PRI
+19579,Atlético Madrid B,ATM2
+19685,Estudiantes de Río Cuarto,AAE
+19960,Uruguay,URU
+19961,Santa Cruz de Natal,SCN
+19962,Castanhal U20,CAS
+19964,Greenville Triumph,GRE
+19965,Catalunya,CAT
+19966,Norway U20,NOR
+19967,Yeovil Town FC,YOV
+19968,Birmingham City,BIR
+19969,Reading,REA
+19970,Chelsea,CHE
+19971,Liverpool,LIV
+19972,Everton,EVE
+19973,Arsenal,ARS
+19974,Bristol City,BRC
+19975,West Ham United,WHU
+19976,Brighton & Hove Albion,BHA
+19978,Manica Diamonds F.C.,MAN
+19979,TelOne F.C.,TEL
+19981,Rengo,REN
+19982,Trasandino,TRA
+19983,AC Colina,COL
+19985,Laredo Heat,LAR
+19987,Little Rock Rangers,LRR
+19995,Forward Madison FC,MAD
+19999,West Chester,WCU
+20000,Chattanooga Red Wolves,CRW
+20003,Republic of Ireland U21,IRL
+20016,Managua,MAN
+20018,Robinhood,ROB
+20019,Sochi,SCH
+20023,SV Atlas Delmenhorst,SVA
+20024,Ararat-Armenia,ARA
+20025,Iberia 1999,IBE
+20026,Forge FC,FOR
+20028,Kauno Zalgiris,ZAL
+20032,Servette,SER
+20036,Deportivo Mixco,DEP
+20038,Penybont FC,PEN
+20039,Larne,LAR
+20041,Umraniyespor,UMR
+20043,Volos NFC,VOL
+20061,Manchester United,MAN
+20062,Tottenham Hotspur,TOT
+20063,Haiti U17,HAI
+20064,Senegal U17,SEN
+20066,Cameroon U17,CMR
+20069,JDR Stars,JDR
+20070,Gaziantep FK,GAZ
+20074,Once Deportivo,ONCE
+20075,Aston Villa U21,AVL
+20077,Manchester United U21,MAN
+20086,Western United,WTU
+20088,Merrimack,MRMK
+20091,Barcelona,BAR
+20092,Juventus,JUV
+20093,Atlético Madrid,ATL
+20094,Spartak Subotica,SUB
+20096,Anderlecht,AND
+20102,FC Minsk,MIN
+20103,Bayern Munich,MUN
+20105,Slavia Prague,SLP
+20107,VfL Wolfsburg,WOB
+20108,Mitrovica,MIT
+20109,Brondby,BRO
+20112,Breidablik,BRE
+20113,Sparta Prague,PRA
+20114,FC Twente,TWE
+20115,St. Pölten,SKN
+20116,Fortuna Hjorring,HJO
+20117,Vllaznia,VLL
+20118,Wakiso Giants,WAK
+20120,Kansanshi Dynamos,KAN
+20121,FC 's-Gravenzande,GRV
+20123,Broxburn,BRO
+20124,Hill of Beath Hawthorn,HOB
+20125,Lochee United,LOC
+20126,Penicuik,PEN
+20174,Hyderabad,HYD
+20177,VV Goes,GOE
+20179,FC Andorra,AND
+20181,Club Atlético Antoniano,CAA
+20187,CF Intercity,CFI
+20189,Melilla CD,MCD
+20198,Maldon & Tiptree,MLD
+20210,Paraguay,PAR
+20213,Chichester City,Chichester City
+20216,San Pédro,FCSP
+20219,FC Nouadhibou,NOU
+20220,Pyramids FC,PYR
+20224,La Nucía,NUC
+20225,Las Rozas CF,ROZ
+20226,Escobedo,ESC
+20227,PD Santa Eulalia,PSE
+20228,Bergantiños,BER
+20229,UD Ibiza,IBI
+20232,Inter Miami CF,MIA
+20266,Petrolina S20,PET
+20272,FC Challans,CHA
+20275,ESA Linas-Montlhery,ELM
+20279,Liga MX All-Stars,LMX
+20280,Melbourne City,MBC
+20281,Brisbane Roar,BRI
+20282,Perth Glory,PER
+20283,Western Sydney ,WSW
+20284,Melbourne Victory ,MBV
+20285,Sydney FC ,SYD
+20286,Adelaide United ,ADE
+20287,Newcastle Jets ,NEW
+20288,Canberra United ,CAN
+20293,Atlético Grau,AGR
+20297,Shelbourne,SHE
+20298,Sabah FC,SAB
+20301,Mjällby AIF,MJA
+20303,Paraguay U23,PAR
+20304,Bolivia U23,BOL
+20305,Peru U23,PER
+20306,Chile U23,CHI
+20307,Venezuela U23,VEN
+20308,Ecuador U23,ECU
+20309,Indiana,IU
+20310,Wisconsin,WIS
+20311,Gonzaga,GONZ
+20312,Santa Clara,SCU
+20313,UCLA,UCLA
+20314,San Diego,USD
+20315,Fairleigh Dickinson,FDU
+20316,Boston College,BC
+20317,Duke,DUKE
+20318,Long Island University,LIU
+20319,Tulsa,TLSA
+20320,Oral Roberts,ORU
+20321,New Mexico,UNM
+20322,Penn State,PSU
+20323,Northwestern,NU
+20324,Western Kentucky,WKU
+20325,St. John's,SJU
+20326,Holy Cross,HC
+20327,SMU,SMU
+20328,Notre Dame,ND
+20329,UConn,CONN
+20330,Saint Peter's,SPU
+20331,Ohio State,OSU
+20332,Marquette,MARQ
+20333,VCU,VCU
+20334,North Carolina,UNC
+20335,UC Riverside,UCR
+20336,Virginia,UVA
+20337,Wake Forest,WAKE
+20338,Portland,PORT
+20339,Creighton,CREI
+20340,Cal State Fullerton,CSUF
+20341,Maryland,MD
+20342,UC Santa Barbara,UCSB
+20343,San Diego State,SDSU
+20344,Saint Louis,SLU
+20345,Richmond,RICH
+20346,Saint Francis,SFPA
+20347,Monmouth,MONM
+20348,Boston University,BU
+20350,Kansas City,KC
+20351,UNC Greensboro,UNCG
+20352,Charlotte,CLT
+20353,Clemson,CLEM
+20354,Longwood,LONG
+20355,Seton Hall,HALL
+20356,Adelphi,ADE
+20357,Quinnipiac,QUIN
+20358,Binghamton,BING
+20359,Saint Joseph's,JOES
+20360,Washington,WASH
+20361,William & Mary,W&M
+20362,Vermont,UVM
+20363,Army,ARMY
+20364,Akron,AKR
+20365,Cleveland State,CLE
+20366,NC State,NCSU
+20367,George Mason,GMU
+20368,South Carolina,SC
+20369,Georgetown,GTWN
+20370,Vanderbilt,VAN
+20372,South Florida,USF
+20373,Charleston,CofC
+20374,Rutgers,RU
+20375,Missouri State,MOST
+20377,UNLV,UNLV
+20378,Duquesne,DUQ
+20379,Loyola Chicago,LUC
+20380,Northeastern,NE
+20381,San Francisco,SF
+20382,West Virginia,WVU
+20383,Old Dominion,ODU
+20384,St Bonaventure,SBU
+20386,Wright State,WRST
+20387,Loyola Marymount,LMU
+20388,Cal State Northridge,CSUN
+20389,Elon,ELON
+20390,Loyola Maryland,L-MD
+20391,UC Irvine,UCI
+20392,Cincinnati,CIN
+20393,Princeton,PRIN
+20394,Memphis,MEM
+20395,UAB,UAB
+20396,Stanford,STAN
+20397,Purdue Fort Wayne,PFW
+20398,Oregon State,ORST
+20399,Lehigh,LEH
+20400,Syracuse,SYR
+20401,Mercer,MER
+20402,DePaul,DEP
+20403,Drake,DRKE
+20405,Louisville,LOU
+20406,Evansville,EVAN
+20408,Gardner-Webb,GWEB
+20409,Virginia Tech,VT
+20410,New Hampshire,UNH
+20411,Massachusetts,MASS
+20412,UNC Wilmington,UNCW
+20413,Bowling Green,BGSU
+20414,Dayton,DAY
+20415,Florida International,FIU
+20416,Alabama A&M,AAMU
+20417,UAlbany,UALB
+20418,Davidson,DAV
+20419,Campbell,CAM
+20420,Temple,TEM
+20421,Oakland,OAK
+20422,Columbia,CLMB
+20423,Belmont,BEL
+20424,Villanova,VILL
+20425,Michigan State,MSU
+20426,Providence,PROV
+20427,Kentucky,UK
+20428,Pennsylvania,PENN
+20429,Florida Atlantic,FAU
+20430,California,CAL
+20431,Manhattan,MAN
+20432,Bucknell,BUCK
+20433,Sacred Heart,SHU
+20434,Mount St. Mary's,MSM
+20435,Yale,YALE
+20436,Xavier,XAV
+20437,San José State,SJSU
+20438,Maine,ME
+20439,Fairfield,FAIR
+20440,Georgia Southern,GASO
+20442,Air Force,AFA
+20443,Georgia State,GAST
+20444,IU Indianapolis,IUIN
+20445,Saint Mary's,SMC
+20446,App State,APP
+20449,Buffalo,BUF
+20450,Delaware,DEL
+20451,Hofstra,HOF
+20452,Towson,TOW
+20453,UMBC,UMBC
+20454,American University,AMER
+20455,Eastern Illinois,EIU
+20456,Denver,DEN
+20457,Robert Morris,RMU
+20458,Drexel,DREX
+20459,Michigan,MICH
+20460,Western Illinois,WIU
+20461,Dartmouth,DART
+20463,Furman,FUR
+20464,Northern Illinois,NIU
+20465,Western Michigan,WMU
+20466,Sacramento State,SAC
+20467,Coastal Carolina,CCU
+20468,Pittsburgh,PITT
+20469,UC Davis,UCD
+20470,Rhode Island,URI
+20472,Butler,BTLR
+20473,Brown,BRWN
+20474,Liberty,LIB
+20475,Cal Poly,CP
+20476,High Point,HPU
+20477,Radford,RAD
+20479,East Carolina,ECU
+20480,La Salle,LAS
+20481,Niagara,NIAG
+20482,Wofford,WOF
+20483,Canisius,CAN
+20484,George Washington,GW
+20486,Marist,MRST
+20487,Siena,SIE
+20488,Stetson,STET
+20489,Lafayette,LAF
+20490,Oklahoma,OU
+20491,Texas A&M,TA&M
+20492,Tennessee,TENN
+20493,Washington State,WSU
+20494,Kansas,KU
+20495,Arkansas,ARK
+20496,Montana,MONT
+20497,Illinois,ILL
+20498,Nebraska,NEB
+20499,Florida,FLA
+20500,Pacific,PAC
+20501,Oklahoma State,OKST
+20502,Miami,MIA
+20503,Arizona,ARIZ
+20504,UCF,UCF
+20505,Florida State,FSU
+20506,Ohio,OHIO
+20507,Colorado College,COLC
+20508,Rice,RICE
+20509,Ole Miss,MISS
+20510,Miami (OH),M-OH
+20511,USC,USC
+20512,Colgate,COLG
+20513,Pepperdine,PEPP
+20514,Harvard,HARV
+20515,Fresno State,FRES
+20516,BYU,BYU
+20517,Texas,TEX
+20518,TCU,TCU
+20519,Purdue,PUR
+20520,Utah,UTAH
+20521,Central Connecticut,CCSU
+20522,Baylor,BAY
+20523,Missouri,MIZ
+20524,Alabama,ALA
+20525,Iowa,IOWA
+20526,Eastern Washington,EWU
+20527,Auburn,AUB
+20528,Colorado,COLO
+20529,Arizona State,ASU
+20530,Hawai'i,HAW
+20531,Boise State,BSU
+20532,Georgia,UGA
+20533,Portland State,PRST
+20534,Long Beach State,LBSU
+20535,Iowa State,ISU
+20536,LSU,LSU
+20537,Mississippi State,MSST
+20538,Oregon,ORE
+20539,Wyoming,WYO
+20540,Texas Tech,TTU
+20541,The Citadel,CIT
+20542,Minnesota,MINN
+20543,Navy,NAVY
+20544,Weber State,WEB
+20545,Western Carolina,WCU
+20546,North Texas,UNT
+20547,UTEP,UTEP
+20548,Valparaiso,VAL
+20549,Mississippi Valley State,MVSU
+20550,Samford,SAM
+20551,Northwestern State,NWST
+20552,Jacksonville,JAX
+20553,Idaho,IDHO
+20554,Fordham,FOR
+20555,Kennesaw State,KENN
+20556,James Madison,JMU
+20557,UTSA,UTSA
+20558,Utah State,USU
+20559,Louisiana,UL
+20562,UNC Asheville,UNCA
+20563,Middle Tennessee,MTSU
+20564,Central Arkansas,CARK
+20565,Nicholls,NICH
+20566,Marshall,MRSH
+20567,Sam Houston,SHSU
+20568,Iona,IONA
+20569,VMI,VMI
+20570,Stony Brook,STBK
+20571,Detroit Mercy,DET
+20572,Illinois State,ILST
+20573,Northern Arizona,NAU
+20574,Winthrop,WIN
+20575,Rider,RIDER
+20576,North Florida,UNF
+20577,Murray State,MUR
+20578,Southern Miss,USM
+20580,Idaho State,IDST
+20581,McNeese,MCN
+20582,Southeast Missouri State,SEMO
+20583,Grambling,GRAM
+20584,Toledo,TOL
+20585,Nevada,NEV
+20586,Cal State Bakersfield,CSUB
+20587,Arkansas State,ARST
+20589,UL Monroe,ULM
+20590,Troy,TROY
+20591,Green Bay,GB
+20592,Morehead State,MORE
+20593,Stephen F. Austin,SFA
+20594,Lipscomb,LIP
+20595,Alabama State,ALST
+20596,Alcorn State,ALSU
+20597,Arkansas-Pine Bluff,UAPB
+20598,Austin Peay,APSU
+20599,Ball State,BALL
+20600,Bryant,BRY
+20601,Central Michigan,CMU
+20602,Charleston Southern,CHSO
+20603,Chattanooga,UTC
+20604,Colorado State,CSU
+20605,Delaware State,DST
+20606,East Tennessee State,ETSU
+20607,Eastern Kentucky,EKU
+20608,Eastern Michigan,EMU
+20609,Florida Gulf Coast,FGCU
+20610,Houston,HOU
+20611,Houston Christian,HCU
+20612,Howard,HOW
+20613,Indiana State,INST
+20614,Jackson State,JKST
+20615,Jacksonville State,JXST
+20616,Kent State,KENT
+20617,Lamar,LAM
+20618,Louisiana Tech,LT
+20619,New Mexico State,NMSU
+20620,North Dakota,UND
+20621,North Dakota State,NDSU
+20622,Northern Colorado,UNCO
+20623,Northern Iowa,UNI
+20624,Omaha,OMA
+20625,Prairie View A&M,PV
+20626,Presbyterian,PRES
+20627,SE Louisiana,SELA
+20628,Seattle U,SEA
+20629,SIU Edwardsville,SIUE
+20630,South Alabama,USA
+20631,South Carolina State,SCST
+20632,South Carolina Upstate,SCUP
+20633,South Dakota,SDAK
+20634,South Dakota State,SDST
+20635,Southern,SOU
+20636,Southern Utah,SUU
+20637,Tennessee Tech,TNTC
+20638,UT Martin,UTM
+20639,Texas Southern,TXSO
+20640,Little Rock,LR
+20641,Utah Valley,UVU
+20642,Wagner,WU
+20643,Youngstown State,YSU
+20644,Texas State,TXST
+20646,Grand Canyon,GCU
+20647,Northern Kentucky,NKU
+20648,UMass Lowell,UML
+20649,Merrimack,MRMK
+20651,Dominican Republic U23,DOM
+20655,Real Santa Cruz,RSC
+20657,Hungry Lions FC,LION
+20664,FC Boulder Harpos,HRP
+20671,Corpus Christi FC,CCFC
+20672,Naples United FC,NAP
+20673,New York Pancyprian Freedoms,NYP
+20678,Vereinigung Erzgebirge,ERZG
+20682,Tanjong Pagar United FC,TPU
+20684,Union Omaha,OMA
+20687,Oakland Roots,OAK
+20688,Michigan Stars,MIC
+20689,LA Force,LAF
+20695,Orense,ORS
+20698,Estonia,EST
+20699,CEOV Operário,CEOV
+20702,Mazatlán FC,MAZ
+20703,Inter D'Escaldes,IDE
+20704,FC Rotor Volgograd,ROT
+20705,Sporting San José,SSJ
+20707,Aston Villa,AVL
+20708,Iskra,ISK
+20709,Gjilani,GJI
+20710,Borac Banja Luka,BBL
+20711,Puskas Akademia,PAK
+20712,FC Noah,NOA
+20713,FK TSC,TSC
+20715,Sumgayit,SUM
+20718,Paide Linnameeskond,PLI
+20720,Tapatío,TAP
+20721,Tepatitlán FC,TEP
+20722,Tlaxcala FC,TLA
+20724,Cancún FC,CAN
+20725,FC Arges,ARG
+20727,Achuapa,ACH
+20728,Leeds United U21,LEE
+20729,Eyupspor,EYU
+20730,1. FC Düren,FCD
+20732,FV Engers 07,FVE
+20735,VSG Altglienicke,VSGA
+20736,Fatih Karagümrük,KAR
+20737,Hatayspor,HAY
+20738,Jong Sparta Rotterdam,JSR
+20740,SC Farense,SCF
+20742,FC Kolos Kovalivka,FCKK
+20745,Flint Town United FC,FTU
+20746,Rayong FC,RYG
+20747,Kings Lynn Town,KLT
+20752,Latte Dolce,LAD
+20753,Gelbison,GEL
+20755,Pineto,PIN
+20761,Bidco United,BID
+20762,Nairobi City Stars,NAI
+20765,Adana Demirspor,ADD
+20766,Indeni,IND
+20768,Tonbridge Angels,TON
+20769,Banbury United,BAN
+20770,Cray Wanderers,CRWD
+20771,Marine,MAR
+20773,Cray Valley Paper Mills,CVPM
+20774,Mohun Bagan Super Giant,MBSG
+20776,Anaitasuna,ANA
+20787,Móstoles,MOS
+20788,Marchamalo,MAR
+20795,Zambia,ZAM
+20796,Ajax Amsterdam,AJA
+20797,PEC Zwolle,PEC
+20798,ADO Den Haag,ADO
+20799,Excelsior,EXC
+20800,Heerenveen,HEE
+20802,PSV Eindhoven,PSV
+20814,Sekhukhune United FC,SEK
+20816,Pretoria Callies,PRE
+20817,Lucena CF,LUC
+20819,AD San Juan,SNJ
+20821,Coria,COR
+20823,Ibiza Islas Pitiusas,IIP
+20824,Llanera,LLA
+20825,Ourense CF,OUR
+20827,Quintanar del Rey,QDR
+20828,Terrassa,TER
+20830,Benfica,BEN
+20835,Servette,SER
+20836,Valerenga,VAL
+20839,Kitara FC,KIT
+20841,Sudeva ,SUD
+20842,Mohammedan SC,MOH
+20843,Hungary U21,HUN
+20844,Slovenia U21,SVN
+20845,Tranent Juniors,TRJ
+20846,Camelon Juniors,CAM
+20847,Dundonald Bluebell,DDB
+20848,Haddington Athletic,HAD
+20849,Jeanfield Swifts,JFS
+20850,Bo'ness United,BON
+20851,Athletic,ACMG
+20852,Pouso Alegre,POU
+20853,CR Belouizdad,CRB
+20854,Teungueth,TEU
+20855,Sampaio Correa RJ,SCFE
+20856,Degerfors IF,DEG
+20860,Al Wehdat,ALW
+20861,Istiklol,IST
+20863,The Cong-Viettel FC,TCV
+20864,Malta,MLT
+20865,Northern Ireland,NIR
+20871,Rumilly Vallières,RUV
+20876,Loon Plage FC,LOO
+20880,Jaraaf,JAR
+20883,Slovakia ,SVK
+20884,Serbia,SRB
+20885,India,IND
+20886,Ukraine,UKR
+20887,Inter de Barinas,HCO
+20889,Independiente Petrolero,CIP
+20890,Real Tomayapo,TOM
+20893,Rio Branco (Venda Nova),RBFC
+20894,Real Brasília,RBS
+20896,Retró,RET
+20897,Porto Velho,PVH
+20898,Cascavel,CSC
+20899,Santa Cruz (RS),STC
+20903,Bellarmine,BELL
+20905,Racing Louisville FC,LOU
+20906,Austin FC,ATX
+20907,Kansas City Current,KC
+20908,Uzbekistan,UZB
+20909,Belarus,BLR
+20910,Utah Tech,UTU
+20912,Al-Quwa Al-Jawiya,AQAJ
+20914,Venezuela,VEN
+20916,Botswana,BOT
+20917,Ethiopia,ETH
+20919,Hungary,HUN
+20920,Bosnia-Herzegovina,BIH
+20921,Slovenia,SVN
+20922,Andorra U21,AND
+20923,Wales U21,WAL
+20924,Gibraltar U21,GIB
+20925,Albania U21,ALB
+20926,Kosovo U21,KVX
+20927,Cyprus U21,CYP
+20928,Bulgaria U21,BUL
+20929,Greece U21,GRE
+20930,Kazakhstan U21,KAZ
+20931,Montenegro U21,MNE
+20932,Luxembourg U21,LUX
+20933,Finland U21,FIN
+20934,Estonia U21,EST
+20935,Moldova U21,MDA
+20936,Azerbaijan U21,AZE
+20937,Armenia U21,ARM
+20938,Latvia U21,LVA
+20939,Malta U21,MLT
+20940,Lithuania U21,LTU
+20941,Northern Ireland U21,NIR
+20943,San Marino U21,SMR
+20944,Faroe Islands U21,FRO
+20945,Bosnia-Herzegovina U21,BIH
+20946,RFC Seraing,SER
+20947,France U23,FRA
+20950,Saudi Arabia U23,KSA
+20951,Ivory Coast U23,CIV
+20956,Georgia U21,GEO
+20965,Guatemala,GUA
+20966,SK Austria Klagenfurt,AKL
+20967,Luxembourg,LUX
+20970,Hapoel Jerusalem,HJE
+20971,Georgia,GEO
+20972,Azerbaijan,AZE
+20973,Türkiye,TUR
+20974,Bulgaria,BUL
+20980,Kaya,KAY
+20981,RWDM,RWDM
+20982,AD Guanacasteca,GUA
+20983,Real Sociedad II,RSO2
+20984,Feyenoord Rotterdam,FEY
+20987,1. FC Lokomotive Leipzig,LOK
+20988,Greifswalder SC,GRE
+20990,Bandirmaspor,Bandirmaspor
+20991,Celtic B,CEL
+20992,Dundee United B,DUN
+20993,Rangers B,RNG
+20995,Vizela,VIZ
+20996,Winterthur,WNT
+20999,Struga,STR
+21000,Llapi,LLA
+21001,Decic,DEC
+21003,Arda,ARD
+21004,Panevezys,PAN
+21005,Raków Czestochowa,RAK
+21006,Al-Muharraq SC,ALM
+21008,Kuwait SC,KSC
+21010,Ahal,AHA
+21017,Lee Man,LEE
+21024,Al-Faisaly SC,ALF
+21027,Ravshan Kulob,RKU
+21029,Altyn Asyr,ALS
+21030,Albania,ALB
+21032,Csíkszereda,CSI
+21033,Crystal Palace U21,PAL
+21035,Charlton Athletic,CHA
+21036,Leicester City,LEI
+21037,Crystal Palace,CRY
+21038,Sheffield United,SHU
+21039,Southampton,SOU
+21040,Blackburn Rovers,BLK
+21041,Huddersfield Town,HUD
+21042,Wolverhampton,WOL
+21043,Oxford United,OXF
+21044,Derby County,DER
+21045,Durham,DUR
+21047,London Bees,LBL
+21048,Burnley,BUR
+21049,Middlesbrough,MID
+21050,Lewes,LEW
+21053,London City Lionesses,LCL
+21054,Watford,WAT
+21055,Billericay Town,BIL
+21057,Leyton Orient,LEY
+21058,West Bromwich Albion,WBA
+21059,Cheltenham Town,CHL
+21060,Sunderland,SUN
+21062,Milton Keynes Dons,MKD
+21063,Plymouth Argyle,PLY
+21064,Portsmouth,POR
+21066,AFC Fylde,FYL
+21068,Ipswich Town,IPS
+21070,Nottingham Forest,FOR
+21071,Gwalia United,GWA
+21072,Stoke City,STK
+21073,Hull City,HUL
+21075,Lincoln City,LIN
+21076,Newcastle United,NEW
+21077,Sheffield FC,SHFC
+21078,Keynsham Town,KEY
+21079,Enfield Town,ENF
+21080,Liverpool Feds,LVF
+21081,Boldmere St. Michael's,BSM
+21082,Stourbridge,STO
+21083,Actonians,ACT
+21086,Chester-le-Street Town,CLS
+21087,Exeter City,EXE
+21089,Maidenhead United,MAI
+21091,Bournemouth,BOU
+21092,C.D. Platense,CDP
+21095,Venda FC,VFC
+21096,Khon Kaen United,KKU
+21097,Nong Bua Pitchaya,NBP
+21101,Southern Illinois,SIU
+21102,NJIT,NJIT
+21103,Trine University,TRI
+21110,UC San Diego,UCSD
+21111,Irvine Meadow XI,IRM
+21112,Tynecastle,TYN
+21113,Dunbar United,DUN
+21114,Cumnock,CUM
+21115,Newtongrange Star,NGS
+21116,Dalkeith Thistle,DKT
+21117,Darvel,DAR
+21118,Dunipace,DUN
+21119,Blackburn United,BLA
+21120,Sauchie Juniors,SAJ
+21121,St Cuthbert Wanderers,SCW
+21123,Bangladesh,BAN
+21124,BK Häcken,BK
+21127,HB Køge,HBK
+21128,Real Madrid,RMA
+21129,Mali,MLI
+21130,Peru,PER
+21131,Talanta,TAL
+21133,Wellington Phoenix,WEL
+21134,Elche,ELC
+21135,AEM,AEM
+21136,Sporting Gijón,RSG
+21137,Alhama,ALH
+21138,Real Oviedo,OVI
+21139,CD Femarguín,CDF
+21140,Granada,GRA
+21143,Córdoba,CRD
+21144,Pozuelo,POZ
+21145,Deportivo,DEP
+21146,La Solana,SOL
+21147,Fundación Albacete,ALB
+21148,Juan Grande,JUA
+21149,FC Badalona,BAD
+21151,Osasuna,OSA
+21152,Racing,RAC
+21154,Espanyol,ESP
+21156,CP Cacereño,CAC
+21157,Pradejón,PRA
+21158,Real Unión Tenerife,RUT
+21160,Málaga,MCF
+21163,Zaragoza,ZAR
+21165,Chicago State,CHST
+21166,Heart of Lions,HOL
+21167,Bibiani Gold Stars,BGS
+21168,Accra Lions,ACC
+21171,Entebbe UPPC,ENT
+21173,FC Liefering,LIE
+21174,SKU Ertl Glas Amstetten,EGA
+21175,Dux Logroño,DUX
+21176,AFC Sudbury,SUD
+21177,Bowers & Pitsea,B&P
+21179,Stratford Town,STT
+21180,Mary Washington,MAR
+21181,Dominican Republic,DOM
+21182,Yate Town,YAT
+21190,CD 6 de Junio,CD6
+21206,Hashtag United,Hashtag United
+21209,Luton Town,LUT
+21210,Durham Cestria,DCL
+21211,Chorley,CHO
+21212,Crewe Alexandra,CREW
+21214,Leeds United,LEE
+21215,Abingdon United,ABI
+21217,Millwall,MIL
+21218,AFC Wimbledon,WIM
+21222,Sutton United,SUT
+21225,Bedford,BED
+21226,Northampton Town,NHT
+21228,Bournemouth Sports,BOUS
+21229,Cheadle Town,CHT
+21230,Bradford City,BRC
+21232,Bridgwater United,BRI
+21233,Queens Park Rangers,QPR
+21234,Bromley,BROM
+21235,London Seaward,LNDS
+21236,Cambridge City,CAM
+21237,Chesham United,CHES
+21238,Cambridge United WFC,CAM
+21239,Ascot United,ASCT
+21240,Doncaster,DON
+21241,Dorking,DRK
+21247,Harrogate Town,HTO
+21248,Solihull Moors,SOL
+21249,Loughborough,LOU
+21250,Shrewsbury Town,SHR
+21251,Lye Town,LYE
+21252,Fulham,FUL
+21253,Worthing,WOR
+21259,Peterborough United,PET
+21261,Stevenage,STE
+21262,Sporting Khalsa,SKH
+21264,Norwich City,NOR
+21268,Knowle,KNO
+21269,AFC Telford United,TEL
+21270,Leafield Athletic,LEA
+21272,Lincoln United,LIN
+21275,Sherborne Town,SBT
+21277,Hashtag United FC,HAS
+21279,South Shields,SSH
+21280,Stockton,STO
+21281,Sutton Coldfield Town,SCTL
+21282,Swindon Town,SWI
+21284,Torquay Utd,TORQ
+21290,CE Europa,CEE
+21291,CS Puertollano,CSP
+21292,Cayón,CAY
+21293,Cristo Atletico,CRI
+21295,Naxara,NAX
+21298,Xerez Deportivo,XER
+21299,Aguilas,AGU
+21300,Charlotte FC,CLT
+21301,Tunisia,TUN
+21302,Algeria,ALG
+21303,ES Thaon,EST
+21306,AS Cannes,ASC
+21307,US Chauvigny,USC
+21309,Saint Denis FC,SDF
+21311,Sreenidi Deccan FC,SRE
+21312,Rajasthan United FC,RAJ
+21313,Sportivo Ameliano,CSA
+21314,ADT,ADT
+21316,General Caballero JLM,GCJ
+21353,Central Valley Fuego FC,CVF
+21354,Northern Colorado Hailstorm FC,NCFC
+21355,Chengdu Rongcheng,CHE
+21356,Saestum,SAE
+21357,Be Quick '28,BQ28
+21358,DSS,DSS
+21359,IJFC,IJFC
+21360,DTS Ede,DTS
+21361,Kyoto Sanga,KYO
+21362,Sagrada Esperança,SAE
+21363,Jwaneng Galaxy,JWG
+21368,First Vienna FC 1894,FVI
+21369,Guarany de Bagé,GDB
+21370,Monterey Bay,MTB
+21371,Villarreal,VIL
+21372,Athletic Club,ATH
+21373,Real Betis,BET
+21374,Valencia,VAL
+21375,Rayo Vallecano,RAY
+21376,Eibar,EIB
+21377,Sporting de Huelva,HUE
+21378,Alavés,ALA
+21379,Universitario de Vinto,UDV
+21380,Hamarkameratene,HAM
+21381,Valencia Mestalla,VAM
+21382,IFK Värnamo,VAR
+21383,Costa Rica EC,CREC
+21384,Azuriz,AZU
+21385,Humaita,HUM
+21386,Nova Venécia,NV
+21387,Maricá,MAR
+21389,Tuna Luso,TLB
+21392,Cumbayá,CMB
+21394,Bavel,BAV
+21395,Faroe Islands,FRO
+21396,Watburgia,WAT
+21401,Fluminense PI,FEC
+21403,Albion FC,ALB
+21416,Northern Virginia FC,NVA
+21418,Brockton FC United,BRK
+21422,Angel City FC,LA
+21423,San Diego Wave FC,SD
+21424,Sevilla,SEV
+21425,Madrid CFF,MCF
+21426,Levante,LEV
+21427,Granadilla Tenerife,GRT
+21428,Real Sociedad,RSO
+21432,Phnom Penh Crown FC,PPC
+21437,Al-Arabi,ALA
+21438,Al-Seeb Club,SEEB
+21446,Al Faisaly,ALF
+21448,Maryland Bobcats FC,MAR
+21457,Deportes Quillón,QUI
+21466,Municipal Salamanca,SAL
+21467,Real San Joaquín,RSJ
+21468,Unión Compañías,UNC
+21471,Flower City Union,FCU
+21476,El Salvador,SLV
+21478,Armenia,ARM
+21479,Kosovo,KOS
+21480,Montenegro,MNE
+21481,Cyprus,CYP
+21482,Moldova,MDA
+21483,Lithuania,LTU
+21484,North Macedonia,MKD
+21485,Kazakhstan,KAZ
+21486,Israel,ISR
+21488,Colombia U19,COL
+21500,Mercedes,MER
+21502,Annagh United,Annagh United
+21506,Wuhan Three Towns,WTT
+21507,Meizhou Hakka,MEI
+21508,Schott,SCH
+21510,Teutonia Ottensen,TTO
+21513,Lohne,LOH
+21516,Sportlust '46,S46
+21517,Maccabi Raina,RAI
+21518,Serbia U19,SRB
+21520,Alianza FC,ALI
+21522,Sporting San Miguelito,SSM
+21526,Ballkani,BAL
+21528,Atlètic Club d'Escaldes,ESC
+21529,Magpies,MAG
+21530,Aris Limassol,ARIS
+21533,Club Atlético La Paz,PAZ
+21534,Durango,DUR
+21537,Monterrey,MON
+21538,Yverdon,YDON
+21539,Fakel Voronezh,VOR
+21540,Austria Lustenau,ALU
+21542,Cape Verde,CPV
+21546,Philippines,PHI
+21548,Hampton,HMP
+21549,Kenya Police,POL
+21550,Atletico Alagoinhas,ATA
+21551,California Baptist,CBUW
+21553,Trem,TREM
+21555,Bellarmine,BELLW
+21556,Chicago State,CHS
+21557,Andorra,AND
+21558,Chile U17,CHI
+21559,New Zealand U17,NZL
+21560,Morocco U17,MAR
+21561,Brazil U17,BRA
+21562,Germany U17,GER
+21563,Nigeria U17,NGA
+21565,United States U17,USA
+21566,Canada U17,CAN
+21567,France U17,FRA
+21568,Mexico U17,MEX
+21569,China PR U17,CHN
+21570,Japan U17,JPN
+21572,Spain U17,ESP
+21573,Colombia U17,COL
+21575,Al-Shamal,ALS
+21577,Lamphun Warriors,LPWR
+21578,FK AS Pardubice,PAR
+21579,Kilmarnock B,KIL
+21581,Casa Pia,CPAC
+21582,Dorking Wanderers,DOR
+21583,Olancho FC,OLA
+21584,Fortuna Sittard,FOR
+21585,Telstar,TEL
+21588,K-League All-Stars,KLS
+21589,RANS Nusantara,RANS
+21590,Persis Solo,PSO
+21591,Dewa United,DEW
+21593,Queens University,QUC
+21595,Sintrense,SINT
+21596,Os Belenenses,OSB
+21597,Oliveira Hospital,OLI
+21599,Espinho,ESP
+21600,FC Caldas,FCC
+21601,Camacha,CAM
+21604,Real Sport Clube,RSC
+21606,Paredes,PAR
+21607,Académico de Viseu,ACV
+21609,Louletano,LOU
+21610,Estrela,EST
+21611,Varzim,VAR
+21613,Alverca,ALV
+21614,Anadia,ANA
+21615,Torreense,TOR
+21616,Fafe,FAFE
+21617,Serpa,SER
+21618,Sporting da Covilhã,SDC
+21620,Castro Daire,CAD
+21622,Mafra,MAF
+21624,Leca,LEC
+21625,Felgueiras 1932,FEL
+21626,Benfica e Castelo Branco,SBCB
+21627,CD Cinfães,CIN
+21628,Oliveirense,OLIV
+21629,UNFP,UNFP
+21631,Bohemians 1905,BOH
+21633,SC Dnipro-1,DNP
+21635,Le Havre AC,HAC
+21636,Guingamp,GUI
+21637,FC Fleury 91,F91
+21638,Montpellier,MON
+21639,Dijon,DIJ
+21640,Paris FC,PFC
+21643,Stade de Reims,REIM
+21645,APS Bomet,APS
+21646,Nsoatreman,NSO
+21647,Samartex,SMR
+21651,Casric Stars,CAS
+21653,Lindenwood,LIN
+21654,East Texas A&M,ETAM
+21655,Unión Viera,UVE
+21656,CE Europa,EUR
+21657,Fundación Tenerife,FTF
+21658,Bizkerre,BZK
+21662,Benburb,BEN
+21663,Kilwinning Rangers,KIL
+21664,Musselburgh Athletic,MUS
+21665,Drumchapel United,DRM
+21666,Western United,WSU
+21667,Queens University,QUC
+21681,Universitario FC,UNI
+21685,Roma,ROMA
+21686,Montalegre,MON
+21687,São João de Ver,SJV
+21692,Bragança,BRAG
+21693,Pevidém,PEV
+21694,Imortal,IMO
+21695,Machico,MAC
+21696,Pero Pinheiro,PIN
+21699,Sertanense,SER
+21700,Vianense,VIA
+21701,Sanjoanense,SAN
+21703,Tirsense,TIR
+21704,Amora,AMO
+21705,St. Thomas,STMN
+21706,Liechtenstein,LIE
+21707,Egypt,EGY
+21708,Bracknell Town,BRT
+21709,Needham Market,NMFC
+21710,Merthyr Town,MER
+21711,Alvechurch,ALV
+21712,Southern Indiana,USl
+21713,Manacor,MNC
+21714,Alfaro,ALF
+21717,Atlético Paso,PASO
+21718,Beasain,BES
+21721,Juventud Torremolinos,TOR
+21722,Manresa,MNR
+21723,Utebo,UTB
+21726,Royston Town,ROY
+21727,Portishead Town,PTL
+21728,Stockport County,STO
+21731,Hackney,HACK
+21734,Worcester City,WORC
+21735,Coventry Sphinx,CSL
+21736,Asfordby,ASFL
+21737,Aylesford,AFL
+21738,Dulwich Hamlet,DHL
+21740,Bowers & Pitsea,B&P
+21741,York City,YORK
+21743,Dartford,DART
+21747,Moneyfields,MFW
+21749,Penrith,PRL
+21751,Dronfield Town,DTL
+21752,Tranmere Rovers,TRN
+21753,Wallsend,WAL
+21761,Roasso Kumamoto,Roasso Kumamoto
+21764,IR Iran,IRN
+21769,La Tamponnaise,LAT
+21772,Lannion,LAN
+21773,Strasbourg Koenigshoffen,SKO
+21799,Ciudad de Bolívar,CDB
+21800,Réal Bamako,RBM
+21801,AS FAR,FAR
+21804,Diables Noirs,DBN
+21805,FC Saint Eloi Lupopo,SEL
+21806,ASKO Kara,ASKO
+21812,St. Louis CITY SC,STL
+21815,UC San Diego,UCSD
+21816,Utah Tech,UTU
+21817,AF Virois,VIR
+21819,Deportivo Garcilaso,GAR
+21821,One Knoxville,KNOX
+21822,Lexington,LEX
+21823,Senegal,SEN
+21824,Papua New Guinea,PNG
+21827,Al Fayha,FAY
+21828,Damac,DAM
+21829,Al Khaleej,KHA
+21830,Al Adalah,ADA
+21831,Al Tai,TAI
+21832,Al Batin,BAT
+21833,Abha,ABH
+21834,Al Raed,RAE
+21835,Al Wehda,WEH
+21843,Libertad (Ecuador),LIB
+21844,Kuching City,KUC
+21845,Kelantan The Real Warriors,KEL
+21846,Grazer AK,GRA
+21848,Jong PSV,JONG
+21849,Angostura FC,ANG
+21850,Rayo Zuliano,ZUL
+21851,LASK Linz Amateure,LLA
+21852,Inter San Francisco,INSF
+21853,Club de Lyon,CDL
+21855,Appalachian FC,APP
+21857,Tennessee Tempo FC,TEN
+21858,Chicago House AC,CHI
+21862,Capo FC,CAPO
+21864,Marcílio Dias,MAR
+21865,Iguatu,IGU
+21869,Savannah Clovers,SAV
+21871,Green Fuel,GRE
+21873,Simba Bhora,SIM
+21888,Amazonas,AMA
+21891,Municipal Puente Alto,MPA
+21893,Chimbarongo,CHI
+21894,Santiago City,SAN
+21896,Comunal Cabrero,COM
+21897,Concón National,CON
+21901,Ferroviário,FER
+21906,San Antonio Unido (SA),SAU
+21909,Nantong Zhiyun,NAN
+21910,Qingdao Hainiu,QIN
+21911,Tanzania,TAN
+21922,Sabah FK,SAB
+21925,Gloria Buzau,GLB
+21926,FC Stade Lausanne-Ouchy,SLO
+21927,Rodina Moscow,ROD
+21931,Morocco U23,MAR
+21932,Saudi Arabia,KSA
+21933,Hvidovre IF,HVI
+21935,FC Gütersloh 2000,FCG
+21943,Egnatia,EGN
+21944,Dukagjini,DUK
+21945,Hegelmann,HEG
+21946,KA Akureyri,KAA
+21947,CSKA 1948 Sofia,UCKA
+21948,FK Auda,AUD
+21949,FC Baltika Kaliningrad,BAL
+21950,FC Blau-WeiÁELinz,BWL
+21951,Union Gurten,UNG
+21953,Loughgall,LOU
+21957,Westfalia Rhynern,WRH
+21959,Nakhon Pathom,NPU
+21960,Uthai Thani FC,UTT
+21961,Jong Almere City,JAC
+21963,Saint-Étienne,ASSE
+21964,Al Hazem,HAZ
+21965,Al Riyadh,RIY
+21966,Al Okhdood,OKH
+21967,Real Cundinamarca,CUN
+21968,Club Deportivo Génesis,GEN
+21969,Kifisia,KIF
+21970,Panserraikos FC,PAN
+21971,Shabana,SHA
+21972,Murang'a Seal FC,MUR
+21973,Mutondo Stars FC,MSFC
+21975,Suffolk University,Suffolk University
+21976,Stonehill,STO
+21977,AZ Alkmaar,AZ
+21978,FC Utrecht,UTR
+21979,Nottingham Forest U21,NFO
+21980,U.S. Pergolettese,PER
+21981,Tarleton State,TAR
+21984,Nations,NAT
+21987,Fuerte San Francisco,FSF
+21988,NEC FC,NEC 
+21989,Upington City,UPI
+21990,Milford FC,MIL
+21991,Central Coast Mariners,CCM
+21994,Al-Nahda Club,ALN
+21999,Dynamic Herb Cebu,DHC
+22001,Hai Phong,HPH
+22009,St Andrew's,STA
+22010,Tayport,TAY
+22012,Getafe,GET
+22013,Viajes Interrias,VIA
+22016,Huesca,HUE
+22017,Balears,BAL
+22019,CF Albacete,ALBA
+22020,Life Pacifc University,Life Pacific
+22021,Jeddah,JED
+22022,Al Qadsiah,QAD
+22023,Al Najma,NAJ
+22024,Al Jabalain,JAB
+22027,Al Ain,AIN
+22028,Al Kholood,KHO
+22029,Al Orobah,ORO
+22031,Indonesia U17,IND
+22033,Burkina Faso U17,BFA
+22034,Lebanon,LIB
+22035,Bhutan,BHU
+22036,Malaysia,MSY
+22038,Hoogeveen,HOO
+22043,Mijas Las Lagunas,MLL
+22044,Chiclana,CHI
+22049,Santurtzi,SAN
+22050,Amarante,AMA
+22051,Atlético CP,ACP
+22052,Malveira,MAL
+22053,Mirandela,MIR
+22054,Olivais e Moscavide,OeMO
+22055,Lusitania,LUS
+22056,Mortágua,MTGA
+22058,1 Dezembro,1DEZ
+22060,Malawi,MWI
+22061,Seychelles,SEY
+22063,AD Marco 09,MC09
+22064,AVS,AVS
+22065,Moncarapachense,MON
+22066,O Elvas,ELV
+22067,Rebordosa,REB
+22068,Vila Meã,VMEA
+22069,Inter Kashi,ITKA
+22070,Delhi FC,DFC
+22071,Namdhari Sports Club,NSC
+22073,SC Lusitânia dos Açores,LUS
+22077,Stade Malien,MAL
+22079,Worksop Town,WRK
+22080,Arosa,ARO
+22081,Atzeneta,ATZ
+22082,Azuaga,AZU
+22083,Barbastro,BAR
+22084,Covadonga,COV
+22088,Egüés,EGU
+22089,Whitby Town,WHI
+22090,Scarborough Athletic,SCA
+22091,Sheppey United,SHE
+22092,Eintracht Frankfurt,EIN
+22093,SK Brann,SKB
+22097,Spennymoor Town,SMT
+22099,Bristol Rovers,BRS
+22100,AFC Portchester,APC
+22101,Coundon Court,CCT
+22104,Rugby Borough,RBH
+22105,Dussindale & Hellesdon,DDH
+22107,Harpenden Town,HPT
+22109,Chatham Town,CHT
+22112,Haringey Borough,HYB
+22113,Halifax FC,HFC
+22114,Leeds Modernians,LMS
+22115,Wroxham,WXH
+22116,Mancunian Unity,MAU
+22117,Marine Academy Plymouth,MAP
+22118,Rotherham United,RHU
+22119,Saltdean United,SDU
+22120,Brentford,BTF
+22123,Chesterfield,CHE
+22125,Wigan Athletic,WGA
+22130,Spokane Velocity FC,SPV
+22137,San Antonio Bulo Bulo,BULO
+22138,US Feurs,USF
+22139,Racing Club de France,RCF
+22142,Itabirito,ITA
+22161,Cavalry FC,CAV
+22162,Moca FC,MOCA
+22163,Västerås SK,VAS
+22164,Rhode Island FC,RHI
+22165,KFUM Oslo,KFUM
+22166,Argentino Monte Maíz,AMM
+22167,Machida Zelvia,ZEL
+22168,Los Chankas,CHAN
+22169,FC Kufstein,FCK
+22170,FC Augsburg II,AUG2
+22171,AS Monaco II,MON2
+22172,Dukla Prague,DUP
+22173,FC Pinzgau Saalfelden,FPS
+22174,GV San José,GVSJ
+22184,Inter Palmira,IPA
+22187,Bay FC,BAY
+22188,FC Eindhoven,EIN
+22189,GA Sampaio,SAMP
+22190,Capital,CAP
+22191,Ji-Paraná FC,PARA
+22192,Itabuna,
+22193,Independente AP,IAP
+22194,Manauara,Manauara
+22195,RKSV Nuenen,NUE
+22196,Saestum II,SVS
+22197,Jong Ajax,AJII
+22198,Qingdao West Coast,QWC
+22199,Shenzhen Xinpengcheng,SHX
+22205,SK Bischofshofen,SKB
+22208,Arenel Movers,ARE
+22209,Chegutu Pirates,CHE
+22210,Puerto Rico,PUR
+22212,Vermont Green,VTG
+22213,FC America CFL Spurs,CFLS
+22214,Austin FC II,AXT
+22215,Foro SC,FORO
+22216,AS Frenzi,FRN
+22217,Chicago Fire FC II,CHI
+22218,Chicago City SC,CCSC
+22219,Asheville City SC,ASH
+22220,Apotheos FC,APO
+22221,Georgia Lions FC,GEO
+22222,Hudson Valley Hammers,HUD
+22223,Minnesota United FC 2,MUFC
+22224,FC Folsom,FOL
+22225,Ballard FC,BAL
+22226,Carolina Core FC,CCFC
+22227,Lubbock Matadors,LUB
+22228,Arizona Monsoon FC,ARI
+22229,Colorado Rapids 2,COL
+22230,Irvine Zeta FC,IRV
+22231,MesoAmerica FC,MESO
+22232,Redlands FC,RED
+22233,Steel City FC,STL
+22234,Crown Legacy FC,CRWN
+22235,South Carolina United Heat,SCUH
+22236,Irvine Zeta FC 2,IRV
+22237,New York City FC II,NYC2
+22238,Bikita Minerals,BIK
+22239,Mali U23,MAL
+22240,Ukraine U23,UKR
+22241,Israel U23,ISR
+22242,Saudi Arabia U21,KSA
+22243,Egypt U21,EGY
+22245,Legua Juniors,
+22246,Marcos Trincado,MTR
+22248,Municipal Mejillones,MEJ
+22249,Imperial Unido,UNI
+22250,Vicente Rosales,VIR
+22251,Ferroviarios Monte Águila,FMA
+22252,Presidente Ibáñez,IBA
+22253,Alas Portuarias,APO
+22254,Deportivo El Lucero,ELL
+22255,Juvenil Seminario,JUV
+22256,Northern Ireland U19,NIR
+22257,Denmark U19,DEN
+22258,Juan Fernández Islands,JUAN
+22259,RB Leipzig U19,
+22260,Constitución Unido,CON
+22261,Glorias Navales,GLO
+22262,Club 11 de Septiembre,SEP
+22263,Norte Unido,NOU
+22264,Barcelona Copiapó,BCO
+22265,Central Norte Antofagasta,CNA
+22266,Uzbekistan U23,UZB
+22267,Guinea U23,GUI
+22268,Indonesia U20,IDN
+22269,Lommel SK,LOM
+22271,Akron Tolyatti,AKT
+22272,1. FC Phönix Lübeck,LUB
+22273,VfV Hildesheim,HILD
+22274,Atletico Lusaka FC,LUS
+22278,Al Safa,SAF
+22279,Al Bukayriyah,BUK
+22280,Al Jandal,JND
+22281,Pafos,PAF
+22282,Corvinul Hunedoara,COR
+22283,Virtus Verona,VVA
+22284,FA Siauliai,FAS
+22285,Isloch Minsk,ISL
+22286,JK Tallinna Kalev,JKTK
+22287,KF Malisheva,KFM
+22288,NK Bravo,NKB
+22289,Tikvesh,TIK
+22290,Mornar,MOR
+22291,UNA Strassen,UNA
+22292,AC Virtus,VIR
+22293,TransINVEST Vilnius,TRA
+22294,Polissya Zhitomir,POZ
+22295,Radnicki 1923,RAD
+22296,Santa Ana F.C.,Santa Ana F.C.
+22297,Excelsior Virton,VIR
+22298,Zeleznicar Pancevo,PAN
+22299,Club Brugge U21,BRU
+22300,Dynamo Makhachkala,DMA
+22301,Briton Ferry,BF
+22302,South Korea U17,KOR
+22303,North Korea U17,PRK
+22304,Dominican Republic U17,DOM
+22305,Ecuador U17,ECU
+22306,Zambia U17,ZAM
+22307,Kenya U17,KEN
+22308,England U17,ENG
+22309,Poland U17,POL
+22310,Dominican,DOM
+22311,Ironi Tiberias,Ironi Tiberias
+22313,Mercyhurst,MERC
+22314,Unirea Slobozia,UNI
+22315,Sportplatz Kuchl,KUC
+22316,Szegad-Csanád,SZC
+22317,Melita FC,MEL
+22318,Zabbar Saint Patrick FC,ZAB
+22319,Le Moyne,LEM
+22320,ASD Torres,TOR
+22321,Bodrum FK,BOD
+22322,SV Austria Salzburg,AUS
+22323,John Brown,JBR
+22325,Athens Kallithea,AKA
+22327,Ikorodu City,IKC
+22328,Nantes,NAN
+22329,Strasbourg,STR
+22330,Cacahuatique,CAC
+22331,Olympiacos U20,OLY
+22332,Kryvbas KR,KRY
+22333,Nice II,NICE
+22335,Lusitano Évora 1911,LGC
+22336,Averett,AVE
+22337,Friends,FRU
+22338,PSBS Biak,PSBS
+22339,Malut United,MAL
+22340,FC Rottach-Egern,ROE
+22341,Young Apostles,YAP
+22342,Vision FC,VFC
+22343,Basake Holy Stars,BHS
+22344,Auckland FC,AUC
+22345,Mara Sugar,MAR
+22346,Guiniguada Apolinario,GUA
+22347,Highbury,HIG
+22348,Durban City,DUR
+22349,Leruma United,LER
+22350,Kruger United,KRU
+22351,Gwangju FC,GWA
+22352,Nam Dinh,NDI
+22353,Al Wakrah,WAK
+22354,Al-Khaldiya SC,ALK
+22355,Al-Hussein SC,ALH
+22356,Lugazi FC,LUG
+22357,Mbale Heroes,MBAL
+22358,Ashland,ASH
+22359,Multnomah University,Multnomah University
+22360,Vietnam U21,Vietnam U21
+22361,Malaysia U20,Malaysia U20
+22362,Uzbekistan U21,Uzbekistan U21
+22363,Rutherglen Glencairn,RUG
+22364,Carluke Rovers,CAR
+22365,Cupar Hearts,CUP
+22366,Bo'ness Athletic,BONE
+22367,Dundee North End,DNE
+22370,Astur CF,AST
+22371,Promesas EDF,PRO
+22372,CD Baztán,BAZ
+22373,Ontiñena CF,ONT
+22374,EF Dolorense,DOL
+22375,Manises CF,MAN
+22376,CD Villamuriel,VIL
+22377,Aurrerá Vitoria,VIT
+22378,San Tirso SD,TIR
+22379,Selaya FC,SEL
+22380,CD Sonseca,SON
+22381,CP Parla Escuela,PAR
+22382,UD San Pedro,PED
+22383,UE Vic,VIC
+22384,CF Sporting de Mahón,MAH
+22385,CD Gévora,GEV
+22386,UD Playas de Sotavento,SOT
+22387,Viterbo University,VIT
+22391,Gondomar,GON
+22392,Lagoa,LAG
+22393,Alcains,ALC
+22394,Os Marialvas,OSM
+22395,Vila Real,VILA
+22396,Atlético dos Arcos,ADA
+22397,SC Maria da Fonte,MDF
+22398,Sandinenses,SAN
+22399,União Santarém,UNS
+22400,Juventude Lajense,LAJ
+22401,Moura,MOU
+22402,Alpendorada,ALP
+22403,Hong Kong,HKG
+22404,Indonesia,IDN
+22405,Singapore,SNG
+22406,Galatasaray,GAL
+22407,Celtic,CEL
+22408,Hammarby IF,HAM
+22409,Winterswijk,Winterswijk
+22410,Kolping Boys,Kolping Boys
+22411,Olivet,OLI
+22413,Tigres UANL,TIG
+22414,Pachuca,PAC
+22415,América,AME
+22416,Guadalajara,GUA
+22417,Tijuana,TIJ
+22418,Alianza FC,ALI
+22419,Vancouver Whitecaps,VAN
+22420,Alajuelense,ALA
+22421,Frazsiers Whip,FRW
+22422,Santa Fe,SFE
+22423,Port Layola,PLA
+22424,Orapa United F.C.,ORA
+22425,Associação Black Bulls,BLA
+22426,C.D. Lunda Sul,LUN
+22427,F.C. Bravos do Maquis,BRA
+22428,Stade d'Abidjan,ABI
+22429,AS Maniema Union,MAU
+22430,CD Extremadura,EXT
+22431,CD Cortes,COR
+22432,CD Cuarte,CUA
+22433,Ejea,EJEA
+22434,CD Estepona,EST
+22435,Jove Español,JES
+22436,UD Lanzarote,LAN
+22437,CD Minera,MIN
+22438,Móstoles URJC,MOS
+22439,Real Ávila,AVI
+22440,Salamanca UDS,SAL
+22441,AFC Sudbury,SUD
+22442,Wythenshawe,WYT
+22443,Bursledon,BUR
+22444,Comets,COM
+22445,Curzon Ashton,CRZ
+22446,Farnham Town,FAR
+22447,Handsworth,HAN
+22448,Nantwich Town,NAN
+22449,Hutton,HUT
+22450,Kidderminster,KMIN
+22451,Port Vale,PVL
+22452,Notts County,NOT
+22453,Penn & Tylers Green,PTG
+22454,Poole Town,PLT
+22455,Preston North End,PNE
+22456,River City,RIV
+22457,Long Itchington,ITC
+22458,Rossington Main,RSM
+22459,Accrington Stanley,AST
+22460,Newport Pagnell Town,NEW
+22461,Saltash United,SLT
+22462,South London,SLN
+22463,St Helens,STH
+22464,Stamford,STF
+22465,Hednesford Town,HED
+22466,Thornaby,THR
+22467,Winchester City Flyers,WIN
+22468,Harborough Town,HAR
+22469,Rushall Olympic,RUSH
+22470,Honduras Women,Honduras Women
+22471,Washington,WWO
+22472,SC Bengaluru,BEN
+22473,Dempo Sports Club,DSC
+22474,Landskrona BoIS,Landskrona BoIS
+22475,Moss FK,MOSS
+22476,US Saint-Philbert-de-Grand-Lieu,SPGL
+22477,Union Saint-Jean FC,USJ
+22478,Association Still-Mutzig,ASM
+22479,RC Saint-Joseph,RCSJ
+22480,FC Bourgoin-Jallieu,BGJL
+22481,Bobigny AC,BAC
+22482,Corte,COR
+22483,GOAL FC,GOAL
+22484,FCSR Haguenau,HAGU
+22485,Sport Athlétique Mérignacais,MERG
+22486,EC Noroeste,NOR
+22487,AE Velo Clube,VELO
+22488,Gibraltar,GIB
+22489,Betim FC,BET
+22490,SC Aymorés,SC Aymorés
+22516,Marmande,MAR
+22517,Deportivo Recoleta,DEP
+22518,Club Atlético Tembetary,CAT
+22519,Real Hope,RHO
+22520,Monsoon,MON
+22521,Sarmiento de La Banda,CAS
+22522,Fagiano Okayama,OKA
+22523,Real Oruro,ORU
+22524,Westchester SC,WCH
+22525,FC Naples,NAP
+22526,AV Alta FC,ALT
+22527,Texoma FC,TEX
+22528,Portland Hearts of Pine,POR
+22529,San Diego FC,SD
+22530,Bryne,BRY
+22531,Kimberley de Mar del Plata,KIM
+22532,Estrella del Sur,EST
+22533,Slavia Prague II,SP2
+22534,Juan Pablo II,JP2
+22535,Vinotinto,Vin
+22536,Yunnan Yukun,YUN
+22537,Dalian Yingbo,DYI
+22538,NAC Breda,NAC
+22539,Ter Leede,TER
+22540,New York Shockers,NYS
+22541,New Jersey Alliance FC,NJA
+22542,Sarasota Paradise,SAR
+22543,Columbus Crew 2,COL
+22544,NY Renegades FC,NYR
+22545,Inter Miami CF II,MIA
+22546,Virginia Dream FC,VIR
+22547,Southern Indiana FC,IND
+22548,Laguna United FC,LAG
+22549,LAFC 2,LAFC
+22550,CD Faialense,FAI
+22551,Harbor City FC,HAR
+22552,Soda City FC,SODA
+22553,FC Cincinnati 2,FCC
+22554,Flatirons FC,FLT
+22555,Washington Athletic Club,WAC
+22556,Barcelona RO,RO
+22557,Capital CF,CC
+22558,Dourados Atlético,DA
+22559,Independência,IND
+22560,Jequié,JEQ
+22561,Maracanã,MAR
+22562,Barcelona BA,BA
+22563,Scottland Mabvuku,SCM
+22564,Kwekwe United,KWE
+22565,MWOS,MWOS
+111140,Mercyhurst,MERC
+122813,Incarnate Word,UIW
+124510,St. Thomas,STMN
+126595,Lindenwood,LIN
+126601,Southern Indiana,USl
+126699,Stonehill,STO
+127922,Le Moyne,LEM
+128250,West Chester,WCHT
+128663,Worthing,WOR
+130232,Brito,BRI
+130864,CSE,CSE
+130868,Concordia,CHIA
+130873,Uniáo TO,TO
+130875,ABB,ABB
+130876,Montenegro U19,MNE
+130877,Patro Eisden Maasmechelen,PEM
+130878,Barcelona U19,BARC
+130879,Denmark U20,DEN
+130880,Metaloglobus,MLB
+130881,Ivory Coast U21,Ivory Coast U21
+130882,Bolivia U17,BOL
+130883,Qatar U17,QAT
+130884,Portugal U17,POR
+130885,Fiji U17,FIF
+130886,Egypt U17,EGY
+130887,El Salvador U17,SLV
+130888,Switzerland U17,SUI
+130889,Saudi Arabia U17,KSA
+130890,Uganda U17,UGA
+130891,Republic of Ireland U17,IRL
+130892,SV Seekirchen,SVS
+130893,Zambia U17,ZAM
+130894,New Haven,NHVN
+130895,New Haven,NHVN
+130896,Morocco U20,MAR
+130897,New Caledonia U20,NCD
+130898,Feyenoord U21,FEY
+130899,Neom SC,NEOM
+130900,Al Jubail,JUB
+130901,Al Zulfi,ZUL
+130902,Italy U17,ITA
+130903,Costa Rica U17,CRC
+130904,Cameroon U17,CMR
+130905,Netherlands U17,NED
+130906,Norway U17,NOR
+130907,Ivory Coast U17,CIV
+130908,Paraguay U17,PAR
+130909,Samoa U17,SAM
+130910,Spring Hill,SPRH
+130911,Our Lady of the Lake,OLLU
+130912,FC Fredericia,FRD
+130913,Hawai'i Pacific,HIPU
+130914,Southwest Minnesota State,SWMS
+130915,Concordia St. Paul,CSP
+130916,Minnesota St Moorhead,MSUM
+130917,Clarke,CKE
+130918,Jamestown,UJ
+130919,West Georgia,WGA
+131206,Hércules,HER
+131207,Petrzalka,PET
+131208,Mines United,MIN
+131209,Montana State-Billings,MSUB
+131210,Chorrillo FC,CFC
+131211,Auburn Montgomery,AUM
+131212,Mississippi College,MSC
+131213,Aurora FC,AUR
+131215,Holy Cross (IN),HCR
+131216,Blackburn,BCKB
+131217,Adrian,ADR
+131218,Hemelingen,HEM
+131219,RSV Eintracht,ENT
+131220,Manchester,MNCH
+131221,Regent,RGNT
+131222,Rose-Hulman,ROH
+131223,Lewis & Clark,Lewis & Clark
+131224,Indiana Tech,INTC
+131225,Madonna,MDNN
+131226,University of Tampa,University of Tampa
+131227,BFC Daugavpils,BFCD
+131228,Araz Naxcivan,AZN
+131229,Spaeri,SPA
+131230,Novi Pazar,NVP
+131232,Regis College,RGIS
+131234,Mount Olive,Mount Olive
+131235,RAAL La Louvière,RLL
+131236,Emory & Henry,EHC
+131237,Mars Hill,MHU
+131238,Delaware Valley,Delaware Valley
+131239,Morningside,MORN
+131240,North American,NAM
+131241,St. Thomas (TX),STT
+131242,Texas A&M-San Antonio,TAMS
+131243,Bob Jones,BOB
+131244,North Greenville,North Greenville
+131245,Quincy,QUI
+131246,Audace Cerignola,CER
+131247,Marywood,MRYW
+131249,Florida Memorial University,Florida Memorial University
+131250,Neumann,Neumann
+131251,Oglethorpe,Ogl
+131253,Anna Maria,Ann
+131255,Congo DR,COD
+131256,Vancouver Rise FC,VAN
+131257,Calgary Wild FC,CAL
+131258,AFC Toronto,TOR
+131259,Montreal Roses FC,MON
+131260,Halifax Tides FC,HAL
+131261,Ottawa Rapid FC,OTT
+131262,Johnson & Wales,Johnson & Wales
+131263,Seton Hill,SHI
+131265,Southern New Hampshire,SNH
+131266,Mount St. Joseph,MOU
+131267,Brandeis,BRN
+131268,OTTAWA,Ott
+131269,Shepherd,SHE
+131270,Saint Mary of the Woods,SAI
+131271,Colorado - Colorado Springs,COL
+131272,Post,POS
+131273,Schreiner,SCH
+131274,Glenville State,GLE
+131275,Fairmont State,FAI
+131276,Truett-McConnell,Tru
+131277,Simon Fraser,SIFR
+131278,Northwest Missouri State,NWMS
+131279,Rockhurst,ROC
+131280,Webber International,WEB
+131282,Génesis PN,GEN
+131283,Southern Nazarene,STN
+131284,Westminster (UT),WMN
+131285,Allen,ALN
+131286,Bluefield State,BLU
+131287,Lincoln (PA),LIN
+131288,Virginia State,VIR
+131289,Ayutthaya United,AYT
+131290,Kanchanaburi Power FC,KCP
+131291,Spalding,SPA
+131292,Hope,Hop
+131293,Immigration FC,IFC
+131294,Melaka FC,MEL
+131295,Internacional Santa Tecla,IST
+131296,Zacatecoluca FC,ZFC
+131297,Lens,LENS
+131298,Marseille,MAR
+131300,West Florida,UWF
+131301,Millikin,MIL
+131302,EDGEWOOD,Edg
+131303,Hanover,HNVR
+131304,PSIM Yogyakarta,PSIM
+131305,Persijap,PER
+131306,New Jersey City,NJC
+131307,Farmingdale State,FDSU
+131308,Graceland University,Graceland University
+131309,Rio Grande,RIO
+131310,Our Lady of the Lake,OLLU
+131311,Virginia State,VST
+131312,Westminster,Westminster
+131313,Edward Waters,EDW
+131314,St. Ambrose,STA
+131315,Asbury,ASB
+131316,St Mary's (TX),STM
+131317,South Carolina-Aiken,SCA
+131318,CHRISTIAN BROTHERS,Chr
+131319,ARCADIA,Arc
+131320,American International,AIC
+131321,Emory & Henry,Emo
+131322,Ferrum,FER
+131323,Warren Wilson,WNWL
+131324,Warner University,Warner University
+131325,Tougaloo,TOU
+131327,Southern Wesleyan,WES
+131328,Talladega College,Talladega College
+131329,Cal State LA,CSLA
+131330,Union (TN),UNI
+131331,Lyon,LYO
+131332,Central Baptist,CBAP
+131333,LSU Shreveport,LSUS
+131334,Harding,HRD
+131335,St. Cloud State,SCS
+131336,South Dakota Mines,SDM
+131338,Embry-Riddle (AZ),EMB
+131339,Western Oregon,WOR
+131341,Trinity Baptist,TRB
+131342,Holy Family,HFA
+131343,Methodist,MET
+131345,LSU Alexandria,LSUA
+131346,Colorado Mesa,MESA
+131347,SK St. Johann,SSJ
+131348,CITY COLLEGE NY,Cit
+131349,PURDUE NORTHWEST,Pur
+131350,Oregon Tech,Oregon Tech
+131351,Texas A&M-International,Texas A&M-International
+131352,Texas Lutheran,TXL
+131353,Barau,BAR
+131354,Kun Khalifat FC,KHAL
+131357,Southern Maine,SME
+131358,South Carolina-Beaufort,SCB
+131360,Westmont,WSMT
+131361,Siwelele,SIW
+131362,BALDWIN WALLACE,Bal
+131363,Hohoe United,HOH
+131364,Swedru All Blacks,SWE
+131365,Phoenix College,PHO
+131366,Union (KY),Union (KY)
+131368,Viterbo,VIT
+131370,Mobile,MOB
+131371,COLORADO SCHOOL OF MINES,Col
+131372,William Penn University,WPU
+131373,Gangwon FC,GAN
+131374,Arkadag FK,AFK
+131375,Cong An Ha Noi,CAHN
+131376,Andijan,AND
+131377,Tai Po FC,TPO
+131378,Nairobi United,NAI
+131379,DEAN,Dea
+131380,CALDWELL,Cal
+131381,Vancouver Rise FC Academy,VAN
+131382,Cornellà,COR
+131383,Olympia Las Rozas,OLY
+131384,Orientación Marítima,OMA
+131385,Real Avilés,AVI
+131386,Sport Extremadura,EXT
+131387,Gomora United,GOM
+131388,Leicesterford City FC,LEI
+131389,Lerumo Lions,LER
+131390,Midlands Wanderers,MID
+131391,The Bees,BEES
+131393,Tenerife,TEN
+131394,Bonnyton Thistle,BONT
+131395,Invergordon FC,INV
+131396,Johnstone Burgh FC,JSB
+131397,HERA United,HERA
+131399,Buhimba United Saints FC,BUS
+131400,Calvary FC,CAL
+131401,BIOLA,Bio
+131402,Atlètic Sant Just,ASJ
+131403,Atlético Calatayud,CAL
+131404,Palma del Río,PAL
+131405,Alberite,ALB
+131406,Textil Escudo,TEX
+131407,Negreira,NEG
+131408,Unión Deportiva Los Garres,DLS
+131409,Getxo,GET
+131410,Sporting Ceuta,CEU
+131411,Betis CF,BET
+131412,Maracena,MAR
+131413,Puerto De Vega,PDV
+131414,Campanario,CAM
+131415,Yuncos,YUN
+131416,CE Sant Jordi,CSJ
+131417,Lourdes,LOU
+131418,Inter de Valdemoro,VAL
+131419,Atlético Melilla,MEL
+131422,Governor's State,Governor's State
+131423,Oud-Heverlee Leuven,OHL
+131424,Florida National University,Florida National University
+131425,ADO '20,ADO
+131426,AZSV ,AZSV
+131427,DCZ '68,DCZ
+131428,De Graafschap,GRA
+131429,FC Groningen,GRO
+131430,Jong Sparta Rotterdam,JSP
+131431,Klarenbeek,KLA
+131432,FC Rijnvogels,RIJ
+131433,Sparta Rotterdam,SPA
+131434,RKVV Velsen,VEL
+131435,Silves,SIL
+131436,Marinhense,MAR
+131437,AD Fornos Algodres,FAL
+131438,Ançã,ANCA
+131439,Celoricense,CEL
+131440,Comércio Indústria,COM
+131441,Portimonense B,POR
+131442,Rebordelo,REB
+131443,Resende,RES
+131444,União Lamas,LAM
+131445,União Nogueirense,NOG
+131446,Vila Caíz,VIL
+131447,Dallas Trinity FC,DAL
+131448,Spokane Zephyr FC,SPK
+131449,Fort Lauderdale United FC,FLA
+131450,DC Power FC,DC
+131451,Lexington SC,LEX
+131452,Brooklyn FC,BKN
+131453,Sporting Jax,JAX
+131454,Carolina Ascent FC,CAR
+131455,Tampa Bay Sun FC,TB
+131456,Krasava,KRA
+131458,RKSV Halsteren,RKSV
+131459,Omonia Aradippou,OMAR
+131460,Akritas Chlorakas,AKR
+131461,Enosis Neon Paralimni,ENP
+131462,Tropezón,TRO
+131463,Alcalá,ALC
+131464,Atlètic Lleida,ATL
+131465,Atlético Tordesillas,TORD
+131466,Cieza,CIE
+131467,Constancia,CON
+131468,La Unión Atlético,LUA
+131469,Puente Genil,PUE
+131470,Reus FC Reddis,REUS
+131471,Roda,RODA
+131472,Sámano,SAM
+131473,Torrent,TOR
+131474,UD Ourense,UDO
+131475,Altrincham,ALTR
+131476,Barking,BAR
+131477,Bolton,BLT
+131478,Corsham Town,CORS
+131479,Forest Green Rovers,FGR
+131480,Gloucester City,GLOU
+131481,Maidstone United,MDST
+131482,Manchester Laces,MNL
+131483,Mansfield Town,MNFD
+131484,Millbrook,MIL
+131485,Oxford City,OXFC
+131486,Ponteland United,PON
+131487,Redditch Borough,REDB
+131489,SJR Worksop,SJR
+131490,University of Nottingham,UNOT
+131491,Wimborne Town,WIM
+131492,Wycombe Wanderers,WYC
+131493,i2i International,I2I
+131494,Macclesfield FC,MFC
+131495,Chatham Town,CHA
+131496,Crusaders,CRU
+131499,Chad,CHA
+131500,SV Poortugaal,SV 
+131549,Singida Black Stars,SIN
+131550,Olympic Safi,SAFI
+131551,Azam FC,AZAM
+131552,Örgryte IS,ÖRG
+131553,United States U21,USA
+131554,TBD Away,TBD Away
+131556,TBD Home,TBD Home
+131559,Inter Santa Maria,ISM
+131560,JUSTICE,Jus
+131561,Kenya,KEN
+131562,Boston Legacy FC,BOS
+131563,Denver Summit FC,DEN
+131564,Primavera SP,PSP
+131565,North EC,NOR
+131567,FC Freyming,FCF
+131568,AS Le Gosier,ASLG
+131569,Les Sables,LS
+131570,FC Périgny,FCDP
+131571,Saint-Cyr Collonges,SCC
+131572,Stade Béthunois,SB
+131573,Arcachon,ARC
+131576,Montreuil FC,MON
+131577,San Juan SN,SJSN
+131578,Sporting JAX,JAX
+131579,Brooklyn FC,BFKC
+131580,Fort Wayne,FOR
+131581,Athletic Club Boise,BOI
+131582,New York Cosmos,COS
+131583,Vancouver FC,VFC
+131584,Atlético Ottawa,OTT
+131585,Defense Force FC,DEF
+131586,Universidad O&M,O&M
+131587,Mount Pleasant FA,MPFA
+131615,Leones de Rosario,LEO
+131618,Wuhan Jiangda,WUH
+131620,AS FAR,FAR
+131621,Corinthians,COR
+131622,Athlone Town,ATH
+131626,Farul Constanta,FAR
+131627,Nordsjaelland,NOR
+131631,Kolos Kovalivka,KOL
+131632,Rosenborg,ROS
+131635,Internazionale,INT
+131638,Ferencvaros,FER
+131639,Sporting CP,SCP
+131642,FC Gintra,GIN
+131643,Austria Vienna,VIE
+131644,ZNK Mura,ZNK
+131645,Dinamo Minsk,DIN
+131646,Quarterfinal 3 Loser,QFL3
+131647,Quarterfinal 4 Loser,QFL4
+131648,SFK 2000,SFK
+131649,SK Sturm Graz,STG
+131650,Young Boys,YB
+131651,Gimnasia Chivilcoy,CHI
+131652,Sportivo Atenas,ATN
+131653,Ceské Budejovice,Ceské Budejovice
+131654,Deportivo Moquegua,MOQ
+131655,FC Cajamarca,CAJ
+131656,Obolon Kyiv,OKFC
+131657,Burkina Faso,BKA
+131658,Thisted FC,Thisted FC
+131659,Independiente Yumbo,YUM
+131660,Michigan Rangers FC,MICH
+131661,San Ramon FC,SAN
+131662,Kalonji Pro Profile,KAL
+131663,Florida Badgers FC,FLO
+131664,SC Vistula Garfield,VIS
+131665,BOHFS St. Louis,BOH
+131666,ASC New Stars,ASC
+131667,Valley 559 FC,VAL
+131668,Ristozi FC,RIS
+131669,Cruizers FC,CRU
+131670,Araguaiana,ARA
+131671,Bare,BAR
+131672,Clube Laguna,LAG
+131673,Porta BA,POR
+131674,Guapore,GUA
+131676,Santa Catarina,SAN
+131677,América SE,AME
+131678,Tirol,TIR
+131679,Primavera MG,PRMG
+131680,Serra Branca,SER
+131681,Maguary PE,MAG
+131682,Monte Roraima,MON
+131683,Vasco da Gama AC,VAC
+131684,IAPE,IAPE
+131685,Pantanal Corumba,PAN
+131686,SC Penedense,PENE
+131687,Porto Vitória FC,PORV
+131688,Central Español Fútbol Club,CEFC
+131701,Mito Hollyhock,MITO
+131702,Leones,LEON
+131703,Sporting Club Delhi,SCD
+131704,Chongqing Tonglianglong,CHO
+131705,Liaoning Tieren,LIA
+131706,Diamond Harbour FC,DHFC
+131707,Chanmari FC,CHA
+131708,Barra FC,BAR
+131712,Canada U20,CAN
+131713,China PR U20,CHN
+131714,Congo DR U20,COD
+131718,Concord,CON
+131719,Delta State,DLST
+131723,Wales U19,WAL
+131725,Grand View,GV
+131734,Algeria U17,ALG
+131735,China U17,CHN
+131736,Cuba U17,CUB
+131737,Greece U17,GRE
+131738,Jamaica U17,JAM
+131739,Montenegro U17,MNE
+131740,Romania U17,ROU
+131741,Serbia U17,SRB
+131742,Tanzania U17,TAN
+131743,Vietnam U17,VIE
+131744,Denmark U17,DEN
+131745,Mozambique U17,MOZ
+131746,Al Diriyah,DIR
+131747,Al Ula,ULA
+131748,Al Anwar,ANW
+131749,Puerto Rico U17,PUR
+131750,Argentina U17,ARG
+131751,Australia U17,AUS
+131752,Venezuela U17,VEN
+131753,West Florida,UWF
+131759,Palestine,PAL
+131762,Fiji,FIJ
+131763,Myanmar,MYA
+131770,CAMDEN TOWN,Cam
+131783,UMECIT FC,UME
+131784,New Caledonia,NCD
+131785,HEBC Hamburg,HEB
+131786,VFB Krieschow,VFBK
+131787,SC St. Tönis,STT
+131788,FC Groningen U21,GRON
+131790,Inter de San Carlos,ISC
+131791,Tunisia U23,TUN
+131792,Yelimay,YEL
+131793,Mondorf-les-Bains,MON
+131794,ML Vitebsk,MLV
+131795,LNZ Cherkasy,LNZ
+131796,FC Atert Bissen,ATB
+131797,AF Elbasani,AFE
+131798,OFK Petrovac,PET
+131799,Vestri,VES
+131800,Aluminij,ALU
+131805,Flora,FLO
+131806,Mgarr United,MGA
+131807,Aktobe,AKT
+131808,Apolonia,APO
+131809,Buducnost Podgorica,POD
+131810,FC Zimbru Chisinau,ZIM
+131811,Wrexham,WXM
+131812,Czarni Sosnowiec,CZA
+131813,FK TSC,TSC
+131814,Feberbache,FEN
+131815,Torreense,TOR
+131816,Skopje,SKO
+131817,SeaSters,SEA
+131818,Hajduk Split,HAJ
+131819,Riga FC,RIG
+131820,Hapoel Jerusalem,HAP
+131821,Rangers,RAN
+131822,Heart of Midlothian,HEA
+131823,Racing Union,RAC
+131824,FC Pyunik,PYU
+131825,HJK Helsinki,HJK
+131826,Omonia Nicosia,OMO
+131827,Metalist 1925 Kharkiv,MET
+131828,Neftchi Baku PFC,NEF
+131829,KI Klaksvik,KLA
+131830,Malmö FF,MAL
+131831,Ludogorets Razgrad,LUD
+131832,Nike Lusso,LUS
+131833,Glentoran,GLE
+131834,PAOK,PAOK
+131835,Deportivo San Pedro,DSP
+131836,Union Brescia,BRE
+131840,St. John Fisher,STJF
+131841,Spartak Myjava,SPA
+131842,Broughty Athletic,BRO
+131843,Creetown,CRE
+131844,Easthouses Lily,EST
+131845,Kirkintilloch Rob Roy,KRK
+131846,Largs Thistle,LAR
+131849,FC Silon Taborsko,FCS
+131851,Renfrew,REN
+131852,Shortlees,SHO
+131853,St. Cadoc's,STC
+131854,Stonehaven,STO
+131855,Troon,TRO
+131856,Tweedmouth,TWD
+131857,Whitletts,WHI
+131858,RC Celta Fortuna,CEL
+131859,Central Washington,CWA
+131860,FC Hradec Králové,FHK
+131861,Radomiak Radom,RAD
+131862,Manila Digger,DIG
+131863,Wieczysta Kraków,WIE
+131864,SK Artis Brno,SAB
+131868,ASK Voitsberg,VOI
+131869,Schwarz-WeiÁEBregenz,SWB
+131873,Floridsdorfer AC,FAC
+131875,Saint-Malo,SAI
+131876,Toulouse,TOU
+131878,Wilmington (OH),WCOH
+131879,Sul Ross State,SUL
+131880,Thomas Jefferson,TJU
+131881,Piratas,PIR
+131882,Concordia (TX),CON
+131883,Yarm & Eaglescliffe FC,YAR
+131884,West Auckland Town FC,WES
+131885,Carlisle City FC,CAR
+131886,Northallerton Town FC,NOR
+131887,Consett AFC,CON
+131888,North Shields,NOR
+131889,Whitley Bay,WHI
+131890,Easington Colliery,EAS
+131891,Birtley Town,BIR
+131892,Bishop Auckland,BIS
+131893,Penrith,PEN
+131894,Bridlington Town,BRI
+131895,Shildon,SHL
+131896,Blyth Town,BLY
+131897,Ashington,ASH
+131898,Horden Community Welfare,HCW
+131899,Marske United,MAR
+131900,Boro Rangers,BOR
+131901,Newcastle Benfield,NEW
+131902,Redcar Town,RED
+131903,Guisborough Town,GUI
+131904,Thornaby,THR
+131905,Crook Town,CRO
+131906,Pickering Town,PIC
+131907,Newton Aycliffe,AYC
+131908,Kendal Town,KEN
+131909,Knaresborough Town,KNA
+131910,Whickham,WHI
+131911,Newcasltle Blue Star ,NBS
+131912,Euxton Villa,EUX
+131913,Ahterton LR,ALR
+131914,1874 Norwich,1874
+131915,Rossington Main,ROS
+131916,Liversedge,LVR
+131917,Penistone Church,PEN
+131918,Horbury Town,HRB
+131919,Golcar United,GOL
+131920,Frickley Athletic,FRI
+131921,Campion,CAM
+131922,Garforth Town,GAR
+131923,West Didsbury & Chorlton,WDC
+131924,Wythenshawe,WYH
+131925,Padiham,PAD
+131926,Abbey Hey,ABB
+131927,Ossett United,OSS
+131928,Worsbrough Bridge Athletic,WOR
+131929,Trafford,TRA
+131930,Litherland Remyca,LIT
+131932,Charnock Richard,CHR
+131933,Thackley,THA
+131934,Albion Sports,ALB
+131935,Clitheroe,CLI
+131936,AFC Liverpool,AFC
+131937,Chadderton,CHA
+131938,Witton Albion,WIT
+131939,North Ferriby,FER
+131940,FC St. Helens,HEL
+131941,Wythenshawe Town,WYT
+131942,Cheadle Town,CHE
+131943,Hallam,HAL
+131944,Irlam,IRL
+131945,Silsden,SIL
+131946,Mossley,MOS
+131947,Ramsbottom United ,RAM
+131948,South Liverpool,SOL
+131949,Nelson,NEL
+131950,Stockport Georgians,STO
+131951,Handsworth,HAN
+131952,Prestwich Keys,PRS
+131953,Runcorn Town,RUN
+131954,Dearne & District,DRN
+131955,Sheffield FC,SHE
+131956,Parkgate,PAR
+131957,Beverley Town,BEV
+131958,Barnoldswick Town,BAR
+131959,Atherton Collieries,ATH
+131960,Tadcaster Albion,TAD
+131961,Glossop North End,GLO
+131962,Keighley Town,KEI
+131963,Longridge Town,LON
+131964,Stourport Swifts,STO
+131965,Hanley Town,HAN
+131966,Pershore Town 88,PER
+131967,Brocton,BRO
+131968,Rugby Borough,RUG
+131969,Sporting Club Inkberrow,SPO
+131970,Tividale,TIV
+131971,Gresley Rovers,GRE
+131972,Boldmere St. Michaels,BOL
+131973,Winsford United,WIN
+131974,Mickleover,MIC
+131975,Guilford,GLFD
+131976,Shifnal Town,SHI
+131977,Clay Cross Town,CLA
+131978,Lye Town,LYE
+131979,Stone Old Alleynians,STO
+131980,Sutton United (Birmingham),SUT
+131981,Coventry Sphinx,COV
+131982,Congleton Town,CON
+131983,AFC Wolverhampton City,WLV
+131984,Romulus,ROM
+131985,Highgate United,HIG
+131986,Newcastle Town,NEW
+131987,Atherstone Town,ATH
+131988,Sutton Coldfield Town,SCT
+131989,Coventry United,COV
+131990,Worcester Raiders,WOR
+131991,Ashby Ivanhoe,ASH
+131992,Hinckley AFC,HIN
+131993,Whitchurch Alport,WCA
+131994,Dudley Town,DUD
+131995,Droitwich Spa,DRT
+131996,Coton Green,CTG
+131997,Knowle,KNO
+131998,Darlaston Town,DAR
+131999,Belper United,BEL
+132000,Bedworth United,BED
+132001,Lutterworth Town,LUT
+132002,Hereford Pegasus,HFP
+132003,Sporting Khalsa,SPK
+132004,Rugby Town,RUG
+132005,Uttoxeter Town,UTT
+132006,Kidsgrove Athletic,KID
+132007,Abbey Hulton Unitefd,AHU
+132008,Blackstones,BLK
+132009,Northampton Sileby Rangers,NSR
+132010,Boston Town,BOS
+132011,Kimberley Miners Welfare,KMW
+132012,Deeping Rangers,DPR
+132013,Barton Town,BRT
+132014,Newark Town,NEW
+132015,Wellingborough Town,WLB
+132016,Grimsby Borough,GRM
+132017,Bourne Town,BRN
+132019,AFC Mansfield,MFD
+132020,Retford United,RTU
+132021,Skegness Town,SKG
+132022,Retford,RET
+132023,Leicester Nirvana,LEI
+132024,Long Eaton United,LEU
+132025,Bottesford Town,BOT
+132026,Aylestone Park,AYL
+132027,Northampton on Chenecks,NOC
+132028,Heanor Town,HEA
+132029,Grantham Town,GRN
+132030,Lincoln United,LIN
+132031,Dynamo Malzenice,MAL
+132032,FC Peterborough,FCP
+132033,Loughborough Students,LOU
+132034,Eastwood Community,ECM
+132035,Desborough Town,DES
+132036,Sherwood Colliery,SHR
+132037,Moulton,MLT
+132038,Woodbridge Town,WBT
+132039,Heacham,HCH
+132040,Wroxham,WRX
+132041,Ipswich Wanderers,IPS
+132042,Ely City,ELY
+132043,March Town United,MTU
+132044,Brighlingsea Regent,BRI
+132045,Haverhill Rovers,HAV
+132046,Halstead Town,HAL
+132047,Eynesbury Rovers,EYN
+132048,Fakenham Town,FAK
+132049,Godmanchester Rovers,GMR
+132050,Newmarket Town,NEW
+132051,Stowmarket Town,STO
+132052,St. Neots Town,NEO
+132053,Dereham Town,DER
+132054,Walsham Le Willows,WAL
+132055,Thetford Town,THT
+132056,Yaxley,YAX
+132057,Kirkley & Pakerfield,KRP
+132058,Little Oakley,OAK
+132059,Mulbarton Wanderers,MUL
+132060,Lakenheath,LAK
+132061,Harleston Town,HAR
+132062,Great Yarmouth Town,GYT
+132063,Brantham Athletic,BRA
+132064,Soham Town Rangers,STR
+132065,Cornard United,CRN
+132066,Downham Town,DWN
+132067,Wisbech Town,WIS
+132068,Saffron Walden Town,SWT
+132069,Harwich & Parkeston,HNP
+132070,Mildenhall Town,MLD
+132071,Baldock Town,BLD
+132072,Kempston Rovers,KMP
+132073,Biggleswade United,BIG
+132074,Woodford Town,WDF
+132075,Harefield United,HAR
+132076,North Greenford United,NGU
+132077,Arlesey Town,ARL
+132078,London Lions,LDN
+132079,Rayners Lane,RAY
+132080,Everett Rovers,EVE
+132081,Kings Langley,KGL
+132082,Soul Tower Hamlets,STH
+132083,Sawbridgeworth Town,SAW
+132084,AFC Welwyn,WEL
+132085,Ilford,ILF
+132086,Dunstable,DUN
+132087,Bedfont Sports Club,BED
+132088,Hilltop,HLT
+132089,Buckhurst Hill,BCK
+132090,Barking,BAR
+132091,Tilbury,TIL
+132092,Wormley Rovers,WOR
+132093,Harpenden Town,HAR
+132094,Witham Town,WIT
+132095,Colney Heath,COL
+132096,Frenford,FRE
+132097,Sporting Bengal United,SBU
+132098,White Ensign,WHI
+132099,Northwood,NRW
+132100,Hutton,HUT
+132101,Leverstock Green,LEV
+132102,Walthamstow,WAL
+132103,Great Wakering Rovers,GWR
+132104,Takeley,TAK
+132105,Romford,ROM
+132106,Barton Rovers,BAR
+132107,Cockfosters,COC
+132108,Potton United,POT
+132109,Hackney Wick,HAC
+132110,West Essex,WES
+132111,Enfield,ENF
+132112,Welwyn Garden City,WGC
+132113,Stotfold,STO
+132114,Basildon United,BAS
+132115,Hullbridge Sports,HUL
+132116,Hadley,HAD
+132117,Clapton Community,CLP
+132118,Benfleet,BEN
+132119,Thornbury Town,THR
+132120,Brislington,BRS
+132121,Ardley United,ARD
+132122,Portishead Town,PRT
+132123,Newport Pagnell Town,NPT
+132124,Marlow,MRL
+132125,North Leigh,NLE
+132126,Amersham Town,AMS
+132127,Easington Sports,EAS
+132128,Mangotsfield United,MAN
+132130,Ashton United,ASH
+132134,FC Van,FC 
+132135,Vora,Vor
+132141,KF Drenica,DRE
+132144,Salisbury FC,SAL
+132146,ReinMeer Aomori,REM
+132150,Malvern Town,MLV
+132151,Magdeburg II,MAG
+132155,Kochi United,KOC
+132160,Hillerod Fodbold,Hil
+132163,Truman State,TRU
+132164,Enfield Town,ENF
+132165,Hartpury,HRT
+132166,Cirencester Town,CIR
+132167,Cribbs,CRB
+132168,Fairford Town,FFD
+132169,Aylesbury United,AYL
+132170,Flackwell Heath,FLC
+132171,Windsor & Eton,WIN
+132172,Bristol Manor Farm,BMF
+132173,Wells City,WEL
+132174,Aylesbury Vale Dynamos,AYL
+132175,Holyport,HLY
+132176,Wallingford & Crowmarsh,WFC
+132177,Roman Glass St. George,RGG
+132178,Hallen,HAL
+132179,Ascot United,ASC
+132180,Clevedon Town,CLE
+132181,Tuffley Rovers,TUF
+132182,Highworth Town,HWT
+132183,Milton Keynes Irish,MKI
+132184,Beaconsfield Town,BEA
+132185,Penn & Tylers Green,PTG
+132186,Kidlington,KID
+132187,Larkhall Athletic,LRK
+132188,Burnham,BRN
+132189,Slimbridge,SLB
+132190,Wokingham Town,WOK
+132191,Corhsam Town,COR
+132192,Binfield,BIN
+132193,Royal Wootton Bassett Town,RWB
+132194,Winslow United,WIN
+132195,Malmesbury Victoria,MLV
+132196,Longlevens,LNG
+132197,Abingdon United,ABD
+132198,Risborough Rangers,RBR
+132199,Reading City,RDC
+132200,Tring Athletic,TRG
+132201,Thatcham Town,TCT
+132202,Cinderford Town,CIN
+132203,Beckenham Town,BKH
+132204,Horley Town,HRL
+132205,AFC Varndeanians,VAR
+132206,Eastbourne Town,EBT
+132207,Petts Wood & Holmesdale,PWH
+132208,Bexhill United,BEX
+132209,East Grinstead Town,EGT
+132210,Guernsey,GRN
+132211,Crowborough Athletic,CRB
+132212,Balham,BAL
+132213,Littlehampton Town,LHT
+132214,Eastbourne United,EBU
+132215,Lancing,LAN
+132216,SE Dons,DON
+132217,Midhurst & Easebourne,MID
+132218,Larkfield & New Hythe,LNH
+132219,Punjab United,PJU
+132220,Seaford Town,SEA
+132221,Horsham YM,HYM
+132222,Peacehaven & Telscombe,PHT
+132223,Virginia Water,VGW
+132224,South Park (Reigate),SPR
+132225,Godalming Town,GOD
+132226,Tunbridge Wells,TUN
+132227,Deal Town,DEA
+132228,Sutton Athletic,SUT
+132229,Erith & Belvedere,ERT
+132230,Billingshurst,BIL
+132231,Cobham,COB
+132232,Fisher,FSH
+132233,Pagham,PAG
+132234,Hollands & Blair,HLB
+132235,Broadbridge Heath,BBH
+132236,AFC Greenwich Borough,AGB
+132237,Wick,WCK
+132238,Camberley Town,CAM
+132239,Crawley Down Gatwick,CDG
+132240,Sheerwater,SWT
+132241,Whitstable Town,WST
+132242,Roffey,ROF
+132243,Raynes Park Vale,RPV
+132244,Kennington,KEN
+132245,Abbey Rangers,ABY
+132246,Forest Row,FRT
+132247,Newhaven,NHV
+132248,Little Common,LCM
+132249,Haywards Heath Town,HHT
+132250,Redhill,RED
+132251,Ashford United,AFU
+132252,Hassocks,HAS
+132253,Sevenoaks Town,SVN
+132254,Bedfont,BED
+132255,Chislehurst Glebe,CHG
+132256,Sutton Common Rovers,SCR
+132257,Phoenix Sports,PHX
+132258,Rusthall,RST
+132259,Knaphill,KNP
+132260,Faversham Town,FST
+132261,Corinthian Casuals,CRC
+132262,Corinthian,COR
+132263,Lingfield,LNG
+132264,Faversham Strike Force,FSF
+132265,Snodland Town,SND
+132266,Epsom & Ewell,EPS
+132267,Chipstead,CHP
+132268,Ashford Town (Middx),ASH
+132269,Bearsted,BRS
+132270,Herne Bay,HRN
+132271,Broadfields United,BRD
+132272,Steyning Town,STY
+132273,Erith Town,ERT
+132274,Westbury United,WST
+132275,Hythe & Dibden,HYT
+132276,Tadley Calleva,TAD
+132277,Bemerton Heath Harlequins,BHH
+132278,Portland United,PRT
+132279,Sturminster Newton United,SNU
+132280,Sherborne Town,SHR
+132281,Baffins Milton Rovers,BMR
+132282,Shepton Mallet,SPM
+132283,Bashley,BSH
+132284,Cowes Sports,COW
+132285,Hamble Club,HAM
+132286,East Cowes Victoria Athletic,ECV
+132287,AFC Stoneham,STH
+132288,Laverstock & Ford,LVS
+132289,Eversley & California,EVC
+132290,Fleet Town,FLT
+132291,Melksham Town,MLK
+132292,Petersfield Town,PTF
+132293,Fareham Town,FRH
+132294,Badshot Lea,LEA
+132295,Brockenhurst,BRK
+132296,Millbrook (Hampshire),MIL
+132297,Bradford Town,BRD
+132298,Devizes Town,DVZ
+132299,Hamworthy Recreation,HAM
+132300,Horndean,HRN
+132301,Hartley Wintney,HRT
+132302,Yateley United,YAT
+132303,Alton,ALT
+132305,Fleetlands,FLT
+132306,Andover New Street,ANS
+132307,Christchurch,CCH
+132308,Bournemouth Poppies,BPP
+132309,Downton,DOW
+132310,Buckland Athletic,BLA
+132311,Barnstaple Town,BRN
+132312,Bovey Tracey,BOV
+132313,Exmouth Town,EXM
+132314,Sidmouth Town,SDM
+132315,Street,STR
+132316,Willand Rovers,WIL
+132317,Wellington AFC,WLL
+132318,Falmouth Town,FLM
+132319,Bideford,BDF
+132320,Saltash United,SLT
+132321,Brixham,BRX
+132322,Ivybridge Town,IVY
+132323,Torpoint Athletic,TOR
+132324,Tavistock,TAV
+132325,St. Blazey,STB
+132326,Liskeard Athletic,LIS
+132327,Bridgwater United,BRD
+132328,Chrobry Glogow,GLO
+132329,Miedz Legnica,MIE
+132330,Holy Family,HFU
+132331,Fisher,FISH
+132333,Winchester City,WIN
+132334,Çorum FK,COR
+132335,Amed SFK,AMED
+132336,AFC Whyteleafe,WHY
+132337,Anstey Nomads,ANS
+132339,Aveley,AVE
+132340,AVRO,AVRO
+132341,Biggleswade FC,BFC
+132342,Bishop's Cleeve,BIS
+132343,Burgess Hill Town,BHT
+132345,Bromsgrove Sporting,BRM
+132346,Brentwood Town,BRW
+132347,Bamber Bridge,BAM
+132348,Basford United,BAS
+132349,Real Bedford,RBF
+132350,Berkhamsted,BER
+132351,Bootle,BOO
+132352,Carlton,Car
+132353,Chertsey Town,CHE
+132354,Chestnut,CHE
+132356,Cleethorpes Town,CLE
+132357,Coleshill Town,COL
+132359,Croydon Athletic,CRO
+132360,FC Kharkiv,KHA
+132362,North Greenville,NGV
+132364,KFC Kamarno,KFC
+132369,Heaton Stannington,HEA
+132370,Morpeth Town,MOR
+132371,Dunston,DUN
+132372,Pontefract Collieries,Pon
+132373,Runcorn Linnets,RUN
+132374,SUNY Maritime,NYMT
+132376,Ghana U17,GHA
+132377,Stocksbridge Park Steels,Sto
+132378,Lower Breck,Low
+132379,Prescot Cables,PRE
+132380,Matlock Town,MAT
+132381,Lichfield City,LIC
+132382,Shepshed Dynamo,SHE
+132383,Belper Town,BEL
+132384,St. Ives Town,STI
+132385,Gorleston,GOR
+132386,Felixstowe & Walton United,FWU
+132387,Ware,War
+132388,Hertford Town,HRT
+132389,Royston Town,Roy
+132390,Potters Bar Town,Pot
+132391,Waltham Abbey,Wal
+132392,Thame United,THM
+132393,Hungerford Town,HUN
+132394,Egham Town,Egh
+132395,Southall,SOU
+132396,Margate,MAR
+132397,Westfield,WES
+132398,Jersey Bulls,JER
+132399,Sittingbourne,SIT
+132400,Moneyfields,MON
+132401,AFC Portchester,POR
+132402,Shaftesbury,SHA
+132403,Tiverton Town,TIV
+132404,Carroll (WI),CRU
+132405,HNK Gorica,HNK
+132407,Real Madrid U19,RMA
+132408,Cal State San Bernardino,Cal State San Bernardino
+132409,The Master's,MAST
+132410,Santiago Wanderers U20,STW
+132411,Northwest University,NWWA
+132413,Hastings United,HST
+132414,Tooting & Mitcham United,TMU
+132415,AFC Rushden & Diamonds,AFC
+132416,Bognor Regis Town,BRT
+132417,Hucknall Town,HNT
+132422,Stal Rzeszów,SRZ
+132423,Leamington,LEA
+132424,Webber International,WINT
+132427,GKS Katowice,KAT
+132429,Kalamata,KAL
+132432,Pogon Grodzisk Mazowiecki,POG
+132434,Paris 13 Atletico,PAR
+132441,Newberry,NEW
+132442,Montreat,MON
+132443,Wayne State,WAY
+132444,OFK Mladost DG,OFK
+132445,CSC Dumbravita,DUM
+132447,Escorpiones Belén,BEL
+132448,CA Independiente Siguatepeque,INDS
+132449,CD Estrella Roja,EST
+132451,Benfica B,BEN
+132471,FK Arsenal Dzyarzhysnk,DZY
+132473,SK Prostejov,SKP
+132475,Vis Pesaro,VIS
+132476,Regent,RGNT
+132477,Lakeland,LKLD
+132478,Saint Xavier,STX
+132480,Inca Aruba,IAR
+132481,Mary Baldwin,MBAL
+132483,Monroe (NY),MON
+132484,Westmont,WMN
+132485,Rogers State,RST
+132486,Manitoba,MAN
+132487,Texas A&M-Victoria,TAMV
+132488,Texas A&M International,TAMI
+132489,Warner,WRNR
+132490,Bushnell,BHL
+132491,Louisiana Christian,LCHR
+132496,FC Sellier & Bellot Vla'im,FCS
+132501,MKS Puszcza Niepoaomice,MKS
+132510,William Peace,WPEA
+132511,Internazionale U23,INT
+132528,FC Leningradets Leningrad Oblast,LLO
+132534,Defiance,DFC
+132538,NK Veres Rivne,NVR
+132545,SC Popesti-Leordei,SC 
+132546,SCM Ramnicu Valcea,SCM
+132550,PFK Ludogorets 1945 Razgrad II,PFK
+132551,Brescia,BRES
+132552,St. Thomas (FL),STFL
+132553,Florida College,FLC
+132556,Mikkelin Palloilijat,MIK
+132561,Koninklijke Lierse SK,KON
+132563,SV Tasmania Berlin,TAS
+132573,Bruk-Bet Termalica Nieciecza,BRU
+132583,SSC Giugliano,GIU
+132597,SR Donaufeld,SRD
+132601,Apollon Limassol,APO
+132602,UC Merced,UCME
+132604,Club NXT,NXT
+132608,Rochester Christian,RCU
+132610,Espoon Palloseura,EPS
+132612,FC Hertha Wels,HEW
+132613,IU Pennsylvania,IUP
+132614,Bluffton,BLF
+132616,FC Reipas Lahti,FRL
+132617,FK Povazska Bystrica,FPB
+132637,Royal Francs Borains,RFB
+132638,FK Uni Iks Labs Minsk,FKU
+132639,NK Nafta 1903 Lendava,NNL
+132644,Navarro College,NAV
+132645,Nelson,NEL
+132648,Saint Leo,STL
+132649,Hutnik Kraków,HUT
+132651,Richland,RICH
+132652,Nebraska Wesleyan,NWU
+132653,Randolph,RDPH
+132654,Eastern Mennonite,EMNU
+132655,Illinois Springfield,UIS
+132656,SUNY Polytechnic,NYPT
+132657,Wartburg,WTBG
+132658,Waynesburg,WAYN
+132659,Ohio Northern,OHNU
+132660,Rutgers-Newark,RUN
+132661,Southern Virginia,SOVA
+132662,Bob Jones,BOBJ
+132663,Johnson & Wales-Charlotte,JWNC
+132664,Greensboro,GRNB
+132665,Maine Fort Kent,UMFK
+132666,Central Baptist,CNTB
+132667,Justice,JUS
+132668,Lethbridge,LTBG
+132669,Eckerd,ECKD
+132670,Webster,WEBS
+132672,Unia Skierniwice,SKI
+132674,FC Basel II,BAS2
+132677,ACV Scandicci,SCA
+132678,CS Afumati,CSA
+132680,ASD San Donato Tavarnelle,SDT
+132691,CS Gloria Bistrita,CGB
+132692,CSM Slatina,CSM
+132702,FC Andranik,FCA
+132704,FC Forli,FOR
+132708,Hertha 03 Zehlendorf,HZE
+132717,Epitsentr Kamianets-Podilskyi,EKP
+132723,Folkestone Invicta FC,FIFC
+132725,Frederiksberg Alliancen 2000,FA2
+132732,HNK Orijent,HNK
+132733,Stockton Town FC,STO
+132739,SV Donau,SVD
+132745,Royal Stockay Saint-Georges-sur-Meuse,STO
+132753,AFC Metalul Buzau,AMB
+132755,Radcliffe FC,RAD
+132756,Leek Town FC,LEK
+132759,Hebburn Town FC,HEB
+132764,Jong KRC Genk,GENK
+132771,Tuskegee,TUSK
+132772,Salgueiros,SAL
+132776,Associacao Naval 1893,NAV
+132777,Walton & Hersham FC,WHFC
+132782,Rapid Vienna II,VIE
+132785,SC Toulon,SCT
+132790,Wiley,WILY
+132796,FK Bukovyna Chernivtsi,FK 
+132801,Wolfsberger AC Amateure,WB2
+132804,RC Deportivo Fabril,FAB
+132813,SD Eibari III,SD 
+132814,Nordic United FC,NUF
+132819,Hanwell Town FC,HAN
+132820,Wydad Sportive de Témara,WYD
+132821,Farnham Town FC,FAR
+132823,United States Sports University,USSU
+132824,ASD Seravezza Pozzi,ASP
+132825,AC Leon Monza e Brianza,LEON
+132826,Real Calepina,CAL
+132827,Omonia 29is Maiou,OMON
+132829,Spalding United,SPU
+132830,AD Cultura Correlha,COR
+132831,ACDR Lamelas,LAM
+132832,AD Fazendense,FAZ
+132833,AD Macao,MAC
+132834,AD Ovarense,OVA
+132835,AD Nogueirense,NOG
+132836,CCRD Mocarriense,CCR
+132837,CD Portalegrense 1925,CDP
+132838,Santo Antonio,ANT
+132839,Clube Olimpico do Montijo,COM
+132840,NK Dubrava Zagreb,ZAG
+132842,CD de Pacos de Brandao,BRA
+132843,Clube Recreativo O Grandolense,CRG
+132844,Ermesinde,ERM
+132845,CF OS Gavionesnses,GAV
+132846,FC Maia Lidador,LID
+132847,AC Fundao,FUN
+132848,Barreiro SC,BAR
+132849,Vitoria Sernache,SER
+132850,Sao Roque,ROQ
+132851,Minas de Argozelo,MDA
+132852,Nazarenos,NAZ
+132853,Fayal Sport Club,FSC
+132854,Florgrade,FLO
+132856,Bombarralense,BOM
+132857,Sourense,SOU
+132858,Vila Pouca,VPO
+132859,Portel,POR
+132860,Messejanense,MES
+132861,Regua,REG
+132862,Viana Alentejo,ALE
+132863,Madalena,MAD
+132864,Castrense,CAS
+132865,Uniao Montemor,MON
+132866,Vinhais,VIN
+132867,Ferreiras,FER
+132868,Guarda,GUA
+132869,Ginásio Figueirense,GIF
+132870,Pombal,POM
+132872,Vado FC,VAD
+132878,MOUNT ROYAL,Mount Royal
+132880,AFAD Plateau,AFA
+132881,AS PSI,PSI
+132882,East End Lions,EEL
+132883,ZED FC,ZED
+132884,The Panthers FC,PAN
+132885,Hafia,HAF
+132886,Rukinzo,RUK
+132888,Mogadishu City Club,MCC
+132889,KMKM FC,KMKM
+132890,Green Mamba,GMB
+132891,Djibouti Télécom,DTC
+132892,Panthere FC,PAN
+132893,CO Korhogo,KOR
+132894,Uniao da Serra,UDS
+132895,KS Pogradeci,KSP
+132896,Diambars de Saly,DIA
+132897,Al Arabi,ARA
+132898,Spring Hill,SPR
+132899,Pensacola Christian,PCC
+132905,NK Bratstvo Gracanica,NBG
+132908,ASC Kara,KARA
+132909,Aigle Noir Makamba,ANM
+132910,FC Les Aigles Du Congo,LADC
+132911,Colombe Sportiv Du Dja Et Lobo,COL
+132912,Maghreb As De Fès,MAG
+132913,Rahimo FC,RAH
+132914,Wiliete SC,WIL
+132915,Nsingizini Hotspurs,NSI
+132916,APR FC,APR
+132917,Gaborone United,GAB
+132918,AS Mangasport,ASM
+132919,African Stars,AFRS
+132920,Royal Knokke FC,KNO
+132921,Keystone,KYSN
+132922,Ipswich Town U21,IPS
+132923,Brentford U21,BRE
+132926,Gol Gohar Sirjan FC,GGS
+132930,Fomboni,FOM
+132931,Aiglons FC,AIG
+132932,15 de Agosto,15DA
+132933,Canchungo,CAN
+132934,Heegan,HEE
+132935,Star Sport Academy,SSA
+132937,Real Sporting de Gijón II,RSG
+132938,RFC Liège,RFC
+132939,Sambiase,SAM
+132940,CD Basconia,CDB
+132941,Castellón B,CAS
+132942,AC Crema,ACC
+132943,Imperia,IMP
+132944,Real Madrid III,RM3
+132945,Real Valladolid II,VAL
+132946,Spelle-Venhaus,SVE
+132947,Belisia Bilzen,BEL
+132948,Plymouth Parkway,PLY
+132949,Quorn FC,QUO
+132950,Atalanta II,ATA
+132951,Osasuna II,OSA
+132952,Radnik Hadzici,RAD
+132953,Stupcanica Olovo,OLO
+132954,Luparense,LUP
+132955,Karmiotissa,KAR
+132957,Florida Polytechnic,FLP
+132958,L'Entregu Club de Fútbol,LECF
+132959,Stanway Rovers FC,STN
+132961,NK Karlovac 1919,NKK
+132962,NK Lucko,LUC
+132963,KSK Hasselt,HAS
+132964,SOA,SOA
+132965,Thes Sport Tessenderlo,THES
+132966,Olympic Charleroi,ROCC
+132971,Lancaster,LAN
+132972,Leighton,LEI
+132975,Frome Town FC,FRM
+132979,Racing Club Warwick FC,RCW
+132982,Halesown Town FC,HAL
+132983,Emley AFC,EML
+132984,Hanworth Villa FC,HAN
+132985,Terranuova Traiana,TER
+132987,Atletico Ascoli,ASC
+132988,Grama,GRA
+132989,Espanyol B,ESP
+132990,Nea Salamis Famagusta,NSF
+132992,Columbia (SC),CCSC
+132993,FC Surhústerf,SURH
+132994,GSV '28,GSV
+132995,JOS Watergraafsmeer,WAT
+132996,LAC Frisia 1883,LAC
+132997,NSVV Numansdorp,NUMN
+132998,Purmersteijn,PUR
+132999,RKSV Mierlo-Hout,MIER
+133000,RKSV Spartaan'20,SPAR
+133001,RKVV Zwalu VFC,ZWAL
+133002,Sport Vereniging Zwaluwen Wierden,SVZW
+133003,SV Lierop,LIRP
+133004,Tot Ons Genoegen Berkel,TOGB
+133005,VV Almkerk,ALMK
+133006,HVV Hollandia,HOL
+133007,VV Scherpenzeel,SCRP
+133010,Real Murcia Imperial,RMI
+133011,ACV Assen,ACV
+133012,AFC Ajax Amateurs,AFC
+133013,Always Forward SV,Alw
+133014,DSVP,DSV
+133015,FC Eindhoven II,EIN
+133016,FC Tilburg,TIL
+133017,Forum Sport,FOR
+133018,GO AHEAD EAGLES WOMEN,Go 
+133019,Heerenveense Boys,HEE
+133020,RKHBS,RKH
+133021,RKSV Nuenen II,RKS
+133022,UDI 19,UDI
+133023,RV & AV Sparta,RVAV
+133024,Sporting 1970,SPO
+133025,SV Leveroy,LEV
+133026,SV Orion,ORI
+133027,VV Beerse Boys,VVB
+133028,VV Hoogland,HOO
+133029,VV Ijzendijke,VV 
+133030,VV Sparta Nijkerk,VV 
+133031,VV Trekvogels,VV 
+133032,Zaandijk,Zaa
+133033,Ischia,ISC
+133034,Gozzano,GOZ
+133035,Alavés III,ALA
+133036,Touring,TOU
+133037,GS Arconatese 1926,GS 
+133042,CD Colunga,COL
+133043,Cultural Leonesa II,CL2
+133044,Sodupe UC,SOD
+133047,Olympiakos Piraeus II,PIR
+133049,Rayo Cantabria,RAC
+133051,Snow College,SNO
+133062,Saint Xavier,STX
+133073,HNK Segesta Sisak,SEG
+133074,Agram,AGR
+133075,Csikszereda,CSK
+133076,FH,FH
+133077,Radomlje,RAD
+133078,Slovan Liberec,SLO
+133079,Bradford Park Avenue,BPA
+133101,Unione La Rocca Altavilla,ULR
+133102,Heerjansdam,HEER
+133103,Germania,GERM
+133104,UDI 19,UDI
+133105,ATC '65,ATC
+133106,HZVV,HZVV
+133107,Esperence Sportive de Zarzis,ZAR
+133108,Atomic Ngomé,ATN
+133109,Diarra,DIA
+133110,AS ZAM,ZAM
+133111,UD Internacional,UDI
+133112,Bazar Brothers,BAZ
+133113,Al-Ghazal FC,GHZ
+133114,Welwalo Adigrat,WEL
+133115,ASPAC,ASP
+133116,Douanes,DOU
+133117,Al Ahli Wad Medani,AWM
+133118,Entente Boulet Rouge,EBR
+133119,UNAM,UNAM
+133120,Kabuscorp,KAB
+133121,Vitesse,VIT
+133122,DC Virunga,VRG
+133123,Al Hilal Port Sudan,AHPS
+133124,ASPL 2000,ASPL
+133125,Ter Leede II,Ter
+133126,Reiger Boys,REI
+133127,CVV Oranje Nassau,ORN
+133128,CVV Berkel,BER
+133129,Chabab Atlas Khenifra,CHA
+133131,Tau Altopascio,TAU
+133132,NK Inker,INK
+133133,NK Bjelovar,BJE
+133134,CD Benzana,BEZ
+133135,CD San Ignacio,CSI
+133137,VDZ Arnhem,VDZ
+133140,FC Martinenc,MAR
+133141,CD Subiza,SUB
+133142,Real Sociedad III,RSO
+133143,Oud-Heverlee Leuven B,OHL
+133151,Eldense II,ELD
+133152,Ho Chi Minh City,HCM
+133153,Hung Yen,YEN
+133155,Cádiz II,CAD
+133156,Persija Jakarta,PER
+133161,FC Cartagena II,CAR
+133163,Dong Thap,DCF
+133164,Betis Deportivo,BDB
+133165,Burgos Promesas,BUP
+133166,CD Avance Ezcabarte,AVE
+133167,Mosconia,MOS
+133168,NK Jadran Luka Polce,JLP
+133171,Daejeon Hana Citizen FC,DHC
+133172,Racing Club Portuense,RCP
+133174,Illescas,ILL
+133175,Avilés Stadium,ASCF
+133176,Mallorca II,MLL
+133177,La Calzada,CAL
+133178,Pozuelo Alarcón,POZ
+133179,San Sebastián de los Reyes B,SSLR
+133190,Aljustrelense,ALJ
+133191,Angrense,ANG
+133192,Merelinense,MER
+133193,Fatima,FAT
+133194,Alcochetense,ALC
+133195,Juventude de Evora,EVO
+133196,Limianos,LIM
+133197,Penalva Castelo,CAS
+133198,Ponte Barca,PON
+133199,Sacavenense,SAC
+133200,Sousense,SOU
+133205,Real Oviedo Vetusta,ROV
+133210,AS Port,PORT
+133213,Foresters,FOR
+133214,Mighty Wanderers,WND
+133215,El Merriekh Bentiu,EMB
+133216,Medina United,MED
+133217,Lijabatho,LIJ
+133218,La Cure Waves,LCW
+133219,CFFA,CFFA
+133220,AS Sobemap,SOB
+133221,Nigelec,NGL
+133222,Asswehly SC,ASW
+133223,KVZ,KVZ
+133224,Sidama Coffee,SID
+133227,Venomous Vipers,VIP
+133228,CD Izarra,IZA
+133229,San Cristobal,SCR
+133233,Xuan Thien Phu Tho,XTPT
+133237,FK Cadca,CAD
+133242,UD Santa Marta,USM
+133243,Sociedade União 1º Dezembr,SOD
+133245,Eibar II,EIB
+133249,FC Lokomotíva Kosice,FLK
+133251,CF Benfica,CFB
+133258,CA Batna,BAT
+133259,Noblejas,NOB
+133260,Atlético Coruña,COR
+133261,Ho Chi Minh City FC,HCM
+133262,La Cistérniga,LAC
+133263,Villa Simancas,VSM
+133264,Crevillente,CRV
+133265,Elche II,ELC
+133266,Santomera,SAN
+133267,PFK Septemvri Sofia,PFK
+133280,Warrington Rylands 1906 FC,WAR
+133281, Deportivo Alavés II,ALA
+133282,Académica Calheta,CAL
+133283,Amurrio,AMU
+133284,NC Magra,MAG
+133285,Burgos CF,BUR
+133286,CD Argual,ARG
+133287,CD Samper,SAM
+133288,Celta Vigo,CEL
+133289,SE AEM,AEM
+133290,Doneztebe,DON
+133291,CD Utiel,CDU
+133292,Vall de Uxó,VDU
+133293,PKR Svay Rieng,PKR
+133295,Girona II,GIR
+133296,Torrellano,TOR
+133308,Mechelen II,MEC
+133309,Sant'Angelo,SAN
+133310,Rovato Vertovese,ROV
+133311,Porreres,POR
+133312,Santanyí,SAN
+133313,Huarte,HUA
+133314,Stade Marocain,STM
+133315,Vilassar de Mar,VDM
+133316,Brisbane Olympic,OLY
+133317,CF Vilanova,CFV
+133318,CD Derio,CDD
+133319,Tienen,TIE
+133320,FC Fiorentino,FIO
+133321,RAC Casablanca,CAS
+133324,Southern Oregon,Southern Oregon
+133325,Dorchester Town,DOR
+133329,KS Korabi,KOR
+133332,Kouba,RCK
+133334,KuPS Akatemia,KUPS
+133342,CSL Stefanesti,STF
+133347,ACS Poli Timisoara,APT
+133348,Stade Soussien,SOU
+133349,Ksour Essef,ESF
+133352,Botev Vratsa,BVR
+133360,Ilkeston Town FC,ILK
+133361,Bury Town U21,BUR
+133363,Wingate & Finchley,WIN
+133364,Gloucester City,GLO
+133365,Bath City,BATH
+133366,Sholing,SHO
+133367,Poole Town,POOL
+133368,Three Bridges,THR
+133369,Uxbridge,UXB
+133370,Wimborne Town,WIM
+133371,Redditch United,RED
+133374,Widzew Lodz,LODZ
+133376,Sandvikens IF,SAN
+133391,1. FC Tatran Presov,FTP
+133392,MFK Skalica,MFK
+133394,Beselidhja,BES
+133395,Sisaket F.C,SIS
+133398,Kolding FC,KOL
+133399,Gijón Industrial,GIJ
+133402,CD Estradense,EST
+133414,FC Collina D'Oro,FC 
+133417,Kladno,KLAD
+133425,Lagun Onak,LAO
+133429,PSPS Pekanbaru,PSPS
+133430,Persela Lamongan,PER
+133431,Muang Loei United,MLU
+133433,CD Revilla,REV
+133434,Bangkok FC,BAN
+133437,Vanuatu United,VAN
+133438,CF Palencia,PAL
+133439,Atlético Central,CAC
+133456,Trinec,TRI
+133471,Kriens,KRI
+133474,Luckenwalde,LUC
+133480,La Virgen Del Camino,LVC
+133481,Bembibre,BEM
+133484,Viktoria Zizkov,ZIZ
+133486,Nyiregyhaza,NYI
+133489,Zbrojovka Brno,ZBO
+133505,MKS Korona Kielce,MKS
+133512,SV Kapfenberg,KAP
+133516,MFK Zemplin Michalovce,MFK
+133517,LKS Lódz,LOD
+133525,Servette II,SER2
+133533,Bronshoj,BRO
+133536,Pribram,PRI
+133537,Tekstilshchik Ivanovo,TEK
+133548,Karviná,KAR
+133556,Vysocina Jihlava,VYS
+133560,Real Aranjuez,ARA
+133566,Podbeskidzie Bielsko-Biala,POD
+133568,Polonia Bytom,POL
+133572,Ústí nad Labem,LAB
+133576,OKS Odra Opole,ODR
+133582,FC Inter Turku II,TUR
+133591,Górnik Leczna,GOL
+133593,NK Radomlje,RAD
+133630,FSC Eggendorf,EGG
+133640,J-Lease FC,LEA
+133685,NK Varazdin,VAR
+133689,Renofa Yamaguchi,REN
+133694,SC Kalsdorf,KAL
+133734,Bacau,BAC
+133737,IR Tanger,TAN
+133738,Club Omnisports de Meknès,CODM
+133768,Vantaan Jalkapalloseura,VJS
+133773,NK Istra 1961 Pula,NKI
+133775,Ajka,AJK
+133781,Arsenal Ceská Lípa,ACL
+133784,PK-35,PK35
+133795,Redcar Athletic,RCA
+133797,PFC Turan Tovuz,TUR
+133807,US Yacoub El Mansour,USYM
+133808,RCA Zemamra,ZEM
+133809,El Makarem De Mahdia,EMM
+133810,Difaâ Hassani El Jadid,DHJ
+133812,Opava,OPA
+133824,SC Brühl St Gallen,BRU
+133828,KTP,KTP
+133829,Warta Poznan,POZ
+133831,Sporting Hortaleza,SPH
+133832,Atlético Pinatarense,APN
+133833,Atlético Unión Güímar,AUG
+133834,Ciudad De Lucena,CDL
+133835,CD Pamplona,CDP
+133836,CD San José,CSJ
+133837,CD Tarancon,CDT
+133838,CD Tedeón,TED
+133839,CF Calamocha,CF 
+133840,CF San Rafael,CFSR
+133841,CP Talayuela,CPT
+133842,Ribadesella,RIB
+133843,Sporting de Alcázar,SDA
+133844,UB Lebrijana,UBL
+133845,UD Castellonense,UDC
+133846,Tavernes de la Valldigna,UET
+133847,Auriense Cented Academy,ACA
+133850,SD Noja,SDN
+133851,Ceuta 6 de Junio,C6J
+133852,Otrant Ulcinj,OTU
+133858,San Marino,SMR
+133866,North Dakota State College of Science,NDSC
+133868,Wydad Fès,WFES
+133873,KAC Kenitra,KAC
+133875,Vanuatu,VAN
+133876,Solomon Islands,SOL
+133877,Namibia,NAM
+133878,Preußen Münster II,PM2
+133883,Bedford Town,BED
+133898,FK Gornji Rahic,GOR
+133899,Dalin Myslenice,DMY
+133901,BASFORD UTD WOMEN,Bas
+133905,Feniton,FEN
+133919,BURY AFC WOMEN,Bur
+133921,Nottingham Trent University FC,NOT
+133924,Workington Town,WOR
+133927,Andover New Street,AND
+133930,Coton Green,COT
+133933,Grimsby Town,GRI
+133934,Hammersmith,HAM
+133936,Lincoln FC,Lin
+133937,Yate Town,YAT
+133938,YOUR POTENTIAL ACADEMY,You
+133939,Tooting Bec,TBEC
+133943,St Agnes AFC,STA
+133945,Tampereen Pallo-Veikot,TPV
+133948,SS Signa,SS 
+133950,CSM Deva,CSM
+133952,Kundl,KUN
+133954,BFA,BFA
+133957,Ermis Aradippou,ERM
+133958,KF Kamjani,KAM
+133961,Oakleigh Cannons FC,OAK
+133962,TSV St. Johann,TSJ
+133967,SG Handwerk Rabenstein,SGHR
+133968,KF Bashkimi 1947,KFB
+133973,SV Bergisch Gladbach 09,BG09
+133979,Seuzach,SEU
+133981,Pumas UNAM,UNAM
+133982,Cruz Azul,CAZ
+133983,Necaxa,NCX
+133984,FC Juárez,JUA
+133985,Santos,SAN
+133986,León,LEO
+133987,Querétaro,QRO
+133988,Toluca,TOL
+133989,Atlante,ATL
+133990,Atlas,ATS
+133991,Puebla,PUE
+133992,Atlético de San Luis,ASL
+133996,Austria Vienna II,AVII
+133997,Quarto,QUA
+133998,Palmese,PAL
+134000,CSM Olimpia Satu Mare,CSM
+134001,VfB Stuttgart II,VFBS
+134005,Broadmeadow Magic FC,BMFC
+134006,ASC Hokkaido,ASC
+134009,APIA Leichhardt Tigers FC,ALT
+134010,WASHINGTON ADVENTIST,Was
+134012,COLUMBIA (SC),Columbia (Sc)
+134014,Jippo,JIP
+134033,Bengaluru United FC,BEN
+134034,Nagaland United SC,NAG
+134035,Samaleswari SC,SAM
+134063,Chassieu Declines FC,CHA
+134064,Olympique Charleville Prix AM,CHA
+134065,Olympique des Membres de Cambrai Amerique,CAM
+134066,ESAP Metz,ESA
+134067,Entente Crest-Aouste,ENT
+134068,Cercle Paul Bert Brequigny Football,CER
+134069,CA Boulay,CA 
+134070,Rochefort FC,ROC
+134071,Montlucon Football,MLN
+134072,Seyssinet,SEY
+134074,Horizon Patho,PAT
+134075,Verson,VER
+134076,AS Tefana,TEF
+134077,Maisons-Alfort,MAI
+134078,Racing Chambery,CHA
+134079,Neuvillette-Jamin,NEU
+134080,Contres,CON
+134081,Veauche,VEA
+134082,Sag Cestas,SAG
+134083,Perros-Louannec,LOU
+134084,Vandruvre,VAN
+134085,Les Ulis,ULS
+134086,Tremblay,TRM
+134087,Saint-Pierre Milizac,MIL
+134088,Koetzingue,KOE
+134089,St Paul en Jarez,JAR
+134090,Asptt Dijon,ASP
+134091,Choisy Au Bac,CHO
+134092,Union Cosnoise,COS
+134093,Juventus Papus,PAP
+134094,Val Yerres Crosne,VAL
+134096,Atlas Paillade,PAI
+134097,Sundhoffen,SUN
+134098,Montlouis,MON
+134099,Stade Sotteville,SOT
+134101,Pays de Saint-Omer,PAY
+134102,Massay,MAS
+134103,Nueillaubiers,NUE
+134104,USF Fecamp,USF
+134105,Mazeres Uzos Rontignon,MUR
+134106,Castanet,CAS
+134107,Boulazac,BOU
+134108,Firminy,FIR
+134109,Tourcoing,TOU
+134110,Baume-Les-Dames,BAU
+134111,Stade Castelbourgeois,CAS
+134112,Violaines,VIO
+134113,Le Pays Du Valois,USPV
+134114,Saint-Die Kellermann,KEL
+134115,Rives 82,RIV
+134116,Talange,TAL
+134117,Chambéry Savoie,CHA
+134118,ES Buxerolles,BUX
+134119,Furiani-Agliani,FUR
+134120,Oberlauterbach,OBE
+134121,La Baule-Le Pouliguen,POU
+134122,FC Lourdes,LOU
+134123,Chatou,CHA
+134124,St Martin Tatinghem,TAT
+134125,Tinteniac St Domineuc,TIN
+134126,Le Touquet,TOU
+134127,Grau-Du-Roi,GDR
+134128,Balagne,BAL
+134129,Reipertswiller,REI
+134130,Claira / St Laurent,CLA
+134131,Montigny-Les-Metz,MON
+134132,St Andre St Macaire,MAC
+134133,Riom,FCR
+134134,Cournon,COU
+134135,Riviera,RIV
+134136,Japan Soccer College,JSC
+134137,AS Etoile Matoury,AEM
+134138,Saint-Pauloise FC,PAU
+134139,Olympique De Cayenne,ODC
+134140,Sporting Club Baie-Mahault,SCB
+134141,Siroco Les Abymes,SLA
+134142,US Cheminots Paray-Foot,CHM
+134144,Puissalicon Magalas,PUI
+134145,Vermelles,VER
+134146,Pont-de-Cheruy,PON
+134147,Chalon-sur-Saone,CHA
+134148,Stade Bordelais,BOR
+134149,Brive,BRI
+134150,Lyon-la-Duchere,LLD
+134151,Saint-Renan,REN
+134152,Saint Sebastien,SEB
+134153,Rhone Crussol Foot,CRU
+134155,Central African Republic,CTA
+134156,Gabon,GAB
+134157,Sao Tome E Principe,SAO
+134158,Congo,CON
+134161,NK Uljanik,UJK
+134163,SJK-J,SJKJ
+134165,PFC Nyva Vinnytsia,NYV
+134167,SV Schlebusch,SVS
+134170,Druzhba Maikop,DRM
+134171,CSC 1599 Selimbar,SEL
+134172,Dominican Republic U17,DOM
+134173,Wyvern,WYV
+134180,FK Karlskrona,KAR
+134190,DUKLA PRAGUE II,Duk
+134193,Suriname,SUR
+134194,Aruba,ARU

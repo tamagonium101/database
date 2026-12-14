@@ -1,0 +1,36 @@
+・playerStats
+seasonType		シーズンのID
+year			年
+league			リーグ
+teamId			チームID
+athleteId		選手ID
+appearances_value	出場数
+subIns_value		途中出場数
+foulsCommitted_value	やったファウル
+foulsSuffered_value	やられたファウル
+yellowCards_value	イエローカード数
+redCards_value		レッドカード数
+ownGoals_value		オウンゴール数
+goalAssists_value	アシスト数
+offsides_value		オフサイド数
+shotsOnTarget_value	枠内シュート数
+totalShots_value	シュート数
+totalGoals_value	ゴール数
+shotsFaced_value	被シュート数
+saves_value		セーブ数
+goalsConceded_value	失点数
+
+・teams
+teamId		チームID
+name		チーム名
+abbreviation	チーム名３文字
+
+・ロースター
+seasonYear		年
+seasonType		シーズンのID
+midsizeName		リーグ名
+teamId			チームID
+athleteId		選手ID
+playerDisplayName	選手名
+jersey			背番号
+position		ポジション
